@@ -1,0 +1,22 @@
+name: hb_clean
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - geopandas
+  - shapely
+  - fiona
+  - pyproj
+  - pandas
+  - tqdm
+  - matplotlib
+  - folium
+  - requests
+  - scikit-learn
+  - scipy
+  - pip
+  - pip:
+      - types-shapely
+      - types-requests
+      - types-tqdm
