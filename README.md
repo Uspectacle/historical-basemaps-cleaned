@@ -67,7 +67,7 @@ conda activate hb_clean
 4. Run the cleaning script:
 
 ```bash
-python scripts/clean_geojson.py
+python -m scripts.clean_geojson
 ```
 
 5. Find:

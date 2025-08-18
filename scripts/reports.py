@@ -5,7 +5,7 @@ Report generation classes for the GeoJSON cleaning script.
 import re
 
 from pathlib import Path
-from typing import Dict
+from typing import Dict, List
 
 from scripts.constants import INF_INT
 
@@ -45,7 +45,7 @@ class YearReport:
         self.year = year
         self.removed_no_name: int = 0
         self.merged: Dict[str, int] = {}
-        self.border_precision_fixed: list[str] = []
+        self.border_precision_fixed: List[str] = []
         self.total_before: int = 0
         self.total_after: int = 0
 
