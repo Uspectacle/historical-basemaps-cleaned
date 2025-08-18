@@ -1,0 +1,18 @@
+"""
+Constants for the GeoJSON cleaning script.
+"""
+
+from pathlib import Path
+
+# Directory paths
+RAW_DIR = Path("data_raw")
+CLEAN_DIR = Path("data_clean")
+REPORT_DIR = Path("reports")
+REPORT_FILE = Path(REPORT_DIR, "clean_report.txt")
+
+# Large integer for sorting purposes
+INF_INT = 1 << 1000
+
+# Valid border precision values
+VALID_BORDER_PRECISION = {'1', '2', '3'}
+DEFAULT_BORDER_PRECISION = 1
