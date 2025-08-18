@@ -37376,7 +37376,7 @@
       "properties": {
         "NAME": "Aaniiih",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Aaniiih;Gros Ventre"
+        "PART_OF": "Gros Ventre"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -128577,7 +128577,7 @@
       "properties": {
         "NAME": "Nganasan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic people;Nganasan"
+        "PART_OF": "Samoyedic people"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -128726,7 +128726,7 @@
       "properties": {
         "NAME": "Enets",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic people;Enets"
+        "PART_OF": "Samoyedic people"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -133378,7 +133378,7 @@
       "properties": {
         "NAME": "Finnmark",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Finnmark;Denmark-Norway"
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -141757,7 +141757,7 @@
       "properties": {
         "NAME": "Bidar",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Bidar"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -141802,7 +141802,7 @@
       "properties": {
         "NAME": "Bijapur",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Bijapur"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -141887,7 +141887,7 @@
       "properties": {
         "NAME": "Ahmadnagar",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Ahmadnagar"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -141976,7 +141976,7 @@
       "properties": {
         "NAME": "Golkonda",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Golkonda"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",

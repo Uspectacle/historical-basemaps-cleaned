@@ -16,6 +16,7 @@ from tqdm import tqdm
 
 from scripts.constants import CLEAN_DIR, REPORT_DIR, NAMES_FILE
 from scripts.utils import extract_year_from_filename
+from scripts.geo_types import ExtractedNamesCollection, YearExtractedData, CleanProperties
 
 
 class NamesExtractor:
@@ -25,65 +26,148 @@ class NamesExtractor:
         """Initialize the extractor."""
         self.year_data: Dict[str, Dict[str, Set[str]]] = {}
 
+    def _ensure_year_initialized(self, year: str) -> None:
+        """
+        Ensure year entry exists in year_data.
+
+        Args:
+            year: Year string to initialize.
+        """
+        if year not in self.year_data:
+            self.year_data[year] = {"NAME": set(), "PART_OF": set()}
+
+    def _extract_name_from_properties(self, properties: CleanProperties, year: str) -> None:
+        """
+        Extract NAME field from feature properties.
+
+        Args:
+            properties: Feature properties object.
+            year: Year string for logging.
+        """
+        name: str = properties.name
+        if name and name.strip():
+            self.year_data[year]["NAME"].add(name.strip())
+
+    def _extract_part_of_from_properties(self, properties: CleanProperties, year: str) -> None:
+        """
+        Extract PART_OF field from feature properties.
+
+        Args:
+            properties: Feature properties object.
+            year: Year string for logging.
+        """
+        part_of: str | None = properties.part_of
+        if part_of and part_of.strip():
+            # Handle multiple values separated by semicolon
+            part_of_parts: List[str] = [p.strip() for p in part_of.split(';')]
+            for part in part_of_parts:
+                if part:
+                    self.year_data[year]["PART_OF"].add(part)
+
     def process_file(self, file_path: Path) -> None:
         """
         Process a single GeoJSON file and extract names.
 
         Args:
             file_path: Path to the GeoJSON file to process.
-        """
-        year = extract_year_from_filename(file_path.name)
 
-        if year not in self.year_data:
-            self.year_data[year] = {"NAME": set(), "PART_OF": set()}
+        Raises:
+            json.JSONDecodeError: If the GeoJSON file is invalid.
+            IOError: If the file cannot be read.
+        """
+        year: str = extract_year_from_filename(file_path.name)
+        self._ensure_year_initialized(year)
 
         with open(file_path, "r", encoding="utf-8") as file_handle:
-            data: Dict[str, Any] = json.load(file_handle)
+            geojson_data: Dict[str, Any] = json.load(file_handle)
 
-        for feature in data.get("features", []):
-            props: Dict[str, Any] = feature.get("properties", {})
+        features: List[Dict[str, Any]] = geojson_data.get("features", [])
 
-            name = props.get("NAME")
-            if name:
-                self.year_data[year]["NAME"].add(str(name))
+        for feature_data in features:
+            properties_data: Dict[str, Any] = feature_data.get(
+                "properties", {})
 
-            part_of = props.get("PART_OF")
-            if part_of:
-                self.year_data[year]["PART_OF"].add(str(part_of))
+            # Create CleanProperties object from the data with explicit type handling
+            properties = CleanProperties(
+                name=str(properties_data.get("NAME", "")),
+                border_precision=int(
+                    properties_data.get("BORDER_PRECISION", 1)),
+                part_of=properties_data.get("PART_OF") if properties_data.get("PART_OF") is not None
+                else None
+            )
 
-    def extract_all(self) -> Dict[str, Dict[str, List[str]]]:
+            self._extract_name_from_properties(properties, year)
+            self._extract_part_of_from_properties(properties, year)
+
+    def _convert_to_extracted_names_collection(self) -> ExtractedNamesCollection:
+        """
+        Convert internal set structure to ExtractedNamesCollection for output.
+
+        Returns:
+            ExtractedNamesCollection with sorted lists.
+        """
+        collection = ExtractedNamesCollection()
+
+        for year, name_sets in self.year_data.items():
+            year_data = YearExtractedData(
+                names=sorted(name_sets["NAME"]),
+                part_of=sorted(name_sets["PART_OF"])
+            )
+            collection[year] = year_data
+
+        return collection
+
+    def extract_all(self) -> ExtractedNamesCollection:
         """
         Extract names from all GeoJSON files in the clean directory.
 
         Returns:
-            Dictionary with years as keys and NAME/PART_OF lists as values.
+            ExtractedNamesCollection with years as keys and NAME/PART_OF lists as values.
+
+        Raises:
+            FileNotFoundError: If clean directory doesn't exist.
         """
-        geojson_files = list(CLEAN_DIR.glob("*.geojson"))
+        if not CLEAN_DIR.exists():
+            raise FileNotFoundError(f"Clean directory not found: {CLEAN_DIR}")
+
+        geojson_files: List[Path] = list(CLEAN_DIR.glob("*.geojson"))
+
+        if not geojson_files:
+            print(f"Warning: No GeoJSON files found in {CLEAN_DIR}")
+            return ExtractedNamesCollection()
 
         for file_path in tqdm(geojson_files, desc="Extracting names"):
-            self.process_file(file_path)
+            try:
+                self.process_file(file_path)
+            except (json.JSONDecodeError, IOError) as e:
+                print(f"Warning: Failed to process {file_path}: {e}")
+                continue
 
-        # Convert sets to sorted lists
-        output_data: Dict[str, Dict[str, List[str]]] = {}
-        for year, values in self.year_data.items():
-            output_data[year] = {
-                "NAME": sorted(values["NAME"]),
-                "PART_OF": sorted(values["PART_OF"]),
-            }
+        return self._convert_to_extracted_names_collection()
 
-        return output_data
-
-    def save_to_file(self, data: Dict[str, Dict[str, List[str]]],
-                     output_file: Path = NAMES_FILE) -> None:
+    def save_to_file(
+        self,
+        data: ExtractedNamesCollection,
+        output_file: Path = NAMES_FILE
+    ) -> None:
         """
         Save extracted names to a JSON file.
 
         Args:
             data: The extracted names data.
             output_file: Path to save the output file.
+
+        Raises:
+            IOError: If the output file cannot be written.
         """
+        # Ensure parent directory exists
+        output_file.parent.mkdir(parents=True, exist_ok=True)
+
+        # Convert to dict for JSON serialization
+        json_data: Dict[str, Dict[str, List[str]]] = dict(data)
+
         with open(output_file, "w", encoding="utf-8") as out_file:
-            json.dump(data, out_file, ensure_ascii=False, indent=2)
+            json.dump(json_data, out_file, ensure_ascii=False, indent=2)
 
     def extract_and_save(self, output_file: Path = NAMES_FILE) -> None:
         """
@@ -92,9 +176,20 @@ class NamesExtractor:
         Args:
             output_file: Path to save the output file.
         """
-        data = self.extract_all()
-        self.save_to_file(data, output_file)
-        print(f"Names saved to {output_file}")
+        extracted_data: ExtractedNamesCollection = self.extract_all()
+        self.save_to_file(extracted_data, output_file)
+
+        # Print summary
+        total_years: int = len(extracted_data)
+        total_names: int = sum(len(year_data.names)
+                               for year_data in extracted_data.values())
+        total_part_of: int = sum(len(year_data.part_of)
+                                 for year_data in extracted_data.values())
+
+        print(f"Names extracted and saved to {output_file}")
+        print(f"Summary: {total_years} years processed")
+        print(f"{total_names} unique names")
+        print(f"{total_part_of} unique part_of values")
 
 
 def extract_names(output_file: Path = NAMES_FILE) -> None:

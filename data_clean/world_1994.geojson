@@ -162122,7 +162122,7 @@
       "properties": {
         "NAME": "Rapa Nui",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Rapa Nui;Chile"
+        "PART_OF": "Chile"
       },
       "geometry": {
         "type": "MultiPolygon",

@@ -12289,7 +12289,7 @@
       "properties": {
         "NAME": "Bosporian Kingdom",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Bosporian Kingdom;Roman Empire"
+        "PART_OF": "Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -14115,7 +14115,7 @@
       "properties": {
         "NAME": "Southern Xiongnu",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Southern Xiongnu;S. Xiongnu"
+        "PART_OF": "S. Xiongnu"
       },
       "geometry": {
         "type": "MultiPolygon",

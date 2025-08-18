@@ -84,14 +84,22 @@ def clean_properties(props: Dict[str, Any], year_report: YearReport) -> Optional
     part_of = raw_props.partof
     subject_to = raw_props.subjecto
 
-    if part_of and subject_to and part_of != subject_to:
-        # Trim whitespace from both parts
-        part_of_trimmed = part_of.strip()
-        subject_to_trimmed = subject_to.strip()
-        part_of_value = f"{part_of_trimmed};{subject_to_trimmed}"
-    elif part_of or subject_to:
-        # Trim whitespace
-        part_of_value = (part_of or subject_to or name).strip()
+    part_of_clean = part_of.strip() if part_of else None
+    subject_to_clean = subject_to.strip() if subject_to else None
+
+    # Filter out values that match the name
+    values = [v for v in [part_of_clean, subject_to_clean]
+              if v and v != name]
+
+    if len(values) == 2:
+        if values[0] == values[1]:
+            part_of_value = values[0]
+        else:
+            part_of_value = f"{values[0]};{values[1]}"
+    elif len(values) == 1:
+        part_of_value = values[0]
+    else:
+        part_of_value = name
 
     return CleanProperties(
         name=name,

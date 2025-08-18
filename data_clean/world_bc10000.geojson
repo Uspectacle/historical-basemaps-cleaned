@@ -8733,7 +8733,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Alluvial Lowland Mesolithic Hunter-Foragers",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Alluvial Lowland Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8853,7 +8854,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Levantine Corridor (Neolithic Farmers)",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Levantine Corridor (Neolithic Farmers)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9395,7 +9397,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Neolithic Farmers",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Neolithic Farmers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9467,7 +9470,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Highland Mesolithic Hunter-Foragers",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Highland Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",

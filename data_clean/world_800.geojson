@@ -25952,7 +25952,7 @@
       "properties": {
         "NAME": "Magyars",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Magyars;Khazars"
+        "PART_OF": "Khazars"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -35934,7 +35934,7 @@
       "properties": {
         "NAME": "Czechs",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Czechs;Slavic tribes"
+        "PART_OF": "Slavic tribes"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -73021,7 +73021,7 @@
       "properties": {
         "NAME": "Ests",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Finno-Ugric taiga hunter-gatherers;Ests"
+        "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -73126,7 +73126,7 @@
       "properties": {
         "NAME": "Finns",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Finno-Ugric taiga hunter-gatherers;Finns"
+        "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -73724,7 +73724,7 @@
       "properties": {
         "NAME": "Permians",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Finno-Ugric taiga hunter-gatherers;Permians"
+        "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -75634,7 +75634,7 @@
       "properties": {
         "NAME": "Karelians",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Finno-Ugric taiga hunter-gatherers;Karelians"
+        "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -76467,7 +76467,7 @@
       "properties": {
         "NAME": "Veps",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Finno-Ugric taiga hunter-gatherers;Veps"
+        "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",

@@ -3702,7 +3702,7 @@
       "properties": {
         "NAME": "Persia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Persia;Persi"
+        "PART_OF": "Persi"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12442,7 +12442,7 @@
       "properties": {
         "NAME": "Caucasian Alans",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Caucasian Alans;Hunnic Empire"
+        "PART_OF": "Hunnic Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12676,7 +12676,7 @@
       "properties": {
         "NAME": "Ostrogoths",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Ostrogoths;Hunnic Empire"
+        "PART_OF": "Hunnic Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12797,7 +12797,7 @@
       "properties": {
         "NAME": "Akatziri",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Akatziri;Hunnic Empire"
+        "PART_OF": "Hunnic Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13319,7 +13319,7 @@
       "properties": {
         "NAME": "Skirii",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Skirii;Hunnic Empire"
+        "PART_OF": "Hunnic Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13364,7 +13364,7 @@
       "properties": {
         "NAME": "Gepids",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Gepids;Hunnic Empire"
+        "PART_OF": "Hunnic Empire"
       },
       "geometry": {
         "type": "MultiPolygon",

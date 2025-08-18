@@ -7684,7 +7684,7 @@
       "properties": {
         "NAME": "Dutch Formosa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch Formosa;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7793,7 +7793,7 @@
       "properties": {
         "NAME": "Cuba (Spain)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cuba (Spain);Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8238,7 +8238,7 @@
       "properties": {
         "NAME": "Hispaniola (Spain)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Hispaniola (Spain);Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12229,7 +12229,7 @@
       "properties": {
         "NAME": "Spain",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Spain;Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -15087,7 +15087,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Spain",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Spain;Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -17637,7 +17637,7 @@
       "properties": {
         "NAME": "Dutch East Indies",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch East Indies;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24909,7 +24909,7 @@
       "properties": {
         "NAME": "Sardinia",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Sardinia;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -25042,7 +25042,7 @@
       "properties": {
         "NAME": "Naples",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Naples;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -25523,7 +25523,7 @@
       "properties": {
         "NAME": "Sicily",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Sicily;Savoy-Piedmont"
+        "PART_OF": "Savoy-Piedmont"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -29101,7 +29101,7 @@
       "properties": {
         "NAME": "Florida",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Florida;Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -29872,7 +29872,7 @@
       "properties": {
         "NAME": "Milan",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Milan;Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -30245,7 +30245,7 @@
       "properties": {
         "NAME": "Franche-Comté",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Franche-Comté;Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -32706,7 +32706,7 @@
       "properties": {
         "NAME": "Portuguese Brazil",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Portuguese Brazil;Portugal"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33319,7 +33319,7 @@
       "properties": {
         "NAME": "Vice Royalty of Peru",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice Royalty of Peru;Spanish Habsburg"
+        "PART_OF": "Spanish Habsburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -35317,7 +35317,7 @@
       "properties": {
         "NAME": "Virginia",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Virginia;England"
+        "PART_OF": "England"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -35906,7 +35906,7 @@
       "properties": {
         "NAME": "Massachusetts Bay",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Massachusetts Bay;England"
+        "PART_OF": "England"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -36203,7 +36203,7 @@
       "properties": {
         "NAME": "New France",
         "BORDER_PRECISION": 3,
-        "PART_OF": "New France;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61055,7 +61055,7 @@
       "properties": {
         "NAME": "Middag Kingdom",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Middag Kingdom;Manchu Empire"
+        "PART_OF": "Manchu Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61346,7 +61346,7 @@
       "properties": {
         "NAME": "Ceylon (Dutch)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Ceylon (Dutch);Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61435,7 +61435,7 @@
       "properties": {
         "NAME": "Dutch Brazil",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch Brazil;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61692,7 +61692,7 @@
       "properties": {
         "NAME": "New Amsterdam",
         "BORDER_PRECISION": 3,
-        "PART_OF": "New Amsterdam;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -121883,7 +121883,7 @@
       "properties": {
         "NAME": "Finnmark",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Finnmark;Denmark-Norway"
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",

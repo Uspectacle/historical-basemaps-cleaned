@@ -8327,7 +8327,7 @@
       "properties": {
         "NAME": "Pandyas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Pandyas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -50383,7 +50383,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Ostrogoths",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Ostrogoths"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -53841,7 +53842,7 @@
       "properties": {
         "NAME": "Kurykans",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Tiele;Kurykans"
+        "PART_OF": "Tiele"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54591,7 +54592,7 @@
       "properties": {
         "NAME": "Cheras",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Cheras"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54648,7 +54649,7 @@
       "properties": {
         "NAME": "Western Gangas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Western Gangas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54721,7 +54722,7 @@
       "properties": {
         "NAME": "Cholas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Cholas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54794,7 +54795,7 @@
       "properties": {
         "NAME": "Kadambas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Kadambas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54867,7 +54868,7 @@
       "properties": {
         "NAME": "Pallavas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Pallavas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54960,7 +54961,7 @@
       "properties": {
         "NAME": "Vishnu-Kundins",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Vishnu-Kundins"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -58065,7 +58066,7 @@
       "properties": {
         "NAME": "Franks",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Western Roman Empire;Franks"
+        "PART_OF": "Western Roman Empire"
       },
       "geometry": {
         "type": "Polygon",

@@ -8501,7 +8501,7 @@
       "properties": {
         "NAME": "Vasconia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Vasconia;Frankish Kingdom"
+        "PART_OF": "Frankish Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8586,7 +8586,7 @@
       "properties": {
         "NAME": "Neustria",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Neustria;Frankish Kingdom"
+        "PART_OF": "Frankish Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9953,7 +9953,7 @@
       "properties": {
         "NAME": "Slavs",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Slavs;Eastern Roman Empire"
+        "PART_OF": "Eastern Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -51744,7 +51744,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Ostrogoths",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Ostrogoths"
       },
       "geometry": {
         "type": "MultiPolygon",

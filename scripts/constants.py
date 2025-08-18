@@ -10,6 +10,9 @@ CLEAN_DIR = Path("data_clean")
 REPORT_DIR = Path("reports")
 REPORT_FILE = Path(REPORT_DIR, "clean_report.txt")
 NAMES_FILE = Path(REPORT_DIR, "names.json")
+CORRECTED_DIR = Path("data_corrected")
+CORRECTION_MAP_FILE = Path(REPORT_DIR, "correction_map.json")
+CORRECTIONS_REPORT_FILE = Path(REPORT_DIR, "corrections_report.txt")
 
 # Large integer for sorting purposes
 INF_INT = 1 << 1000

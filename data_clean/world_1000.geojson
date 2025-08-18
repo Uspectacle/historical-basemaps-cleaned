@@ -20752,7 +20752,7 @@
       "properties": {
         "NAME": "Kingdom of France",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kingdom of France;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -56501,7 +56501,7 @@
       "properties": {
         "NAME": "Suomi",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Suomi;Suom"
+        "PART_OF": "Suom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -62004,7 +62004,7 @@
       "properties": {
         "NAME": "Volga Bulgars",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Bulgars;Volga Bulgars"
+        "PART_OF": "Bulgars"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -64746,7 +64746,7 @@
       "properties": {
         "NAME": "Kyivan Rus",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Rus;Kyivan Rus"
+        "PART_OF": "Rus"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -66645,7 +66645,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Alans",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Alans"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -70827,7 +70828,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Denmark-Norway",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -76594,7 +76596,7 @@
       "properties": {
         "NAME": "Kalinga",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Rajput kingdoms;Kalinga"
+        "PART_OF": "Rajput kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -77034,7 +77036,7 @@
       "properties": {
         "NAME": "Orissa",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Rajput kingdoms;Orissa"
+        "PART_OF": "Rajput kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",

@@ -18030,7 +18030,7 @@
       "properties": {
         "NAME": "Belgian Congo",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Belgian Congo;Belgium"
+        "PART_OF": "Belgium"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19003,7 +19003,7 @@
       "properties": {
         "NAME": "Angola",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Angola;Portugal"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19652,7 +19652,7 @@
       "properties": {
         "NAME": "Malawi",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Malawi;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20490,7 +20490,7 @@
       "properties": {
         "NAME": "Mozambique",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Mozambique;Portugal"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -23966,7 +23966,7 @@
       "properties": {
         "NAME": "Botswana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Botswana;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24732,7 +24732,7 @@
       "properties": {
         "NAME": "South Africa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "South Africa;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -46671,7 +46671,7 @@
       "properties": {
         "NAME": "Eritrea",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Eritrea;Italy"
+        "PART_OF": "Italy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47734,7 +47734,7 @@
       "properties": {
         "NAME": "Djibouti",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Djibouti;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72606,7 +72606,7 @@
       "properties": {
         "NAME": "French Indochina",
         "BORDER_PRECISION": 3,
-        "PART_OF": "French Indochina;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -76417,7 +76417,7 @@
       "properties": {
         "NAME": "Anglo-Egyption Sudan",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Anglo-Egyption Sudan;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -77170,7 +77170,7 @@
       "properties": {
         "NAME": "Egypt",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Egypt;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -77587,7 +77587,7 @@
       "properties": {
         "NAME": "Libya",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Libya;Italy"
+        "PART_OF": "Italy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -78596,7 +78596,7 @@
       "properties": {
         "NAME": "Gold Coast",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Gold Coast;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -78910,7 +78910,7 @@
       "properties": {
         "NAME": "Nigeria",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Nigeria;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -79355,7 +79355,7 @@
       "properties": {
         "NAME": "French Equatorial Africa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "French Equatorial Africa;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -82291,7 +82291,7 @@
       "properties": {
         "NAME": "British East Africa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British East Africa;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -82849,7 +82849,7 @@
       "properties": {
         "NAME": "British Somaliland",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British Somaliland;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -83335,7 +83335,7 @@
       "properties": {
         "NAME": "Rhodesia",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Rhodesia;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -87809,7 +87809,7 @@
       "properties": {
         "NAME": "Sakhalin (RU)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Sakhalin (RU);Russia"
+        "PART_OF": "Russia"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -98936,7 +98936,7 @@
       "properties": {
         "NAME": "British Protectorate",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British Protectorate;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -100967,7 +100967,7 @@
       "properties": {
         "NAME": "British Raj",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British Raj;United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -115905,7 +115905,7 @@
       "properties": {
         "NAME": "Russian Empire",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Russian Empire;Russia"
+        "PART_OF": "Russia"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -134338,7 +134338,7 @@
       "properties": {
         "NAME": "Rapa Nui",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Rapa Nui;Chile"
+        "PART_OF": "Chile"
       },
       "geometry": {
         "type": "MultiPolygon",

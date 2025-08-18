@@ -4976,7 +4976,7 @@
       "properties": {
         "NAME": "United Kingdom",
         "BORDER_PRECISION": 3,
-        "PART_OF": "United Kingdom;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11911,7 +11911,7 @@
       "properties": {
         "NAME": "Austrian Netherlands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Austrian Netherlands;Habsburg Austria"
+        "PART_OF": "Habsburg Austria"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -14149,7 +14149,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Granada",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Granada;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19866,7 +19866,7 @@
       "properties": {
         "NAME": "Finnmark",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Finnmark;Denmark-Norway"
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -21931,7 +21931,7 @@
       "properties": {
         "NAME": "Hanover",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Hanover;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24418,7 +24418,7 @@
       "properties": {
         "NAME": "Algiers",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Algiers;Ottoman Empire"
+        "PART_OF": "Ottoman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24727,7 +24727,7 @@
       "properties": {
         "NAME": "Tunis",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Tunis;Ottoman Empire"
+        "PART_OF": "Ottoman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24993,7 +24993,7 @@
       "properties": {
         "NAME": "Tripolitania",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Tripolitania;Ottoman Empire"
+        "PART_OF": "Ottoman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -25118,7 +25118,7 @@
       "properties": {
         "NAME": "Cyrenaica",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cyrenaica;Ottoman Empire"
+        "PART_OF": "Ottoman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -27039,7 +27039,7 @@
       "properties": {
         "NAME": "British Guiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British Guiana;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -28893,7 +28893,7 @@
       "properties": {
         "NAME": "Paraguay",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Paraguay;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -29114,7 +29114,7 @@
       "properties": {
         "NAME": "Vice-Royalty of Peru",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of Peru;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33099,7 +33099,7 @@
       "properties": {
         "NAME": "Cape Colony",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cape Colony;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -34981,7 +34981,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Spain",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Spain;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -38889,7 +38889,7 @@
       "properties": {
         "NAME": "Malabar",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Malabar;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -38950,7 +38950,7 @@
       "properties": {
         "NAME": "Cochin",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cochin;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39019,7 +39019,7 @@
       "properties": {
         "NAME": "Travancore",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Travancore;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -40612,7 +40612,7 @@
       "properties": {
         "NAME": "Mecklenburg-Strelitz",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Mecklenburg-Strelitz;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -46028,7 +46028,7 @@
       "properties": {
         "NAME": "Kingdom of Ireland",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Kingdom of Ireland;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -46522,7 +46522,7 @@
       "properties": {
         "NAME": "Quebec",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Quebec;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61181,7 +61181,7 @@
       "properties": {
         "NAME": "Ceylon (Dutch)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Ceylon (Dutch);Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -66280,7 +66280,7 @@
       "properties": {
         "NAME": "Luisiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Luisiana;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -67638,7 +67638,7 @@
       "properties": {
         "NAME": "Kingdom of Sardinia",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Kingdom of Sardinia;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -127665,7 +127665,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Batavian Republic",
-        "BORDER_PRECISION": 3
+        "BORDER_PRECISION": 3,
+        "PART_OF": "Batavian Republic"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -146441,7 +146442,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Denmark-Norway",
-        "BORDER_PRECISION": 3
+        "BORDER_PRECISION": 3,
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",

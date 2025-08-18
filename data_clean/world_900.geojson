@@ -4744,7 +4744,7 @@
       "properties": {
         "NAME": "West Francia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Carolingian Empire;West Francia"
+        "PART_OF": "Carolingian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -74571,7 +74571,7 @@
       "properties": {
         "NAME": "Great Moravia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Slavic tribes;Great Moravia"
+        "PART_OF": "Slavic tribes"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -76022,7 +76022,7 @@
       "properties": {
         "NAME": "East Francia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Carolingian Empire;East Francia"
+        "PART_OF": "Carolingian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -85419,7 +85419,7 @@
       "properties": {
         "NAME": "Rashtrakuta",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Rashtrakuta state;Rashtrakuta"
+        "PART_OF": "Rashtrakuta state"
       },
       "geometry": {
         "type": "MultiPolygon",

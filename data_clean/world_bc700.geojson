@@ -67769,7 +67769,7 @@
       "properties": {
         "NAME": "Proto-Scythian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cimerians;Proto-Scythian culture"
+        "PART_OF": "Cimerians"
       },
       "geometry": {
         "type": "MultiPolygon",

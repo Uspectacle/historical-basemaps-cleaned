@@ -26280,7 +26280,7 @@
       "properties": {
         "NAME": "Kingdom of France",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kingdom of France;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -27361,7 +27361,7 @@
       "properties": {
         "NAME": "Aragón",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Arag�n;Aragón"
+        "PART_OF": "Arag�n"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69556,7 +69556,7 @@
       "properties": {
         "NAME": "Volga Bulgars",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Bulgars;Volga Bulgars"
+        "PART_OF": "Bulgars"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72792,7 +72792,7 @@
       "properties": {
         "NAME": "Armenia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Armenia;Byzantine Empire"
+        "PART_OF": "Byzantine Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -73395,7 +73395,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Cuman-Kipchak confederation",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Cuman-Kipchak confederation"
       },
       "geometry": {
         "type": "MultiPolygon",

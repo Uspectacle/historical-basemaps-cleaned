@@ -46023,7 +46023,7 @@
       "properties": {
         "NAME": "Kingdom of Brazil",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Kingdom of Brazil;Portugal"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -89621,7 +89621,7 @@
       "properties": {
         "NAME": "British Raj",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British Raj;United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -129764,7 +129764,7 @@
       "properties": {
         "NAME": "Rapa Nui",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Rapa Nui;Chile"
+        "PART_OF": "Chile"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -130082,7 +130082,7 @@
       "properties": {
         "NAME": "French Indochina",
         "BORDER_PRECISION": 3,
-        "PART_OF": "French Indochina;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",

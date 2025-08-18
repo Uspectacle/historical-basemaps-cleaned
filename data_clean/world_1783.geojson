@@ -6301,7 +6301,7 @@
       "properties": {
         "NAME": "United Kingdom",
         "BORDER_PRECISION": 3,
-        "PART_OF": "United Kingdom;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13236,7 +13236,7 @@
       "properties": {
         "NAME": "Austrian Netherlands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Austrian Netherlands;Austria"
+        "PART_OF": "Austria"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -15734,7 +15734,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Granada",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Granada;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -28001,7 +28001,7 @@
       "properties": {
         "NAME": "British Guiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British Guiana;UK"
+        "PART_OF": "UK"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -28218,7 +28218,7 @@
       "properties": {
         "NAME": "Vice-Royalty of Brazil",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of Brazil;Portugal"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -29855,7 +29855,7 @@
       "properties": {
         "NAME": "Paraguay",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Paraguay;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -30076,7 +30076,7 @@
       "properties": {
         "NAME": "Vice-Royalty of Peru",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of Peru;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -31425,7 +31425,7 @@
       "properties": {
         "NAME": "Viceroyalty of the Río de la Plata",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Viceroyalty of the Río de la Plata;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -34065,7 +34065,7 @@
       "properties": {
         "NAME": "Cape Colony",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cape Colony;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -35588,7 +35588,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Spain",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Spain;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39496,7 +39496,7 @@
       "properties": {
         "NAME": "Malabar",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Malabar;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39553,7 +39553,7 @@
       "properties": {
         "NAME": "Cochin",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cochin;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39622,7 +39622,7 @@
       "properties": {
         "NAME": "Travancore",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Travancore;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39711,7 +39711,7 @@
       "properties": {
         "NAME": "Mysore",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Indian princely states;Mysore"
+        "PART_OF": "Indian princely states"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -50141,7 +50141,7 @@
       "properties": {
         "NAME": "Quebec",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Quebec;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -64804,7 +64804,7 @@
       "properties": {
         "NAME": "Ceylon (Dutch)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Ceylon (Dutch);Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69903,7 +69903,7 @@
       "properties": {
         "NAME": "Luisiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Luisiana;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -71458,7 +71458,7 @@
       "properties": {
         "NAME": "Milano (Austria)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Milano (Austria);Austria"
+        "PART_OF": "Austria"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -151718,7 +151718,7 @@
       "properties": {
         "NAME": "Lombardy",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Lombardy;3"
+        "PART_OF": "3"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -151850,7 +151850,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Denmark-Norway",
-        "BORDER_PRECISION": 3
+        "BORDER_PRECISION": 3,
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -160307,7 +160308,7 @@
       "properties": {
         "NAME": "Bhutan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Bhutan;3"
+        "PART_OF": "3"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -168034,7 +168035,7 @@
       "properties": {
         "NAME": "Sind",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Indian princely states;Sind"
+        "PART_OF": "Indian princely states"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -168312,7 +168313,7 @@
       "properties": {
         "NAME": "Multan",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Indian princely states;Multan"
+        "PART_OF": "Indian princely states"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -168357,7 +168358,7 @@
       "properties": {
         "NAME": "Lahore",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Indian princely states;Lahore"
+        "PART_OF": "Indian princely states"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -168506,7 +168507,7 @@
       "properties": {
         "NAME": "Mahratta states",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Indian princely states;Mahratta states"
+        "PART_OF": "Indian princely states"
       },
       "geometry": {
         "type": "MultiPolygon",

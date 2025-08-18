@@ -1888,7 +1888,7 @@
       "properties": {
         "NAME": "Barghawata",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Barghawata;Umayyad Caliphate"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3462,7 +3462,7 @@
       "properties": {
         "NAME": "Western Gangas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Western Gangas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8808,7 +8808,7 @@
       "properties": {
         "NAME": "Vasconia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Vasconia;Frankish Kingdom"
+        "PART_OF": "Frankish Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8893,7 +8893,7 @@
       "properties": {
         "NAME": "Neustria",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Neustria;Frankish Kingdom"
+        "PART_OF": "Frankish Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10233,7 +10233,7 @@
       "properties": {
         "NAME": "Slavs",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Slavs;Eastern Roman Empire"
+        "PART_OF": "Eastern Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47056,7 +47056,7 @@
       "properties": {
         "NAME": "Czechs",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Czechs;Slavic tribes"
+        "PART_OF": "Slavic tribes"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47162,7 +47162,7 @@
       "properties": {
         "NAME": "Mauri",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mauri;Umayyad Caliphate"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47291,7 +47291,7 @@
       "properties": {
         "NAME": "Aures",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Aures;Umayyad Caliphate"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47380,7 +47380,7 @@
       "properties": {
         "NAME": "Warsenis",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Warsenis;Umayyad Caliphate"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -65722,7 +65722,7 @@
       "properties": {
         "NAME": "Pandyas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Pandyas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -65827,7 +65827,7 @@
       "properties": {
         "NAME": "Cholas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Cholas"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -65916,7 +65916,7 @@
       "properties": {
         "NAME": "Cheras",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Cheras"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",

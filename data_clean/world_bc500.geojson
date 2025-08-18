@@ -59499,7 +59499,7 @@
       "properties": {
         "NAME": "Pomeranian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Pomeranian culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -59724,7 +59724,7 @@
       "properties": {
         "NAME": "Sambian-Nothangian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Sambian-Nothangian culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -59845,7 +59845,7 @@
       "properties": {
         "NAME": "Bell-shaped burials culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Bell-shaped burials culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -59970,7 +59970,7 @@
       "properties": {
         "NAME": "Western Masurian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Western Masurian culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60107,7 +60107,7 @@
       "properties": {
         "NAME": "Eastern Masurian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Eastern Masurian culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60228,7 +60228,7 @@
       "properties": {
         "NAME": "Curonians",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Curonians"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60369,7 +60369,7 @@
       "properties": {
         "NAME": "Brushed Pottery culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Brushed Pottery culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60546,7 +60546,7 @@
       "properties": {
         "NAME": "Milograd culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Milograd culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60623,7 +60623,7 @@
       "properties": {
         "NAME": "Plain-Pottery culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures;Plain-Pottery culture"
+        "PART_OF": "Baltic archeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61328,7 +61328,7 @@
       "properties": {
         "NAME": "Gandhāra",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Gandhāra"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61385,7 +61385,7 @@
       "properties": {
         "NAME": "Avanti",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Avanti"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61679,7 +61679,7 @@
       "properties": {
         "NAME": "Kuru",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Kuru"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61744,7 +61744,7 @@
       "properties": {
         "NAME": "Kasi",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Kasi"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61829,7 +61829,7 @@
       "properties": {
         "NAME": "Pancala",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Pancala"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61906,7 +61906,7 @@
       "properties": {
         "NAME": "Kosala",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Kosala"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61987,7 +61987,7 @@
       "properties": {
         "NAME": "Vatsa",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Vatsa"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -62133,7 +62133,7 @@
       "properties": {
         "NAME": "Surasena",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hindu kingdoms;Surasena"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",

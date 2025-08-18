@@ -1,0 +1,15 @@
+Corrections Report
+==================
+
+OVERALL SUMMARY
+---------------
+Total renamed features: 0
+Total PART_OF corrections: 1
+
+YEAR 1880
+=========
+PART_OF corrections:
+- British Raj → United Kingdom of Great Britain and Ireland
+
+--------------------------------------------------
+

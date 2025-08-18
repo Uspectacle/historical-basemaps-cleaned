@@ -10692,7 +10692,7 @@
       "properties": {
         "NAME": "Champa City States",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Champa;Champa City States"
+        "PART_OF": "Champa"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -65670,7 +65670,7 @@
       "properties": {
         "NAME": "Volga Bulgars",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Bulgars;Volga Bulgars"
+        "PART_OF": "Bulgars"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -77625,7 +77625,7 @@
       "properties": {
         "NAME": "Kingdom of France",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kingdom of France;France"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",

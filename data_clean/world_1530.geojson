@@ -8850,7 +8850,7 @@
       "properties": {
         "NAME": "Astrakhan Khanate",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Astrakhan Khanate;Nogai Horde"
+        "PART_OF": "Nogai Horde"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -37046,7 +37046,7 @@
       "properties": {
         "NAME": "Aaniiih",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Aaniiih;Gros Ventre"
+        "PART_OF": "Gros Ventre"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -42055,7 +42055,7 @@
       "properties": {
         "NAME": "Cochimà",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cochimà;CochimÃ­"
+        "PART_OF": "CochimÃ­"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -71496,7 +71496,7 @@
       "properties": {
         "NAME": "Enets",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic people;Enets"
+        "PART_OF": "Samoyedic people"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -71577,7 +71577,7 @@
       "properties": {
         "NAME": "Nenets",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic people;Nenets"
+        "PART_OF": "Samoyedic people"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72402,7 +72402,7 @@
       "properties": {
         "NAME": "Nganasan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic people;Nganasan"
+        "PART_OF": "Samoyedic people"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72551,7 +72551,7 @@
       "properties": {
         "NAME": "Komi",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic People;Komi"
+        "PART_OF": "Samoyedic People"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -72616,7 +72616,7 @@
       "properties": {
         "NAME": "Khanty",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Samoyedic people;Khanty"
+        "PART_OF": "Samoyedic people"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -77743,7 +77743,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Sweden",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Sweden"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -91713,7 +91714,7 @@
       "properties": {
         "NAME": "Bidar",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Bidar"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -91758,7 +91759,7 @@
       "properties": {
         "NAME": "Bijapur",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Bijapur"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -91843,7 +91844,7 @@
       "properties": {
         "NAME": "Ahmadnagar",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Ahmadnagar"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -91932,7 +91933,7 @@
       "properties": {
         "NAME": "Golkonda",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Golkonda"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",

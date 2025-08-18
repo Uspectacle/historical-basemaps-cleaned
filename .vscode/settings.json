@@ -5,6 +5,8 @@
     "Basemaps",
     "BORDERPRECISION",
     "PARTOF",
+    "pylint",
+    "pyright",
     "SUBJECTO"
   ]
 }

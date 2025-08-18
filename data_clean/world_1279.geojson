@@ -19338,7 +19338,7 @@
       "properties": {
         "NAME": "Tibet",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Tibet;Mongol Empire"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19961,7 +19961,7 @@
       "properties": {
         "NAME": "Chagatai Khanate",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Chagatai Khanate;Mongol Empire"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20725,7 +20725,7 @@
       "properties": {
         "NAME": "Novgorod",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Novgorod;Mongol Empire"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -21198,7 +21198,7 @@
       "properties": {
         "NAME": "Ryazan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Ryazan;Mongol Empire"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -32006,7 +32006,7 @@
       "properties": {
         "NAME": "Khanate of the Golden Horde",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Khanate of the Golden Horde;Mongol Empire"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -76550,7 +76550,7 @@
       "properties": {
         "NAME": "Great Khanate",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Great Khanate;Mongol Empire"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",

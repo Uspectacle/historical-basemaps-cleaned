@@ -386837,7 +386837,7 @@
       "properties": {
         "NAME": "Ahmadnagar",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Ahmadnagar"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -386983,7 +386983,7 @@
       "properties": {
         "NAME": "Bidar",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Bidar"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -387028,7 +387028,7 @@
       "properties": {
         "NAME": "Bijapur",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Bijapur"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -387210,7 +387210,7 @@
       "properties": {
         "NAME": "Golkonda",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Deccan Sultanates;Golkonda"
+        "PART_OF": "Deccan Sultanates"
       },
       "geometry": {
         "type": "MultiPolygon",

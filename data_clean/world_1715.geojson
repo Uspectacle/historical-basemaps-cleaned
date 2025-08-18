@@ -5084,7 +5084,7 @@
       "properties": {
         "NAME": "Cuba (Spain)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cuba (Spain);Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5634,7 +5634,7 @@
       "properties": {
         "NAME": "Santo Domingo (Spain)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Santo Domingo (Spain);Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6988,7 +6988,7 @@
       "properties": {
         "NAME": "Virgin Islands (Danemark)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Virgin Islands (Danemark);Danemark"
+        "PART_OF": "Danemark"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7081,7 +7081,7 @@
       "properties": {
         "NAME": "Jamaica (UK)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Jamaica (UK);United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9740,7 +9740,7 @@
       "properties": {
         "NAME": "Austrian Netherlands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Austrian Netherlands;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11019,7 +11019,7 @@
       "properties": {
         "NAME": "Belize",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Belize;United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13137,7 +13137,7 @@
       "properties": {
         "NAME": "Dutch East Indies",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch East Indies;Neterlands"
+        "PART_OF": "Neterlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -19126,7 +19126,7 @@
       "properties": {
         "NAME": "Mosquito Coast",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Mosquito Coast;United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20544,7 +20544,7 @@
       "properties": {
         "NAME": "Cape Colony",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cape Colony;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -22877,7 +22877,7 @@
       "properties": {
         "NAME": "Brandenburg",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Brandenburg;Prussia"
+        "PART_OF": "Prussia"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24848,7 +24848,7 @@
       "properties": {
         "NAME": "Sardinia",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Sardinia;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -24981,7 +24981,7 @@
       "properties": {
         "NAME": "Naples",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Naples;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -25462,7 +25462,7 @@
       "properties": {
         "NAME": "Sicily",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Sicily;Savoy-Piedmont"
+        "PART_OF": "Savoy-Piedmont"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -32304,7 +32304,7 @@
       "properties": {
         "NAME": "Hindu Kingdoms",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Hindu Kingdoms;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "Polygon",
@@ -35738,7 +35738,7 @@
       "properties": {
         "NAME": "Vice-Royalty of Brazil",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of Brazil;Portugal"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -36699,7 +36699,7 @@
       "properties": {
         "NAME": "Florida (Spain)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Florida (Spain);Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -37053,7 +37053,7 @@
       "properties": {
         "NAME": "Rupert's Land",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Rupert's Land;United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -38025,7 +38025,7 @@
       "properties": {
         "NAME": "Guyana (Netherlands)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Guyana (Netherlands);Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -38182,7 +38182,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Spain",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Spain;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -40427,7 +40427,7 @@
       "properties": {
         "NAME": "Vice-Royalty of Peru",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of Peru;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -45552,7 +45552,7 @@
       "properties": {
         "NAME": "Barbados (UK)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Barbados (UK);United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47827,7 +47827,7 @@
       "properties": {
         "NAME": "Saint Kitts and Nevis (UK)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Saint Kitts and Nevis (UK);United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -48506,7 +48506,7 @@
       "properties": {
         "NAME": "Virgin Islands (UK)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Virgin Islands (UK);United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -62002,7 +62002,7 @@
       "properties": {
         "NAME": "Ceylon (Dutch)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Ceylon (Dutch);Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -62480,7 +62480,7 @@
       "properties": {
         "NAME": "British American colonies",
         "BORDER_PRECISION": 3,
-        "PART_OF": "British American colonies;United Kingdom"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -67360,7 +67360,7 @@
       "properties": {
         "NAME": "Milan",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Milan;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",

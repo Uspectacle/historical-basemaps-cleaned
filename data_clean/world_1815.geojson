@@ -51686,7 +51686,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Granada",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Granada;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -53417,7 +53417,7 @@
       "properties": {
         "NAME": "Guiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Guiana;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -55492,7 +55492,7 @@
       "properties": {
         "NAME": "Vice-Royalty of Peru",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of Peru;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -56841,7 +56841,7 @@
       "properties": {
         "NAME": "United Provinces of La Plata",
         "BORDER_PRECISION": 3,
-        "PART_OF": "United Provinces of La Plata;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -57971,7 +57971,7 @@
       "properties": {
         "NAME": "Lombardy",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Lombardy;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -58176,7 +58176,7 @@
       "properties": {
         "NAME": "Venetia",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Venetia;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -58433,7 +58433,7 @@
       "properties": {
         "NAME": "Parma",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Parma;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60010,7 +60010,7 @@
       "properties": {
         "NAME": "Modena",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Modena;Austrian Empire"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -65320,7 +65320,7 @@
       "properties": {
         "NAME": "Dutch East Indies",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch East Indies;Netherlands"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -67015,7 +67015,7 @@
       "properties": {
         "NAME": "New South Wales",
         "BORDER_PRECISION": 3,
-        "PART_OF": "New South Wales;United Kingdom of Great Britain and Ireland"
+        "PART_OF": "United Kingdom of Great Britain and Ireland"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -70937,7 +70937,7 @@
       "properties": {
         "NAME": "Vice-Royalty of New Spain",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Vice-Royalty of New Spain;Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -120676,7 +120676,7 @@
       "properties": {
         "NAME": "Papou",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Papou;Papu"
+        "PART_OF": "Papu"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -230503,7 +230503,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Sweden–Norway",
-        "BORDER_PRECISION": 3
+        "BORDER_PRECISION": 3,
+        "PART_OF": "Sweden–Norway"
       },
       "geometry": {
         "type": "MultiPolygon",

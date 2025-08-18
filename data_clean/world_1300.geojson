@@ -22443,7 +22443,7 @@
       "properties": {
         "NAME": "Ryazan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Ryazan;Khanate of the Golden Horde"
+        "PART_OF": "Khanate of the Golden Horde"
       },
       "geometry": {
         "type": "MultiPolygon",

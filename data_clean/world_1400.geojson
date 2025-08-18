@@ -33442,7 +33442,7 @@
       "properties": {
         "NAME": "English territory",
         "BORDER_PRECISION": 1,
-        "PART_OF": "England;English territory"
+        "PART_OF": "England"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -57939,7 +57939,8 @@
       "type": "Feature",
       "properties": {
         "NAME": "Kalinago",
-        "BORDER_PRECISION": 1
+        "BORDER_PRECISION": 1,
+        "PART_OF": "Kalinago"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69392,7 +69393,7 @@
       "properties": {
         "NAME": "Poland-Lithuania",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Riazan;Poland-Lithuania"
+        "PART_OF": "Riazan"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69849,7 +69850,7 @@
       "properties": {
         "NAME": "Moldova",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mongol Empire;Moldova"
+        "PART_OF": "Mongol Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
