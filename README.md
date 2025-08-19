@@ -1,7 +1,9 @@
 # 🗺️ Historical Basemaps Cleaned
 
-This project provides a **cleaning and normalization pipeline** for the historical basemaps dataset from [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps).
+This project provides a **cleaning, correction, and normalization pipeline** for the historical basemaps dataset from [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps).
 The goal is to make the GeoJSON files **more consistent, usable, and reliable** for research, visualization, and exploration.
+
+👉 The **final usable GeoJSON files** are available in the [`geojson/`](geojson) folder.
 
 AI assistance was used during this project.
 
@@ -52,6 +54,14 @@ Applies the AI-generated corrections to cleaned files:
 - 📝 Generates detailed correction report (`reports/corrections_report.txt`)
 - 🎯 Outputs final corrected files to `data_corrected/`
 
+### 5. Final Clean (`scripts/final_clean.py`)
+
+Runs a last consistency check after corrections and exports the final cleaned dataset to `geojson/`.
+
+- 🚀 Ensures all geometries are valid and deduplicated
+- ✂️ Cleans properties one more time
+- 📦 Saves the definitive, ready-to-use dataset in `geojson/`
+
 ---
 
 ## 📂 Project Structure
@@ -60,27 +70,27 @@ Applies the AI-generated corrections to cleaned files:
 .
 ├── data_raw/           # Original GeoJSON files (input)
 ├── data_clean/         # Cleaned GeoJSON files (intermediate)
-├── data_corrected/     # Final corrected GeoJSON files (output)
-├── reports/            # All reports and intermediate files
-│   ├── clean_report.txt        # Cleaning operation summary
-│   ├── names.json              # Extracted unique names per year
-│   ├── correction_map.json     # AI-generated corrections
-│   └── corrections_report.txt  # Applied corrections summary
-├── scripts/            # Processing pipeline scripts
+├── data_corrected/     # Corrected GeoJSON files (before final pass)
+├── geojson/            # ✅ Final cleaned & corrected GeoJSON files
+├── reports/            # Reports and intermediate results
+├── scripts/            # Processing pipeline
 │   ├── clean_geojson.py        # Step 1: Data cleaning
 │   ├── extract_names.py        # Step 2: Name extraction
 │   ├── generate_corrections.py # Step 3: AI correction generation
 │   ├── apply_corrections.py    # Step 4: Apply corrections
-│   ├── constants.py            # Configuration constants
-│   ├── geo_types.py            # Type definitions
-│   ├── reports.py              # Report generation utilities
-│   └── utils.py                # Utility functions
+│   ├── final_clean.py          # Step 5: Final clean & export
+│   ├── constants.py
+│   ├── geo_types.py
+│   ├── reports.py
+│   └── utils.py
 └── README.md
 ```
 
 ---
 
 ## 🚀 Usage
+
+If you want to rebuild from raw data.
 
 ### Prerequisites
 
@@ -123,8 +133,11 @@ python -m scripts.generate_corrections
 # Step 3.5: You may want to re-generate corrections for specific years
 # python -m scripts.generate_corrections --years "1914,1939,1945"
 
-# Step 4: Apply corrections to create final dataset
+# Step 4: Apply corrections
 python -m scripts.apply_corrections
+
+# Step 5: Final clean & export to geojson/
+python -m scripts.final_clean
 ```
 
 ---
@@ -186,7 +199,7 @@ Respond ONLY with valid JSON, wrapped inside a fenced JSON code block like this:
 ```
 ````
 
-{year}, {names}, {part_of} are replaced using `names.json`
+{year}, {names}, {part_of} are replaced using `reports/names.json`
 
 ---
 

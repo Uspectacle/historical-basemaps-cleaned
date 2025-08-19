@@ -1,0 +1,554 @@
+GeoJSON Cleaning Report
+=======================
+
+OVERALL SUMMARY
+---------------
+Total features before: 9919
+Total features after:  9832
+Total removed features without NAME: 0
+Total countries merged (had duplicates): 69
+Total border precision fixed (set to 1): 0
+
+YEAR bc123000
+=============
+Features before: 3
+Features after:  3
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc10000
+============
+Features before: 14
+Features after:  13
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Highland Mesolithic Hunter-Foragers: merged 2 features
+
+--------------------------------------------------
+
+YEAR bc8000
+===========
+Features before: 15
+Features after:  14
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Highland Mesolithic Hunter-Foragers: merged 2 features
+
+--------------------------------------------------
+
+YEAR bc5000
+===========
+Features before: 28
+Features after:  27
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Kelteminar culture: merged 2 features
+
+--------------------------------------------------
+
+YEAR bc4000
+===========
+Features before: 23
+Features after:  23
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc3000
+===========
+Features before: 25
+Features after:  25
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc2000
+===========
+Features before: 45
+Features after:  45
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc1500
+===========
+Features before: 68
+Features after:  68
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc1000
+===========
+Features before: 69
+Features after:  69
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc700
+==========
+Features before: 73
+Features after:  73
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc500
+==========
+Features before: 74
+Features after:  74
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc400
+==========
+Features before: 76
+Features after:  76
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc323
+==========
+Features before: 68
+Features after:  67
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Hindu kingdoms: merged 2 features
+
+--------------------------------------------------
+
+YEAR bc300
+==========
+Features before: 73
+Features after:  73
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc200
+==========
+Features before: 86
+Features after:  86
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc100
+==========
+Features before: 84
+Features after:  84
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR bc1
+========
+Features before: 79
+Features after:  79
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 100
+========
+Features before: 83
+Features after:  83
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 200
+========
+Features before: 69
+Features after:  69
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 300
+========
+Features before: 71
+Features after:  68
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Roman Empire: merged 4 features
+
+--------------------------------------------------
+
+YEAR 400
+========
+Features before: 79
+Features after:  79
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 500
+========
+Features before: 87
+Features after:  87
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 600
+========
+Features before: 83
+Features after:  83
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 700
+========
+Features before: 126
+Features after:  120
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Slavic tribes: merged 6 features
+- Visigothic Kingdom: merged 2 features
+
+--------------------------------------------------
+
+YEAR 800
+========
+Features before: 117
+Features after:  117
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 900
+========
+Features before: 135
+Features after:  135
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 1000
+=========
+Features before: 129
+Features after:  127
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Buyid Emirate: merged 2 features
+- Kingdom of Georgia: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1100
+=========
+Features before: 139
+Features after:  138
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Muscat: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1200
+=========
+Features before: 129
+Features after:  128
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Buyid Emirates: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1279
+=========
+Features before: 113
+Features after:  113
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 1300
+=========
+Features before: 113
+Features after:  113
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 1400
+=========
+Features before: 115
+Features after:  115
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 1492
+=========
+Features before: 1307
+Features after:  1275
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Cheyenne: merged 2 features
+- Choctaw: merged 2 features
+- Ditidaht: merged 2 features
+- Gitga’at: merged 2 features
+- Gwich'in: merged 2 features
+- Indigenous Peoples (Proto-Métis): merged 2 features
+- Iowa: merged 2 features
+- Karapanã: merged 2 features
+- Kawahib: merged 3 features
+- Mbyá Guaraní: merged 2 features
+- Miwok (Central Sierra): merged 2 features
+- Modoc: merged 2 features
+- Muscogee (Creek) and related groups (Ancestral Seminole): merged 3 features
+- Nahuas: merged 5 features
+- Okanagan: merged 2 features
+- Omaha: merged 2 features
+- Osage: merged 2 features
+- Peoria: merged 2 features
+- Ponca: merged 2 features
+- Seminole: merged 2 features
+- Tagish and Tlingit (Carcross/Tagish): merged 2 features
+- Tuscarora: merged 2 features
+- Wintu: merged 4 features
+- Wyandot: merged 2 features
+- Yurok: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1500
+=========
+Features before: 139
+Features after:  138
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Madagascar: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1530
+=========
+Features before: 269
+Features after:  267
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Coahuiltecan: merged 2 features
+- Habsburg Netherlands: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1600
+=========
+Features before: 638
+Features after:  634
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Athabaskan Peoples: merged 2 features
+- Dutch Republic: merged 2 features
+- Maya Peoples: merged 2 features
+- Montagnais-Naskapi: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1650
+=========
+Features before: 593
+Features after:  590
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Dutch Republic: merged 2 features
+- Kingdom of Sardinia: merged 2 features
+- Qing Dynasty: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1700
+=========
+Features before: 584
+Features after:  582
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Ceylon: merged 2 features
+- Dutch Republic: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1715
+=========
+Features before: 600
+Features after:  596
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Duchy of Milan: merged 2 features
+- Dutch Republic: merged 3 features
+- Kandy: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1783
+=========
+Features before: 549
+Features after:  547
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Dutch Republic: merged 2 features
+- Maratha Confederacy: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1800
+=========
+Features before: 546
+Features after:  546
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 1815
+=========
+Features before: 312
+Features after:  311
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- United Kingdom: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1880
+=========
+Features before: 169
+Features after:  167
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Dahomey: merged 2 features
+- Samoa: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1900
+=========
+Features before: 165
+Features after:  164
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- British Raj: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1914
+=========
+Features before: 142
+Features after:  141
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Spanish Sahara: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1920
+=========
+Features before: 163
+Features after:  161
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Ruanda-Urundi (Belgian Mandate): merged 2 features
+- Spanish Sahara: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1930
+=========
+Features before: 163
+Features after:  161
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- Ruanda-Urundi: merged 2 features
+- Spanish Sahara: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1938
+=========
+Features before: 171
+Features after:  168
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- British India: merged 2 features
+- Palestine (British Mandate): merged 2 features
+- Spanish Sahara: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1945
+=========
+Features before: 182
+Features after:  174
+Removed features without NAME: 0
+
+Countries merged (duplicates by NAME):
+- British India: merged 3 features
+- French Indochina: merged 5 features
+- Ruanda-Urundi: merged 2 features
+- Suriname: merged 2 features
+
+--------------------------------------------------
+
+YEAR 1960
+=========
+Features before: 157
+Features after:  157
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 1994
+=========
+Features before: 193
+Features after:  193
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 2000
+=========
+Features before: 193
+Features after:  193
+Removed features without NAME: 0
+
+--------------------------------------------------
+
+YEAR 2010
+=========
+Features before: 193
+Features after:  193
+Removed features without NAME: 0
+
+--------------------------------------------------
+

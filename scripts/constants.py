@@ -13,6 +13,8 @@ NAMES_FILE = Path(REPORT_DIR, "names.json")
 CORRECTED_DIR = Path("data_corrected")
 CORRECTION_MAP_FILE = Path(REPORT_DIR, "correction_map.json")
 CORRECTIONS_REPORT_FILE = Path(REPORT_DIR, "corrections_report.txt")
+FINAL_DIR = Path("geojson")
+FINAL_CLEAN_REPORT_FILE = Path(REPORT_DIR, "final_clean_report.txt")
 
 # Large integer for sorting purposes
 INF_INT = 1 << 1000
