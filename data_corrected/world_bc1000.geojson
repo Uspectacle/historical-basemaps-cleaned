@@ -5178,7 +5178,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zhoa",
+        "NAME": "Zhou Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zhoa"
       },
@@ -34895,9 +34895,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wu",
+        "NAME": "State of Wu",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Wu"
+        "PART_OF": "Zhou Dynasty"
       },
       "geometry": {
         "type": "MultiPolygon",

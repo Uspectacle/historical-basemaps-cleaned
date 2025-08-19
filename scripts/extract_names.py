@@ -11,12 +11,14 @@ Output: names.json in ../reports
 import json
 from pathlib import Path
 from typing import Any, Dict, List, Set
+from collections import OrderedDict
 
 from tqdm import tqdm
 
 from scripts.constants import CLEAN_DIR, REPORT_DIR, NAMES_FILE
 from scripts.utils import extract_year_from_filename
 from scripts.geo_types import ExtractedNamesCollection, YearExtractedData, CleanProperties
+from scripts.reports import year_sort_key
 
 
 class NamesExtractor:
@@ -104,11 +106,15 @@ class NamesExtractor:
         Convert internal set structure to ExtractedNamesCollection for output.
 
         Returns:
-            ExtractedNamesCollection with sorted lists.
+            ExtractedNamesCollection with sorted lists and chronologically sorted years.
         """
         collection = ExtractedNamesCollection()
 
-        for year, name_sets in self.year_data.items():
+        # Sort years chronologically using the year_sort_key function
+        sorted_years = sorted(self.year_data.keys(), key=year_sort_key)
+
+        for year in sorted_years:
+            name_sets = self.year_data[year]
             year_data = YearExtractedData(
                 names=sorted(name_sets["NAME"]),
                 part_of=sorted(name_sets["PART_OF"])
@@ -151,7 +157,7 @@ class NamesExtractor:
         output_file: Path = NAMES_FILE
     ) -> None:
         """
-        Save extracted names to a JSON file.
+        Save extracted names to a JSON file with chronologically sorted years.
 
         Args:
             data: The extracted names data.
@@ -163,8 +169,13 @@ class NamesExtractor:
         # Ensure parent directory exists
         output_file.parent.mkdir(parents=True, exist_ok=True)
 
-        # Convert to dict for JSON serialization
-        json_data: Dict[str, Dict[str, List[str]]] = dict(data)
+        # Convert to OrderedDict to maintain chronological order
+        # Sort years chronologically using the year_sort_key function
+        sorted_years = sorted(data.keys(), key=year_sort_key)
+        json_data: OrderedDict[str, Dict[str, List[str]]] = OrderedDict()
+
+        for year in sorted_years:
+            json_data[year] = dict(data[year])
 
         with open(output_file, "w", encoding="utf-8") as out_file:
             json.dump(json_data, out_file, ensure_ascii=False, indent=2)

@@ -2251,7 +2251,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Taiwan",
+        "NAME": "Taiwan (Republic of China)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Taiwan"
       },
@@ -18664,7 +18664,7 @@
       "properties": {
         "NAME": "Puerto Rico",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Puerto Rico"
+        "PART_OF": "United States"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -21758,7 +21758,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zaire",
+        "NAME": "Zaire (Democratic Republic of the Congo)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Zaire"
       },
@@ -22731,7 +22731,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tanzania, United Republic of",
+        "NAME": "Tanzania",
         "BORDER_PRECISION": 3,
         "PART_OF": "Tanzania, United Republic of"
       },
@@ -35784,7 +35784,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Byelarus",
+        "NAME": "Belarus",
         "BORDER_PRECISION": 3,
         "PART_OF": "Byelarus"
       },
@@ -53775,7 +53775,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Macedonia",
+        "NAME": "Republic of Macedonia",
         "BORDER_PRECISION": 3,
         "PART_OF": "Macedonia"
       },
@@ -68663,7 +68663,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ivory Coast",
+        "NAME": "Côte d'Ivoire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Ivory Coast"
       },
@@ -70016,7 +70016,7 @@
       "properties": {
         "NAME": "French Guiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "French Guiana"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -70151,7 +70151,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Congo",
+        "NAME": "Republic of the Congo",
         "BORDER_PRECISION": 3,
         "PART_OF": "Congo"
       },
@@ -88868,7 +88868,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gambia, The",
+        "NAME": "Gambia",
         "BORDER_PRECISION": 3,
         "PART_OF": "Gambia, The"
       },
@@ -91194,7 +91194,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Trinidad",
+        "NAME": "Trinidad and Tobago",
         "BORDER_PRECISION": 3,
         "PART_OF": "Trinidad"
       },
@@ -95765,7 +95765,7 @@
       "properties": {
         "NAME": "Greenland",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Greenland"
+        "PART_OF": "Denmark"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -115376,7 +115376,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Turkish Cypriot-administered area",
+        "NAME": "Northern Cyprus",
         "BORDER_PRECISION": 3,
         "PART_OF": "Turkish Cypriot-administered area"
       },
@@ -116339,7 +116339,7 @@
       "properties": {
         "NAME": "Martinique",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Martinique"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -116484,7 +116484,7 @@
       "properties": {
         "NAME": "Montserrat",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Montserrat"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -116577,7 +116577,7 @@
       "properties": {
         "NAME": "Anguilla",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Anguilla"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -117357,7 +117357,7 @@
       "properties": {
         "NAME": "United States Virgin Islands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "United States Virgin Islands"
+        "PART_OF": "United States"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -117862,7 +117862,7 @@
       "properties": {
         "NAME": "Guadeloupe",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Guadeloupe"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -118431,7 +118431,7 @@
       "properties": {
         "NAME": "Netherlands Antilles",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Netherlands Antilles"
+        "PART_OF": "Netherlands"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -118812,7 +118812,7 @@
       "properties": {
         "NAME": "Saint Martin",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Saint Martin"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -118887,9 +118887,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saint Barthelemy",
+        "NAME": "Saint Barthélemy",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Saint Barthelemy"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -118962,7 +118962,7 @@
       "properties": {
         "NAME": "Turks and Caicos Islands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Turks and Caicos Islands"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -142397,7 +142397,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Russia",
+        "NAME": "Russian Federation",
         "BORDER_PRECISION": 3,
         "PART_OF": "Russia"
       },
@@ -156288,7 +156288,7 @@
       "properties": {
         "NAME": "American Samoa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "American Samoa"
+        "PART_OF": "United States"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -160302,7 +160302,7 @@
       "properties": {
         "NAME": "Niue",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Niue"
+        "PART_OF": "New Zealand"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -161600,7 +161600,7 @@
       "properties": {
         "NAME": "Wallis and Futuna Islands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Wallis and Futuna Islands"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -162120,7 +162120,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rapa Nui",
+        "NAME": "Easter Island",
         "BORDER_PRECISION": 3,
         "PART_OF": "Chile"
       },
@@ -162438,7 +162438,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Korea, Democratic People's Republic of",
+        "NAME": "North Korea",
         "BORDER_PRECISION": 3,
         "PART_OF": "Korea, Democratic People's Republic of"
       },
@@ -162951,7 +162951,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Korea, Republic of",
+        "NAME": "South Korea",
         "BORDER_PRECISION": 3,
         "PART_OF": "Korea, Republic of"
       },

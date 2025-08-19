@@ -560,7 +560,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Monte Alb?n",
+        "NAME": "Monte Albán",
         "BORDER_PRECISION": 1,
         "PART_OF": "Monte Alb?n"
       },
@@ -1265,7 +1265,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Makkura",
+        "NAME": "Makuria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Makkura"
       },
@@ -3198,7 +3198,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shaskanka",
+        "NAME": "Gauda Kingdom (Shashanka)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shaskanka"
       },
@@ -7323,7 +7323,7 @@
       "properties": {
         "NAME": "Sasanian dependencies",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sasanian dependencies"
+        "PART_OF": "Sasanian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7840,7 +7840,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Guta",
+        "NAME": "Gutes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Guta"
       },
@@ -39573,7 +39573,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -39650,7 +39650,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -40759,7 +40759,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -44174,7 +44174,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -51059,7 +51059,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caloosahatchee cultureure",
+        "NAME": "Caloosahatchee culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caloosahatchee cultureure"
       },
@@ -51892,7 +51892,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lombard principalities",
+        "NAME": "Lombard Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lombard principalities"
       },

@@ -15844,7 +15844,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kelteminar",
+        "NAME": "Kelteminar culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kelteminar"
       },
@@ -27070,7 +27070,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -33601,7 +33601,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hurrian Kingdoms",
+        "NAME": "Proto-Hurrian groups",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hurrian Kingdoms"
       },
@@ -33686,7 +33686,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Valdivia",
+        "NAME": "Valdivia culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Valdivia"
       },
@@ -51930,7 +51930,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aboriginal tribes",
+        "NAME": "Aboriginal Australians",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aboriginal tribes"
       },
@@ -64793,7 +64793,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Namazga",
+        "NAME": "Namazga culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Namazga"
       },
@@ -67391,7 +67391,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Naquada I",
+        "NAME": "Naqada I culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Naquada I"
       },
@@ -68104,7 +68104,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ubaid",
+        "NAME": "Ubaid period",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ubaid"
       },
@@ -68387,7 +68387,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ghassul",
+        "NAME": "Ghassulian culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ghassul"
       },
@@ -71485,7 +71485,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Volga-Kamm",
+        "NAME": "Volga-Kama culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Volga-Kamm"
       },
@@ -73939,7 +73939,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Early combware",
+        "NAME": "Comb Ceramic culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Early combware"
       },
@@ -75138,7 +75138,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Narva",
+        "NAME": "Narva culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Narva"
       },
@@ -76943,7 +76943,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nemay",
+        "NAME": "Unidentified (Nemay)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nemay"
       },
@@ -77352,7 +77352,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Funnel-Beaker",
+        "NAME": "Funnelbeaker culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Funnel-Beaker"
       },

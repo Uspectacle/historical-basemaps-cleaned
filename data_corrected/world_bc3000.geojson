@@ -5974,7 +5974,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Indus valley civilization",
+        "NAME": "Indus Valley Civilization",
         "BORDER_PRECISION": 1,
         "PART_OF": "Indus valley civilization"
       },
@@ -6291,7 +6291,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hurrian Kingdoms",
+        "NAME": "Hurrian City-States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hurrian Kingdoms"
       },
@@ -6376,7 +6376,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Valdivia",
+        "NAME": "Valdivia Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Valdivia"
       },
@@ -7396,7 +7396,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Namazga",
+        "NAME": "Namazga Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Namazga"
       },

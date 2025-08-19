@@ -4687,7 +4687,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saba",
+        "NAME": "Kingdom of Saba",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saba"
       },
@@ -4772,7 +4772,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Egypt",
+        "NAME": "Ancient Egypt (25th Dynasty)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Egypt"
       },
@@ -5178,7 +5178,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zhoa",
+        "NAME": "Zhou Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zhoa"
       },
@@ -5531,9 +5531,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kingdom of David and Solomon",
+        "NAME": "Kingdom of Judah",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kingdom of David and Solomon"
+        "PART_OF": "Neo-Assyrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5768,7 +5768,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kush",
+        "NAME": "Kingdom of Kush",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kush"
       },
@@ -6838,7 +6838,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Assyria",
+        "NAME": "Neo-Assyrian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Assyria"
       },
@@ -6905,7 +6905,7 @@
       "properties": {
         "NAME": "Babylonia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Babylonia"
+        "PART_OF": "Neo-Assyrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -6956,9 +6956,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "state societies and Aramaean kingdoms",
+        "NAME": "Aramean Kingdoms (various)",
         "BORDER_PRECISION": 1,
-        "PART_OF": "state societies and Aramaean kingdoms"
+        "PART_OF": "Neo-Assyrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7310,7 +7310,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Olmec",
+        "NAME": "Olmec civilization (Late Period)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Olmec"
       },
@@ -7391,7 +7391,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "El Paraiso",
+        "NAME": "El Paraíso culture/site",
         "BORDER_PRECISION": 1,
         "PART_OF": "El Paraiso"
       },
@@ -7504,7 +7504,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chorrera",
+        "NAME": "Chorrera culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chorrera"
       },
@@ -7621,7 +7621,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chinchoros",
+        "NAME": "Chinchorro culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chinchoros"
       },
@@ -7879,7 +7879,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain bison hunters",
+        "NAME": "Plains bison hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plain bison hunters"
       },
@@ -8064,7 +8064,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -18006,7 +18006,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -27363,7 +27363,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -30138,7 +30138,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Prot-Altaic pastoralists",
+        "NAME": "Proto-Altaic pastoralists",
         "BORDER_PRECISION": 1,
         "PART_OF": "Prot-Altaic pastoralists"
       },
@@ -30411,7 +30411,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cimerians",
+        "NAME": "Cimmerians",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cimerians"
       },
@@ -34795,9 +34795,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wu",
+        "NAME": "State of Wu",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Wu"
+        "PART_OF": "Zhou Dynasty"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -45030,7 +45030,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saami",
+        "NAME": "Sami",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saami"
       },
@@ -45995,7 +45995,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Thrace",
+        "NAME": "Thracian tribes/kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Thrace"
       },
@@ -46605,7 +46605,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Phrygians",
+        "NAME": "Kingdom of Phrygia",
         "BORDER_PRECISION": 1,
         "PART_OF": "Phrygians"
       },
@@ -46922,7 +46922,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Urartu",
+        "NAME": "Kingdom of Urartu",
         "BORDER_PRECISION": 1,
         "PART_OF": "Urartu"
       },
@@ -47111,9 +47111,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hittites",
+        "NAME": "Neo-Hittite states",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hittites"
+        "PART_OF": "Neo-Assyrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -47516,7 +47516,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Urnfield cultures",
+        "NAME": "Urnfield cultures (Late Bronze Age)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Urnfield cultures"
       },
@@ -50388,7 +50388,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Late Jomon culture",
+        "NAME": "Jōmon culture (Late Period)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Late Jomon culture"
       },
@@ -55158,7 +55158,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "N. European Bronze Age cultures",
+        "NAME": "Northern European Bronze Age cultures",
         "BORDER_PRECISION": 1,
         "PART_OF": "N. European Bronze Age cultures"
       },
@@ -57707,7 +57707,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Karasuk culture",
+        "NAME": "Karasuk culture (Late Bronze Age)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Karasuk culture"
       },
@@ -58946,7 +58946,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sinic",
+        "NAME": "Zhou Dynasty (Eastern Zhou)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sinic"
       },
@@ -61036,7 +61036,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -67767,7 +67767,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Proto-Scythian culture",
+        "NAME": "Proto-Scythian cultures",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cimerians"
       },
@@ -68376,7 +68376,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chavin",
+        "NAME": "Chavín culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chavin"
       },
@@ -69034,7 +69034,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Vedic Aryans",
+        "NAME": "Vedic period cultures",
         "BORDER_PRECISION": 1,
         "PART_OF": "Vedic Aryans"
       },

@@ -458,7 +458,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Satavahanihara",
+        "NAME": "Satavahana Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Satavahanihara"
       },
@@ -1668,7 +1668,7 @@
       "properties": {
         "NAME": "Hainan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hainan"
+        "PART_OF": "Han"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -1787,7 +1787,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Sinhala Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -2780,7 +2780,7 @@
       "properties": {
         "NAME": "Dumonii",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Dumonii"
+        "PART_OF": "Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3250,9 +3250,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Suren Kingdom",
+        "NAME": "Suren Family/Clan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kushan Empire"
+        "PART_OF": "Parthian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3700,7 +3700,7 @@
       "properties": {
         "NAME": "Boihaenum",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Boihaenum"
+        "PART_OF": "Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12611,7 +12611,7 @@
       "properties": {
         "NAME": "Southern Xiongnu",
         "BORDER_PRECISION": 1,
-        "PART_OF": "S. Xiongnu"
+        "PART_OF": "Han"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -43177,7 +43177,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau Fishers and Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -43254,7 +43254,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific Foraging, Hunting and Fishing Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -44363,7 +44363,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },

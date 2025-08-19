@@ -17593,7 +17593,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain bison hunters",
+        "NAME": "Plains bison hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plain bison hunters"
       },
@@ -17778,7 +17778,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -25059,7 +25059,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -42612,7 +42612,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -65770,7 +65770,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Celltic Hallsatt culture",
+        "NAME": "Celtic Hallstatt culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Celltic Hallsatt culture"
       },

@@ -4562,7 +4562,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zhou states",
+        "NAME": "Zhou States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zhou states"
       },
@@ -5071,7 +5071,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Iron Age megalith cultures",
+        "NAME": "Iron Age Megalith Cultures",
         "BORDER_PRECISION": 1,
         "PART_OF": "Iron Age megalith cultures"
       },
@@ -7992,7 +7992,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "West African cereal farmers",
+        "NAME": "West African Cereal Farmers",
         "BORDER_PRECISION": 1,
         "PART_OF": "West African cereal farmers"
       },
@@ -9023,7 +9023,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -10984,7 +10984,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ethiopian highland farmers",
+        "NAME": "Ethiopian Highland Farmers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ethiopian highland farmers"
       },
@@ -13290,7 +13290,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tasmanian hunter-gatherers",
+        "NAME": "Tasmanian Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tasmanian hunter-gatherers"
       },
@@ -15792,7 +15792,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Papuan neolithic farmers",
+        "NAME": "Papuan Neolithic Farmers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Papuan neolithic farmers"
       },
@@ -18081,7 +18081,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shellfish gatherers",
+        "NAME": "Shellfish Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shellfish gatherers"
       },
@@ -18266,7 +18266,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain bison hunters",
+        "NAME": "Plains Bison Hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plain bison hunters"
       },
@@ -18451,7 +18451,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau Fishers and Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -19438,7 +19438,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Savanna hunter-gatherers",
+        "NAME": "Savanna Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Savanna hunter-gatherers"
       },
@@ -19927,7 +19927,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pampas cultures",
+        "NAME": "Pampas Cultures",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pampas cultures"
       },
@@ -21025,7 +21025,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Patagonian shellfish and marine mammal hunters",
+        "NAME": "Patagonian Shellfish and Marine Mammal Hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Patagonian shellfish and marine mammal hunters"
       },
@@ -22082,7 +22082,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maize farmers",
+        "NAME": "Maize Farmers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Maize farmers"
       },
@@ -23479,7 +23479,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Manioc farmers",
+        "NAME": "Manioc Farmers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Manioc farmers"
       },
@@ -28393,7 +28393,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific Foraging, Hunting and Fishing Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -29502,7 +29502,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Subarctic forest hunter-gatherers",
+        "NAME": "Subarctic Forest Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Subarctic forest hunter-gatherers"
       },
@@ -41917,7 +41917,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Paleo-Siberian hunter-gatherers",
+        "NAME": "Paleo-Siberian Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Paleo-Siberian hunter-gatherers"
       },
@@ -43378,7 +43378,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Late Jomon culture",
+        "NAME": "Late Jomon Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Late Jomon culture"
       },
@@ -44391,7 +44391,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Finno-Ugric taiga hunter-gatherers",
+        "NAME": "Finno-Ugric Taiga Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
@@ -51787,7 +51787,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Proto-Altaic pastoralists",
+        "NAME": "Proto-Altaic Pastoralists",
         "BORDER_PRECISION": 1,
         "PART_OF": "Prot-Altaic Proto-Altaic pastoralists;Prot-Altaic pastoralists"
       },
@@ -52860,7 +52860,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -59497,7 +59497,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pomeranian culture",
+        "NAME": "Pomeranian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -59722,7 +59722,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sambian-Nothangian culture",
+        "NAME": "Sambian-Nothangian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -59843,7 +59843,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bell-shaped burials culture",
+        "NAME": "Bell-shaped Burials Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -59968,7 +59968,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Western Masurian culture",
+        "NAME": "Western Masurian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -60105,7 +60105,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern Masurian culture",
+        "NAME": "Eastern Masurian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -60367,7 +60367,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Brushed Pottery culture",
+        "NAME": "Brushed Pottery Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -60544,7 +60544,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Milograd culture",
+        "NAME": "Milograd Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -60621,7 +60621,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain-Pottery culture",
+        "NAME": "Plain-Pottery Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },

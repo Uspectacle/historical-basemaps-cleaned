@@ -9,27 +9,48 @@ AI assistance was used during this project.
 
 ## ✨ Features
 
-### Cleaning
+### 1. Data Cleaning (`scripts/clean_geojson.py`)
 
-The cleaning script (`scripts/clean_geojson.py`) performs the following operations:
+The cleaning script performs the following operations:
 
 - 🚫 Removes features without a `NAME`.
 - 🧹 Cleans and normalizes feature properties.
 - ❌ Drops unused fields (e.g. `ABBREVN`).
 - 🔄 Renames fields for consistency:
-
   - `BORDERPRECISION` → `BORDER_PRECISION`
   - merges `PARTOF` and `SUBJECTO` → `PART_OF`
-
 - 🗂️ Deduplicates features by `NAME` and merges their geometries.
 - 📐 Flattens geometries to ensure valid `Polygon` or `MultiPolygon` output.
 - 📏 Ensures all `BORDER_PRECISION` values are `1`, `2`, or `3` (defaults to `1`).
 - ✂️ Trims whitespace in text fields (`NAME`, `PART_OF`).
-- 📝 Generates a report (`reports/clean_report.txt`) with details per year and overall summary.
+- 📝 Generates a detailed report (`reports/clean_report.txt`) with statistics per year.
 
-### Fixing inaccuracies with LLMs
+### 2. Name Extraction (`scripts/extract_names.py`)
 
-To be done...
+Extracts all unique `NAME` and `PART_OF` values from cleaned files:
+
+- 📋 Creates `reports/names.json` with all unique names per year
+- 🎯 Prepares data for AI-powered correction generation
+
+### 3. AI-Powered Corrections (`scripts/generate_corrections.py`)
+
+Uses Google Gemini AI to generate corrections for historical inaccuracies:
+
+- 🤖 Leverages Google Gemini 2.5 Flash model for historical geography expertise
+- 🏛️ Normalizes country names to canonical forms
+- 🌍 Corrects historical relationships (what was part of what in specific years)
+- 📚 Provides reliable sources (Wikipedia, etc.) for corrections
+- 💾 Saves corrections to `reports/correction_map.json`
+- 🔄 Supports incremental processing and retry of failed years
+
+### 4. Correction Application (`scripts/apply_corrections.py`)
+
+Applies the AI-generated corrections to cleaned files:
+
+- ✏️ Renames countries to canonical forms
+- 🔗 Updates `PART_OF` relationships based on historical context
+- 📝 Generates detailed correction report (`reports/corrections_report.txt`)
+- 🎯 Outputs final corrected files to `data_corrected/`
 
 ---
 
@@ -37,10 +58,23 @@ To be done...
 
 ```
 .
-├── data_raw/      # Original GeoJSON files (input)
-├── data_clean/    # Cleaned GeoJSON files (output)
-├── reports/       # Cleaning reports per run
-├── scripts/       # Cleaning scripts
+├── data_raw/           # Original GeoJSON files (input)
+├── data_clean/         # Cleaned GeoJSON files (intermediate)
+├── data_corrected/     # Final corrected GeoJSON files (output)
+├── reports/            # All reports and intermediate files
+│   ├── clean_report.txt        # Cleaning operation summary
+│   ├── names.json              # Extracted unique names per year
+│   ├── correction_map.json     # AI-generated corrections
+│   └── corrections_report.txt  # Applied corrections summary
+├── scripts/            # Processing pipeline scripts
+│   ├── clean_geojson.py        # Step 1: Data cleaning
+│   ├── extract_names.py        # Step 2: Name extraction
+│   ├── generate_corrections.py # Step 3: AI correction generation
+│   ├── apply_corrections.py    # Step 4: Apply corrections
+│   ├── constants.py            # Configuration constants
+│   ├── geo_types.py            # Type definitions
+│   ├── reports.py              # Report generation utilities
+│   └── utils.py                # Utility functions
 └── README.md
 ```
 
@@ -48,7 +82,9 @@ To be done...
 
 ## 🚀 Usage
 
-1. Clone this repository (or fork it):
+### Prerequisites
+
+1. Clone this repository:
 
 ```bash
 git clone https://github.com/Uspectacle/historical-basemaps-cleaned.git
@@ -62,22 +98,40 @@ conda env create -f environment.yml
 conda activate hb_clean
 ```
 
-3. Place the original raw GeoJSON files in `data_raw/`.
-
-4. Run the cleaning script:
+3. Set up Google API key (for AI corrections):
 
 ```bash
-python -m scripts.clean_geojson
+export GOOGLE_API_KEY="your_google_api_key_here"
 ```
 
-5. Find:
+4. Place the original raw GeoJSON files in `data_raw/`.
 
-   - ✅ Cleaned files in `data_clean/`
-   - 📊 A full report in `reports/clean_report.txt`
+### Full Pipeline
+
+Run the complete pipeline in order:
+
+```bash
+# Step 1: Clean the raw data
+python -m scripts.clean_geojson
+
+# Step 2: Extract unique names for correction
+python -m scripts.extract_names
+
+# Step 3: Generate AI corrections (requires API key)
+python -m scripts.generate_corrections
+
+# Step 3.5: You may want to re-generate corrections for specific years
+# python -m scripts.generate_corrections --years "1914,1939,1945"
+
+# Step 4: Apply corrections to create final dataset
+python -m scripts.apply_corrections
+```
 
 ---
 
-## 📊 Report (excerpt)
+## 📊 Sample Reports
+
+### Cleaning Report (excerpt)
 
 ```
 OVERALL SUMMARY
@@ -88,6 +142,51 @@ Total removed features without NAME: 7310
 Total countries merged (had duplicates): 192
 Total border precision fixed (set to 1): 4
 ```
+
+### Corrections Report (excerpt)
+
+```
+OVERALL SUMMARY
+---------------
+Total renamed features: 1685
+Total PART_OF corrections: 1072
+```
+
+---
+
+## 🤖 AI Correction Prompt
+
+````
+You are an expert in historical geography.
+
+For the year {year}, here are extracted values:
+- NAME: {names}
+- PART_OF: {part_of}
+
+Your tasks:
+1. Normalize NAMEs so variants map to a canonical form.
+2. Normalize PART_OF values and ensure they match the historical context of {year}.
+3. If a country was part of another in {year}, set 'include_in' accordingly.
+   If independent, set 'include_in' to null.
+4. Provide a reliable source (Wikipedia or similar) and optionally some additional notes.
+
+Respond ONLY with valid JSON, wrapped inside a fenced JSON code block like this:
+```json
+{{
+  "{year}": {{
+    "ENTITY_NAME": {{
+      "rename_to": "Canonical Name or null if unchanged",
+      "include_in": "Parent entity or null if independent",
+      "source": "URL",
+      "note": "Additional comments"
+    }}
+  }}
+}}
+
+```
+````
+
+{year}, {names}, {part_of} are replaced using `names.json`
 
 ---
 

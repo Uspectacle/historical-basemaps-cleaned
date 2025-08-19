@@ -3,13 +3,3936 @@ Corrections Report
 
 OVERALL SUMMARY
 ---------------
-Total renamed features: 0
-Total PART_OF corrections: 1
+Total renamed features: 2253
+Total PART_OF corrections: 1277
+
+YEAR bc10000
+============
+Renamed:
+- HIghland Mesolithic Hunter-Foragers → Highland Mesolithic Hunter-Foragers
+
+PART_OF corrections:
+- Aboriginal Tasmanians → Aboriginal tribes
+- Levantine Corridor (Neolithic Farmers) → Neolithic Farmers
+
+--------------------------------------------------
+
+YEAR bc8000
+===========
+Renamed:
+- Aboriginal tribes → Aboriginal Tribes
+- HIghland Mesolithic Hunter-Foragers → Highland Mesolithic Hunter-Foragers
+- Hunters-gatherers → Hunter-gatherers
+- Levantine Corridor (Neolithic Farmers) → Levantine Corridor Neolithic Farmers
+- Okhotsk culture → Okhotsk Culture
+
+PART_OF corrections:
+- Aboriginal Tasmanians → Hunter-gatherers
+- Aboriginal Tribes → Hunter-gatherers
+- Alluvial Lowland Mesolithic Hunter-Foragers → Mesolithic Hunter-Foragers
+- Coastal and Woodland Mesolithic Hunter-Foragers → Mesolithic Hunter-Foragers
+- Highland Mesolithic Hunter-Foragers → Mesolithic Hunter-Foragers
+- Highland Mesolithic Hunter-Foragers → Mesolithic Hunter-Foragers
+- Jōmon → Hunter-gatherers
+- Khoisan → Hunter-gatherers
+- Levantine Corridor Neolithic Farmers → Neolithic Farmers
+- Steppe Mesolithic Hunter-Foragers → Mesolithic Hunter-Foragers
+
+--------------------------------------------------
+
+YEAR bc5000
+===========
+Renamed:
+- Aboriginal tribes → Aboriginal Australians
+- Early combware → Comb Ceramic culture
+- Funnel-Beaker → Funnelbeaker culture
+- Ghassul → Ghassulian culture
+- Hurrian Kingdoms → Proto-Hurrian groups
+- Kelteminar → Kelteminar culture
+- Khoiasan → Khoisan
+- Namazga → Namazga culture
+- Naquada I → Naqada I culture
+- Narva → Narva culture
+- Nemay → Unidentified (Nemay)
+- Ubaid → Ubaid period
+- Valdivia → Valdivia culture
+- Volga-Kamm → Volga-Kama culture
+
+--------------------------------------------------
+
+YEAR bc4000
+===========
+Renamed:
+- Cycladic → Cycladic culture
+- Egypt → Pre-dynastic Egypt
+- Elam → Proto-Elamite period
+- Hurrian Kingdoms → Hurrian peoples
+- Indus valley civilization → Early Harappan Period
+- Jōmon → Jōmon period
+- Kerma → Pre-Kerma culture
+- Minoan → Pre-Minoan period
+- Namazga → Namazga culture
+- Norte Chico → Norte Chico civilization
+- Ur → Ubaid period Ur
+- Valdivia → Valdivia culture
+
+--------------------------------------------------
+
+YEAR bc3000
+===========
+Renamed:
+- Hurrian Kingdoms → Hurrian City-States
+- Indus valley civilization → Indus Valley Civilization
+- Namazga → Namazga Culture
+- Valdivia → Valdivia Culture
+
+--------------------------------------------------
+
+YEAR bc2000
+===========
+Renamed:
+- Afanasevo → Afanasevo culture
+- Ainu → Proto-Ainu
+- Anatolian tribes → Anatolian Tribes
+- Andronovo → Andronovo culture
+- Archaic Amerindian hunter-gatherers → Archaic Amerindian Hunter-Gatherers
+- Arctic marine mammal hunters → Arctic Marine Mammal Hunters
+- Australian aboriginal hunter-gatherers → Australian Aboriginal Hunter-Gatherers
+- Austroasian rice cultures → Austroasiatic Rice Cultures
+- Bantu → Proto-Bantu
+- Beaker → Bell Beaker culture
+- Cycladic → Cycladic civilization
+- Egypt → Ancient Egypt
+- Finno-Ugric taiga hunter-gatherers → Finno-Ugric Taiga Hunter-Gatherers
+- Hittites → Early Hittite Groups
+- Hunters-gatherers → Hunter-Gatherers (Generic)
+- Indus valley civilization → Indus Valley Civilization
+- Jōmon → Jōmon culture
+- Kerma → Kingdom of Kerma
+- Koreans → Proto-Koreans
+- Mesoamerican hunter-gatherers and maïze farmers → Mesoamerican Hunter-Gatherers and Maize Farmers
+- Minoan → Minoan civilization
+- Namazga → Namazga culture
+- Norte Chico → Norte Chico civilization
+- Oxus → Oxus Civilization
+- Paleo-Siberian hunter-gatherers → Paleo-Siberian Hunter-Gatherers
+- Saharan pastoral nomads → Saharan Pastoral Nomads
+- Sintashta → Sintashta culture
+- Tasmanian hunter-gatherers → Tasmanian Hunter-Gatherers
+- Thai → Proto-Tai Peoples
+- Tibeto-Burmanese → Tibeto-Burmanese Peoples
+- Ur → Ur (Third Dynasty)
+- Valdivia → Valdivia culture
+- Xia → Xia Dynasty
+- city-states → City-States (Generic)
+- Únětice → Únětice culture
+
+--------------------------------------------------
+
+YEAR bc1500
+===========
+Renamed:
+- Khoiasan → Khoisan
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter gatherers
+- Sinic → Shang Dynasty
+- Zhoa → Zhou Dynasty
+
+PART_OF corrections:
+- Kush → Egypt
+
+--------------------------------------------------
+
+YEAR bc1000
+===========
+Renamed:
+- Wu → State of Wu
+- Zhoa → Zhou Dynasty
+
+PART_OF corrections:
+- State of Wu → Zhou Dynasty
+
+--------------------------------------------------
+
+YEAR bc700
+==========
+Renamed:
+- Assyria → Neo-Assyrian Empire
+- Chavin → Chavín culture
+- Chinchoros → Chinchorro culture
+- Chorrera → Chorrera culture
+- Cimerians → Cimmerians
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Egypt → Ancient Egypt (25th Dynasty)
+- El Paraiso → El Paraíso culture/site
+- Hittites → Neo-Hittite states
+- Karasuk culture → Karasuk culture (Late Bronze Age)
+- Khoiasan → Khoisan
+- Kingdom of David and Solomon → Kingdom of Judah
+- Kush → Kingdom of Kush
+- Late Jomon culture → Jōmon culture (Late Period)
+- N. European Bronze Age cultures → Northern European Bronze Age cultures
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Olmec → Olmec civilization (Late Period)
+- Phrygians → Kingdom of Phrygia
+- Plain bison hunters → Plains bison hunters
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Prot-Altaic pastoralists → Proto-Altaic pastoralists
+- Proto-Scythian culture → Proto-Scythian cultures
+- Saami → Sami
+- Saba → Kingdom of Saba
+- Sinic → Zhou Dynasty (Eastern Zhou)
+- Thrace → Thracian tribes/kingdoms
+- Urartu → Kingdom of Urartu
+- Urnfield cultures → Urnfield cultures (Late Bronze Age)
+- Vedic Aryans → Vedic period cultures
+- Wu → State of Wu
+- Zhoa → Zhou Dynasty
+- state societies and Aramaean kingdoms → Aramean Kingdoms (various)
+
+PART_OF corrections:
+- Aramean Kingdoms (various) → Neo-Assyrian Empire
+- Babylonia → Neo-Assyrian Empire
+- Kingdom of Judah → Neo-Assyrian Empire
+- Neo-Hittite states → Neo-Assyrian Empire
+- State of Wu → Zhou Dynasty
+
+--------------------------------------------------
+
+YEAR bc500
+==========
+Renamed:
+- Bell-shaped burials culture → Bell-shaped Burials Culture
+- Brushed Pottery culture → Brushed Pottery Culture
+- Eastern Masurian culture → Eastern Masurian Culture
+- Eastern North Amercian hunter-gatherers → Eastern North American Hunter-Gatherers
+- Ethiopian highland farmers → Ethiopian Highland Farmers
+- Finno-Ugric taiga hunter-gatherers → Finno-Ugric Taiga Hunter-Gatherers
+- Iron Age megalith cultures → Iron Age Megalith Cultures
+- Khoiasan → Khoisan
+- Late Jomon culture → Late Jomon Culture
+- Maize farmers → Maize Farmers
+- Manioc farmers → Manioc Farmers
+- Milograd culture → Milograd Culture
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific Foraging, Hunting and Fishing Peoples
+- Paleo-Siberian hunter-gatherers → Paleo-Siberian Hunter-Gatherers
+- Pampas cultures → Pampas Cultures
+- Papuan neolithic farmers → Papuan Neolithic Farmers
+- Patagonian shellfish and marine mammal hunters → Patagonian Shellfish and Marine Mammal Hunters
+- Plain bison hunters → Plains Bison Hunters
+- Plain-Pottery culture → Plain-Pottery Culture
+- Plateau fichers and hunter gatherers → Plateau Fishers and Hunter-Gatherers
+- Pomeranian culture → Pomeranian Culture
+- Proto-Altaic pastoralists → Proto-Altaic Pastoralists
+- Sambian-Nothangian culture → Sambian-Nothangian Culture
+- Savanna hunter-gatherers → Savanna Hunter-Gatherers
+- Shellfish gatherers → Shellfish Gatherers
+- Subarctic forest hunter-gatherers → Subarctic Forest Hunter-Gatherers
+- Tasmanian hunter-gatherers → Tasmanian Hunter-Gatherers
+- West African cereal farmers → West African Cereal Farmers
+- Western Masurian culture → Western Masurian Culture
+- Zhou states → Zhou States
+
+--------------------------------------------------
+
+YEAR bc400
+==========
+Renamed:
+- Celltic Hallsatt culture → Celtic Hallstatt culture
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plain bison hunters → Plains bison hunters
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+
+--------------------------------------------------
+
+YEAR bc323
+==========
+Renamed:
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Hindu kingdoms and republics → Hindu kingdoms
+- Khoiasan → Khoisan
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Zhow states → Zhou states
+
+PART_OF corrections:
+- Armenia → Empire of Alexander
+- Atropatene → Empire of Alexander
+- Bell-shaped burials culture → Baltic archeological cultures
+- Brushed Pottery culture → Baltic archeological cultures
+- Cappadocia → Empire of Alexander
+- Colchis → Empire of Alexander
+- Curonians → Baltic archeological cultures
+- Eastern Masurian culture → Baltic archeological cultures
+- Greek city-states → Empire of Alexander
+- Magadha → Hindu kingdoms
+- Milograd culture → Baltic archeological cultures
+- Plain-Pottery culture → Baltic archeological cultures
+- Pomeranian culture → Baltic archeological cultures
+- Sabines → Rome
+- Sambian-Nothangian culture → Baltic archeological cultures
+- Simhala → Hindu kingdoms
+- Western Masurian culture → Baltic archeological cultures
+
+--------------------------------------------------
+
+YEAR bc300
+==========
+Renamed:
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Khoiasan → Khoisan
+- Kingdom of Antigonus → Antigonid Kingdom
+- Kingdom of Kassander → Kingdom of Cassander
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plain bison hunters → Plains bison hunters
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Simhala → Sinhala Kingdom
+- Zhow states → Zhou states
+
+PART_OF corrections:
+- Armenia → Seleucid Kingdom
+- Bell-shaped burials culture → Baltic archaeological cultures
+- Curonians → Baltic archaeological cultures
+- Eastern Masurian culture → Baltic archaeological cultures
+- Pomeranian culture → Baltic archaeological cultures
+- Sambian-Nothangian culture → Baltic archaeological cultures
+- Western Masurian culture → Baltic archaeological cultures
+
+--------------------------------------------------
+
+YEAR bc200
+==========
+PART_OF corrections:
+- Bell-shaped burials culture → Baltic archeological cultures
+- Brushed Pottery culture → Baltic archeological cultures
+- Curonians → Baltic archeological cultures
+- Eastern Masurian culture → Baltic archeological cultures
+- Pomeranian culture → Baltic archeological cultures
+- Sambian-Nothangian culture → Baltic archeological cultures
+- Western Masurian culture → Baltic archeological cultures
+
+--------------------------------------------------
+
+YEAR bc100
+==========
+Renamed:
+- Australian aboriginal hunter-gatherers → Australian Aboriginal hunter-gatherers
+- Celts → Celtic peoples
+- Daces → Dacians
+- Hindu kingdoms → Indian kingdoms
+- Khoiasan → Khoisan
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Saces → Sakas
+- Sarmates → Sarmatians
+
+PART_OF corrections:
+- Bosporan Kingdom → Roman Republic
+- Min-Yue → Han Empire
+- Nan-Yue → Han Empire
+- Numidia → Roman Republic
+
+--------------------------------------------------
+
+YEAR bc1
+========
+Renamed:
+- Amazon hunter-gatherers → Amazonian Hunter-Gatherers
+- Andean hunter-gatherers → Andean Hunter-Gatherers
+- Arctic marine mammal hunters → Arctic Marine Mammal Hunters
+- Armenia → Kingdom of Armenia
+- Australian aboriginal hunter-gatherers → Australian Aboriginal Hunter-Gatherers
+- Axum → Kingdom of Aksum
+- Bell-shaped burials culture → Bell-shaped Burials Culture
+- Boihaenum → Boihaemum
+- Bosporian Kingdom → Bosporan Kingdom
+- Brushed Pottery culture → Brushed Pottery Culture
+- Caribbean hunter-gatherers → Caribbean Hunter-Gatherers
+- Copena → Copena Culture
+- Dacia → Dacian Kingdom
+- Desert hunter-gatherers → Desert Hunter-Gatherers
+- Dumonii → Dumnonii
+- Eastern Masurian culture → Eastern Masurian Culture
+- Finno-Ugric taiga hunter-gatherers → Finno-Ugric Taiga Hunter-Gatherers
+- Hadramaut → Kingdom of Hadhramaut
+- Han → Han Dynasty
+- Hindu kingdoms → Hindu Kingdoms
+- Khoiasan → Khoisan
+- Koguryo → Goguryeo
+- Laurel complex → Laurel Complex
+- Mascat → Muscat Region
+- Maya chiefdoms and states → Maya Chiefdoms and States
+- Meroe → Kingdom of Meroë
+- Miller → Miller Culture
+- Milograd culture → Milograd Culture
+- Moche → Moche Culture (Early)
+- Nabatean Kingdom → Nabataean Kingdom
+- Nazca → Nazca Culture (Early)
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific Foraging, Hunting and Fishing Peoples
+- Paleo-Siberian hunter-gatherers → Paleo-Siberian Hunter-Gatherers
+- Pampas cultures → Pampas Cultures
+- Patagonian shellfish and marine mammal hunters → Patagonian Shellfish and Marine Mammal Hunters
+- Plain bison hunters → Plains Bison Hunters
+- Plain-Pottery culture → Plain-Pottery Culture
+- Plateau fichers and hunter gatherers → Plateau Fishers and Hunter-Gatherers
+- Point Peninsula → Point Peninsula Complex
+- Pomeranian culture → Pomeranian Culture
+- Porter → Porter Culture
+- Saami → Sami People
+- Saka Kingdom → Indo-Scythian Kingdoms
+- Sambian-Nothangian culture → Sambian-Nothangian Culture
+- Satavahanihara → Satavahana Empire
+- Savanna hunter-gatherers → Savanna Hunter-Gatherers
+- Simhala → Anuradhapura Kingdom
+- Subarctic forest hunter-gatherers → Subarctic Forest Hunter-Gatherers
+- Suren Kingdom → Suren Family Domain
+- Tasmanian hunter-gatherers → Tasmanian Hunter-Gatherers
+- Teotihuacán → Teotihuacan
+- Western Masurian culture → Western Masurian Culture
+- Xiongnu → Xiongnu Confederacy
+
+PART_OF corrections:
+- Hainan → Han Dynasty
+- Judea → Roman Empire
+- Suren Family Domain → Parthian Empire
+
+--------------------------------------------------
+
+YEAR 100
+========
+Renamed:
+- Khoiasan → Khoisan
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific Foraging, Hunting and Fishing Peoples
+- Plateau fichers and hunter gatherers → Plateau Fishers and Hunter-Gatherers
+- Satavahanihara → Satavahana Kingdom
+- Simhala → Sinhala Kingdom
+- Suren Kingdom → Suren Family/Clan
+
+PART_OF corrections:
+- Boihaenum → Roman Empire
+- Bosporian Kingdom → Roman Empire
+- Dumonii → Roman Empire
+- Hainan → Han
+- Southern Xiongnu → Han
+- Suren Family/Clan → Parthian Empire
+
+--------------------------------------------------
+
+YEAR 200
+========
+Renamed:
+- Axum → Aksum
+- Dumonii → Dumnonii
+- Hadramaut → Hadhramaut
+- Han → Han Dynasty
+- Khoiasan → Khoisan
+- Koguryo → Goguryeo
+- Maya chiefdoms and states → Maya Civilization
+- Meroe → Kingdom of Kush (Meroë)
+- Miller → Miller Culture
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific Foraging, Hunting, and Fishing Peoples
+- Paekche → Baekje
+- Plain bison hunters → Plains Bison Hunters
+- Plateau fichers and hunter gatherers → Plateau Fishers and Hunter-Gatherers
+- Porter → Porter Culture
+- Saka Kingdom → Indo-Scythian Kingdom
+- Satavahanihara → Satavahana Empire
+- Simhala → Anuradhapura Kingdom
+- Suren Kingdom → Suren Clan
+
+PART_OF corrections:
+- Dumnonii → Roman Empire
+- Hainan → Han Dynasty
+- Suren Clan → Parthian Empire
+
+--------------------------------------------------
+
+YEAR 300
+========
+Renamed:
+- Empire of Ghana → Early West African States
+- Gupta Empire → Gupta Kingdom (early period)
+- Hindu kingdoms → Various Hindu Kingdoms (India)
+- Jin → Western Jin Dynasty
+- Khoiasan → Khoisan
+- Koguryo → Goguryeo
+- Meroe → Kingdom of Meroë
+- Miller → Miller Culture
+- Moche → Moche Culture
+- Nazca → Nazca Culture
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific Foraging, Hunting and Fishing Peoples
+- Paekche → Baekje
+- Parthian Empire → Sasanian Empire
+- Plateau fichers and hunter gatherers → Plateau Fishers and Hunter-Gatherers
+- Porter → Porter Culture
+- Rome (Constantinus) → Roman Empire
+- Rome (Diocletianus) → Roman Empire
+- Rome (Galerius) → Roman Empire
+- Rome (Maximian) → Roman Empire
+- Saka Kingdom → Saka Peoples
+- Satavahanihara → Deccan Kingdoms (Post-Satavahana)
+- Simhala → Anuradhapura Kingdom
+- Suren Kingdom → Suren House
+
+PART_OF corrections:
+- Armenia → Roman Empire
+- Dumonii → Roman Empire
+- Hadramaut → Himyarite Kingdom
+- Suren House → Sasanian Empire
+
+--------------------------------------------------
+
+YEAR 400
+========
+Renamed:
+- Jin → Eastern Jin Dynasty
+- Khoiasan → Khoisan
+- Koguryo → Goguryeo
+- Miller → Miller Culture
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Paekche → Baekje
+- Persia → Sasanian Empire
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Porter → Porter Culture
+- Ruanruan → Rouran Khaganate
+- Satavahanihara → Satavahana (defunct by 400 CE)
+- Simhala → Anuradhapura Kingdom
+- Skirii → Scirii
+- Suren Kingdom → Suren family (part of Sasanian Empire)
+
+PART_OF corrections:
+- Hadramaut → Himyarite Kingdom
+- Suren family (part of Sasanian Empire) → Sasanian Empire
+
+--------------------------------------------------
+
+YEAR 500
+========
+Renamed:
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Monte Albàn → Monte Albán
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Teotihuacàn → Teotihuacán
+
+--------------------------------------------------
+
+YEAR 600
+========
+Renamed:
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Guta → Gutes
+- Khoiasan → Khoisan
+- Lombard principalities → Lombard Kingdom
+- Makkura → Makuria
+- Monte Alb?n → Monte Albán
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter gatherers
+- Shaskanka → Gauda Kingdom (Shashanka)
+
+PART_OF corrections:
+- Neustria → Frankish Kingdom
+- Sasanian dependencies → Sasanian Empire
+
+--------------------------------------------------
+
+YEAR 700
+========
+Renamed:
+- Avars → Avar Khaganate
+- Axum → Kingdom of Aksum
+- Bega → Beja people
+- Bulgars → Danube Bulgars
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Cantia → Kingdom of Kent
+- Chalukyas → Chalukya dynasty
+- Chauhans → Chahamana dynasty
+- Chen-La → Chenla Kingdom
+- Cheras → Chera dynasty
+- Cholas → Chola dynasty
+- Cuacasian Albania → Caucasian Albania
+- Czechs → Slavic tribes
+- Danube Bulgars → First Bulgarian Empire
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Eastern Roman Empire → Byzantine Empire
+- Empire of Ghana → Ghana Empire
+- Ethiopian HIghland Peoples → Ethiopian Highland Peoples
+- Frisians → Frisian Kingdom
+- Georgian Kingdom → Kingdom of Kartli
+- Goths → Visigothic Kingdom
+- Göktürks → Second Turkic Khaganate
+- Huari Empire → Wari Empire
+- Kanauj → Kannauj
+- Khazars → Khazar Khaganate
+- Khoiasan → Khoisan
+- Kryvichs → Slavic tribes
+- Kwarezm → Khwarezm
+- Lombard principalities → Kingdom of the Lombards
+- Makkura → Makuria
+- Mataram → Mataram Kingdom
+- Mazun → Oman
+- Monte Alb?n → Monte Albán
+- Moravians → Slavic tribes
+- Nan-Zhao → Nanzhao Kingdom
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Pallavas → Pallava dynasty
+- Pandyas → Pandya dynasty
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Polanes → Slavic tribes
+- Proto-Slavs → Slavic tribes
+- Saami → Sami people
+- Samoyèdes → Samoyedic peoples
+- Severians → Slavic tribes
+- Silla → Silla Kingdom
+- Simhala → Sinhala Kingdom
+- Teotihuacàn → Teotihuacan
+- Tiahuanaco Empire → Tiwanaku Empire
+- Tufan Empire → Tibetan Empire
+- Tungus → Tungusic peoples
+- Vasconia → Duchy of Vasconia
+- Western Gangas → Western Ganga Dynasty
+- Western Gokturk Khaganate → Western Turkic Khaganate
+- Yamato → Yamato period
+
+PART_OF corrections:
+- Armenia → Umayyad Caliphate
+- Caucasian Albania → Umayyad Caliphate
+- Hejaz → Umayyad Caliphate
+- Kingdom of Kartli → Umayyad Caliphate
+- Neustria → Frankish Kingdom
+- Oman → Umayyad Caliphate
+- Sabirs → Khazar Khaganate
+- Uyghurs → Second Turkic Khaganate
+
+--------------------------------------------------
+
+YEAR 800
+========
+Renamed:
+- Asturias → Kingdom of Asturias
+- Avars → Avar Khaganate
+- Axum → Kingdom of Aksum
+- Bantou → Bantu Peoples
+- Britany → Brittany
+- Bulgars → First Bulgarian Empire
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Chen-La → Chenla
+- Dorset → Dorset culture
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Essex → Kingdom of Essex
+- Ests → Estonian tribes
+- Ghana → Ghana Empire
+- Gurjara Pratihara → Gurjara-Pratihara Empire
+- Hainan → Hainan tribes
+- Huari Empire → Wari Empire
+- Irlanda → Ireland
+- Kanem → Kanem Empire
+- Kent → Kingdom of Kent
+- Khazars → Khazar Khaganate
+- Khoiasan → Khoisan
+- Makkura → Makuria
+- Mataram → Medang Kingdom
+- Mercia → Kingdom of Mercia
+- Mon state → Mon States
+- Nan Chao → Nanzhao Kingdom
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Northmen → Norsemen
+- Nothumbria → Kingdom of Northumbria
+- Ouighurs → Uyghur Khaganate
+- Palas → Pala Empire
+- Pallava state → Pallava Kingdom
+- Pandya state → Pandya Kingdom
+- Papou → Papuan Peoples
+- Parhae → Balhae
+- Picts → Pictish Kingdoms
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter gatherers
+- Pyu state → Pyu City-States
+- Rashtrakuta state → Rashtrakuta Empire
+- Scots → Dál Riata
+- Thule → Thule culture
+- Tiahuanaco Empire → Tiwanaku Empire
+- Vallabhi → Maitraka dynasty of Vallabhi
+- Welsh → Welsh Kingdoms
+- Wessex → Kingdom of Wessex
+
+PART_OF corrections:
+- Chauhans → Rajput Clans and Small States
+- Czechs → Slavonic tribes
+- Kingdom of Essex → Mercia
+- Kingdom of Kent → Mercia
+- Kingdom of Northumbria → Mercia
+- Maitraka dynasty of Vallabhi → Gurjara-Pratihara Empire
+
+--------------------------------------------------
+
+YEAR 900
+========
+Renamed:
+- Alwa → Kingdom of Alodia
+- Anasazi → Ancestral Puebloans
+- Arakan → Arakanese kingdoms
+- Asturias → Kingdom of Asturias
+- Axum → Kingdom of Aksum
+- Azandes → Azande
+- Banas → Bana Kingdom
+- Bantou → Bantu peoples
+- Bejas → Beja people
+- Britany → Duchy of Brittany
+- Bulgars → First Bulgarian Empire
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Champa → Kingdom of Champa
+- Chauhans → Chahamana dynasty
+- Chelmia → Chełmno Land
+- Cholas → Chola dynasty
+- Croatian kingdom → Kingdom of Croatia
+- Cushites → Cushitic peoples
+- Danes → Kingdom of Denmark
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Ghana → Ghana Empire
+- Gurjara Pratihara → Gurjara-Pratihara Empire
+- Hindu Shahis → Hindu Shahi dynasty
+- Idrisid Caliphate → Idrisid Dynasty
+- Irlanda → Irish kingdoms
+- Kalinga → Kalinga Kingdom
+- Kanem → Kanem Empire
+- Karluks → Karluk Khaganate
+- Khazars → Khazar Khaganate
+- Khitans → Khitan tribes
+- Khoiasan → Khoisan
+- Kyivan Rus → Kievan Rus'
+- Lambakannas → Anuradhapura Kingdom
+- Makkura → Kingdom of Makuria
+- Mandes → Mande peoples
+- Mataram → Medang Kingdom
+- Mixtecs → Mixtec city-states
+- Mon States → Mon kingdoms
+- Multan → Emirate of Multan
+- Nan Chao → Nanzhao Kingdom
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Nothumbria → Northumbria
+- Ouighurs → Uyghur Khaganate remnants
+- Pagan → Pagan Kingdom
+- Palas → Pala Empire
+- Pandya state → Pandya Kingdom
+- Papou → Papuan peoples
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Rashtrakuta → Rashtrakuta Empire
+- Saffarids → Saffarid Dynasty
+- Scots → Kingdom of Alba
+- Serbia → Serbian Principality
+- Silla → Later Silla
+- Sindh → Emirates of Sindh
+- Somvamsis → Somavamshi dynasty
+- Swedes and Goths → Kingdom of Sweden
+- Thule → Thule people
+- Tiahuanaco Empire → Tiwanaku Empire
+- Tungus → Tungusic peoples
+- Tupis → Tupi peoples
+- Vengi → Eastern Chalukyas of Vengi
+- Welsh → Welsh kingdoms
+- Wessex → Kingdom of Wessex
+- Yamato → Heian Japan
+
+PART_OF corrections:
+- Cyprus → Byzantine Empire
+- Dorset → Wessex
+- Emirate of Multan → Emirates of Sindh
+- Emirate of Sicily → Aghlabid Emirate
+- Essex → Wessex
+- Hainan → Tang Empire
+- Kent → Wessex
+- Lombard duchies → East Francia
+- Mercia → Wessex
+- Mixtec city-states → Mesoamerican city-states and chiefdoms
+- Northumbria → Wessex
+- Picts → Kingdom of Alba
+- Polyanians → Kievan Rus'
+
+--------------------------------------------------
+
+YEAR 1000
+=========
+Renamed:
+- Alwa → Alodia
+- Annam → Dai Viet
+- Aragón → County of Aragon
+- Armenia → Bagratid Armenia
+- Bantou → Bantu Peoples
+- Boethuk → Beothuk
+- Britany → Duchy of Brittany
+- Bulgar Khanate → First Bulgarian Empire
+- Burgandy → Duchy of Burgundy
+- Buwayhid Emirates → Buyid Emirate
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Castilla → County of Castile
+- Chalukya Empire → Western Chalukya Empire
+- Chauhans → Chahamana Dynasty
+- Chola state → Chola Empire
+- Croatia → Kingdom of Croatia
+- Denmark-Norway → Kingdom of Denmark and Norway
+- Dorset → Dorset Culture
+- Dutchy of Benevento → Principality of Benevento
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- England → Kingdom of England
+- Georgia → Kingdom of Georgia
+- Ghana → Ghana Empire
+- Huari Empire → Wari Culture
+- Imperial Japan (Fujiwara) → Imperial Japan
+- Kanem → Kanem Empire
+- Khazars → Khazar Khaganate
+- Khoiasan → Khoisan
+- Korea → Goryeo
+- Kurs → Curonians
+- Kyivan Rus → Kievan Rus'
+- León → Kingdom of León
+- Liao → Liao Dynasty
+- Magyars → Kingdom of Hungary
+- Makkura → Makuria
+- Nan Chao → Kingdom of Dali
+- Navarre → Kingdom of Navarre
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Palas → Pala Empire
+- Peshemegs → Pechenegs
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Poland → Duchy of Poland
+- Pratiharas → Gurjara-Pratihara Dynasty
+- Samis → Sami People
+- Scotland → Kingdom of Scotland
+- Senas → Sena Dynasty
+- Serbia → Principality of Serbia
+- Shirvan → Shirvanshahs
+- Song Empire → Song Dynasty
+- Suomi → Finland (Tribal)
+- Sweden → Kingdom of Sweden
+- Takrur → Tekrur
+- Thule → Thule Culture
+- Tiahuanaco Empire → Tiwanaku Culture
+- Tibet → Tibetan Polities
+- Toltec Empire → Toltec State
+- Venice → Republic of Venice
+- Xixia → Western Xia Dynasty
+
+PART_OF corrections:
+- Arran → Kingdom of Scotland
+- Chahamana Dynasty → Rajput kingdoms
+- Cyprus → Byzantine Empire
+- Duchy of Brittany → Kingdom of France
+- Duchy of Burgundy → Kingdom of France
+- Duchy of Swabia → Holy Roman Empire
+
+--------------------------------------------------
+
+YEAR 1100
+=========
+Renamed:
+- Aragón → Aragon
+- Bantou → Bantu peoples
+- Boethuk → Beothuk
+- Britany → Duchy of Brittany
+- Bulgar Khanate → Volga Bulgaria
+- Burgandy → Duchy of Burgundy
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Castilla → Kingdom of Castile
+- Chandellas → Chandelas of Jejakabhukti
+- Chauhans → Chahamanas of Shakambhari
+- Cholas → Chola Empire
+- Croatia → Kingdom of Croatia
+- Denmark → Kingdom of Denmark
+- Derbent → Emirate of Derbent
+- Dorset → Dorset culture
+- Dutchy of Benevento → Duchy of Benevento
+- England → Kingdom of England
+- Expansionist Kingdom of Merina → Madagascar (various chiefdoms)
+- Ghana → Ghana Empire
+- Huari Empire → Wari culture
+- Hungary → Kingdom of Hungary
+- Imperial Japan (Fujiwara) → Imperial Japan
+- Kakheti-Hereti → Kingdom of Kakheti-Hereti
+- Kanem → Kanem Empire
+- Karkhanids → Karakhanid Khanate
+- Khoiasan → Khoisan
+- Kingdom of Sukhotai → Sukhothai Kingdom
+- Korea → Goryeo Dynasty
+- León → Kingdom of León
+- Liao → Liao Dynasty
+- Makkura → Makuria
+- Maskat → Muscat
+- Mon state → Mon kingdoms
+- Nan Chao → Nanzhao
+- Navarre → Kingdom of Navarre
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Norway → Kingdom of Norway
+- Oghuz → Oghuz Turks
+- Palas → Pala Empire
+- Paramas → Paramaras
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter gatherers
+- Poland → Kingdom of Poland
+- Pratiharas → Gurjara-Pratihara dynasty
+- Prussians → Old Prussians
+- Pyu state → Pyu city-states
+- Scotland → Kingdom of Scotland
+- Senas → Sena dynasty
+- Serbia → Grand Principality of Serbia
+- Shirvan → Shirvanshahs
+- Solankis → Chaulukya dynasty
+- Soomra Emirate → Soomra Dynasty
+- Sweden → Kingdom of Sweden
+- Syunik → Kingdom of Syunik
+- Takrur → Kingdom of Takrur
+- Tashir → Kingdom of Tashir-Dzoraget
+- Thule → Thule culture
+- Tiahuanaco Empire → Tiwanaku culture
+- Toltec Empire → Toltec culture
+- Venice → Republic of Venice
+- Western Chalukyas → Western Chalukya Empire
+- Xixia → Western Xia Dynasty
+
+PART_OF corrections:
+- Armenia → Seljuk Empire
+- Arran → Seljuk Empire
+- Artsakh → Seljuk Empire
+- Cyprus → Byzantine Empire
+- Duchy of Brittany → Kingdom of France
+- Duchy of Burgundy → Kingdom of France
+- Emirate of Derbent → Seljuk Empire
+- Emirate of Tiflis → Seljuk Empire
+- Goghtn → Seljuk Empire
+- Hainan → Song Empire
+- Kingdom of Croatia → Hungary
+- Kingdom of Kakheti-Hereti → Kingdom of Georgia
+- Kingdom of Syunik → Seljuk Empire
+- Kingdom of Tashir-Dzoraget → Seljuk Empire
+- Shirvanshahs → Seljuk Empire
+
+--------------------------------------------------
+
+YEAR 1200
+=========
+Renamed:
+- Aragón → Kingdom of Aragon
+- Armenia → Kingdom of Cilician Armenia
+- Bagan → Pagan Kingdom
+- Bantou → Bantu Peoples
+- Boethuk → Beothuk
+- Britany → Duchy of Brittany
+- Bulgar Khanate → Volga Bulgaria
+- Burgandy → Duchy of Burgundy
+- Buwayhid Emirates → Buyid Emirates
+- Buyiids → Buyid Emirates
+- Caloosahatchee cultureure → Caloosahatchee Culture
+- Castilla → Kingdom of Castile
+- Champa City States → Champa
+- Chola state → Chola Empire
+- Comté de Toulouse → County of Toulouse
+- Cyprus → Kingdom of Cyprus
+- Denmark → Kingdom of Denmark
+- Dorset → Dorset Culture
+- Dutchy of Benevento → Duchy of Benevento
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- Expansionist Kingdom of Merina → Merina Kingdom
+- Georgia → Kingdom of Georgia
+- Ghana → Ghana Empire
+- Hadramaut → Hadramawt
+- Harapunchai → Hariphunchai
+- Hungary → Kingdom of Hungary
+- Ibadites → Ibadi Imamate
+- Ifat → Sultanate of Ifat
+- Imperial Japan (Fujiwara) → Imperial Japan
+- Kanem → Kanem-Bornu Empire
+- Khoiasan → Khoisan
+- Kwarizm-Shah → Khwarazmian Empire
+- León → Kingdom of León
+- Makkura → Makuria
+- Malays → Malay City-States/Kingdoms
+- Mali → Mali Empire
+- Mon state → Mon Kingdoms
+- Navarre → Kingdom of Navarre
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Norway → Kingdom of Norway
+- Other Rus Principalities → Rus Principalities
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Poland → Kingdom of Poland
+- Portugal → Kingdom of Portugal
+- Pyu state → Pyu City-States
+- Scotland → Kingdom of Scotland
+- Sweden → Kingdom of Sweden
+- Takrur → Tekrur
+- Thule → Thule Culture
+- Tibet → Tibetan Kingdoms/Principalities
+- Venice → Republic of Venice
+- Xixia → Western Xia
+- minor Hindu and Buddhist states → Minor Hindu and Buddhist States
+
+PART_OF corrections:
+- County of Toulouse → Kingdom of France
+- Croatia → Kingdom of Hungary
+- Duchy of Benevento → Papal States
+- Duchy of Burgundy → Holy Roman Empire
+- Hainan → Song Empire
+
+--------------------------------------------------
+
+YEAR 1279
+=========
+Renamed:
+- Abdelouadides → Abd al-Wadid Sultanate
+- Alwa → Kingdom of Alwa
+- Aragón → Crown of Aragon
+- Bantou → Bantu peoples
+- Benin → Kingdom of Benin
+- Bornu-Kanem → Kanem-Bornu Empire
+- Britany → Duchy of Brittany
+- Bulgar Khanate → Volga Bulgaria
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Castile → Crown of Castile
+- Chola state → Chola Dynasty
+- Cyprus → Kingdom of Cyprus
+- Denmark → Kingdom of Denmark
+- Dorset → Dorset culture
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- English territory → England
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Merina Kingdom
+- France → Kingdom of France
+- Georgia → Kingdom of Georgia
+- Granada → Emirate of Granada
+- Great Khanate → Yuan Dynasty
+- Hungary → Kingdom of Hungary
+- Kashmir and Ladakh → Kashmir and Ladakh kingdoms
+- Kediri → Kediri Kingdom
+- Khoiasan → Khoisan
+- Lithuania → Grand Duchy of Lithuania
+- Luva → Luwa Kingdom
+- Madagascar → Madagascan kingdoms and chiefdoms
+- Makkura → Makuria
+- Mali → Mali Empire
+- Mamluke Sultanate → Mamluk Sultanate
+- Merinides → Marinid Sultanate
+- Mixtec Empire → Mixtec city-states
+- Muscat → Imamate of Oman
+- Navarre → Kingdom of Navarre
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Norway → Kingdom of Norway
+- Novgorod → Novgorod Republic
+- Orissa → Eastern Ganga Dynasty
+- Pagan → Pagan Kingdom
+- Pandya state → Pandya Empire
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Poland → Kingdom of Poland
+- Portugal → Kingdom of Portugal
+- Ryazan → Principality of Ryazan
+- Scotland → Kingdom of Scotland
+- Seljuk Caliphate → Sultanate of Rum
+- Serbia → Kingdom of Serbia
+- Shoa → Sultanate of Showa
+- Shogun Japan (Kamakura) → Kamakura Shogunate
+- Siberians → Siberian peoples
+- Sicily → Kingdom of Sicily
+- Sinhalese kingdom → Kingdom of Dambadeniya
+- Sukhothai → Sukhothai Kingdom
+- Sweden → Kingdom of Sweden
+- Teutonic Knights → State of the Teutonic Order
+- Thule → Thule people
+- Tibet → Tibetan polities
+- Touareg → Tuareg people
+- Trebizond → Empire of Trebizond
+- Venice → Republic of Venice
+- Yemen → Rasulid Sultanate and other Yemeni states
+- Zapotec Empire → Zapotec city-states
+- Đại Việt → Đại Việt (Trần Dynasty)
+
+PART_OF corrections:
+- Chagatai Khanate → Mongol Empire
+- Chola Dynasty → Pandya Empire
+- Hadramaut → Rasulid Sultanate and other Yemeni states
+- Hainan → Yuan Dynasty
+- Ilkhanate → Mongol Empire
+- Khanate of the Golden Horde → Mongol Empire
+- Kingdom of Sicily → Crown of Aragon
+- Principality of Ryazan → Khanate of the Golden Horde
+- Sultanate of Rum → Ilkhanate
+- Yuan Dynasty → Mongol Empire
+
+--------------------------------------------------
+
+YEAR 1300
+=========
+Renamed:
+- Alwa → Kingdom of Alodia
+- Aragón → Crown of Aragon
+- Bantou → Bantu peoples
+- Benin → Kingdom of Benin
+- Bornu-Kanem → Kanem-Bornu Empire
+- Britany → Duchy of Brittany
+- Bulgar Khanate → Second Bulgarian Empire
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Castile → Crown of Castile
+- Chola state → Chola Empire
+- Cyprus → Kingdom of Cyprus
+- Denmark → Kingdom of Denmark
+- Dorset → Dorset culture
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- English territory → Kingdom of England
+- Ethiopia → Solomonic Dynasty (Ethiopia)
+- Expansionist Kingdom of Merina → Madagascar chiefdoms
+- France → Kingdom of France
+- Georgia → Kingdom of Georgia
+- Granada → Emirate of Granada
+- Great Khanate → Yuan Dynasty
+- Hungary → Kingdom of Hungary
+- Kediri → Kediri Kingdom
+- Khoiasan → Khoisan
+- Lithuania → Grand Duchy of Lithuania
+- Makkura → Kingdom of Makuria
+- Mali → Mali Empire
+- Mamluke Sultanate → Mamluk Sultanate (Cairo)
+- Mixtec Empire → Mixtec kingdoms
+- Morocco → Marinid Sultanate
+- Muscat → Imamate of Oman
+- Navarre → Kingdom of Navarre
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Norway → Kingdom of Norway
+- Novgorod → Novgorod Republic
+- Orissa → Eastern Ganga Dynasty
+- Pagan → Pagan Kingdom
+- Pandya state → Pandya Empire
+- Plain bison hunters → Plains bison hunters
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Poland → Kingdom of Poland
+- Portugal → Kingdom of Portugal
+- Raška → Kingdom of Serbia
+- Ryazan → Principality of Ryazan
+- Samis → Sami people
+- Scotland → Kingdom of Scotland
+- Seljuk Caliphate → Sultanate of Rum
+- Shoa → Kingdom of Shoa
+- Shogun Japan (Kamakura) → Kamakura Shogunate
+- Siberians → Siberian peoples
+- Sicily → Kingdom of Sicily (Trinacria)
+- Sinhalese kingdom → Kingdom of Dambadeniya
+- Sukhothai → Sukhothai Kingdom
+- Sweden → Kingdom of Sweden
+- Teutonic Knights → State of the Teutonic Order
+- Thule → Thule culture
+- Trebizond → Empire of Trebizond
+- Venice → Republic of Venice
+- Zapotec Empire → Zapotec kingdoms
+
+PART_OF corrections:
+- Duchy of Brittany → Kingdom of France
+- Hainan → Yuan Dynasty
+- Kingdom of Shoa → Solomonic Dynasty (Ethiopia)
+- Kingdom of Sicily (Trinacria) → Crown of Aragon
+- Sultanate of Rum → Ilkhanate
+- Tibet → Yuan Dynasty
+
+--------------------------------------------------
+
+YEAR 1400
+=========
+Renamed:
+- Bantou → Bantu peoples
+- Bornu-Kanem → Kanem–Bornu Empire
+- Bosnia → Kingdom of Bosnia
+- Britany → Duchy of Brittany
+- Caloosahatchee cultureure → Caloosahatchee culture
+- Castile → Crown of Castile
+- Cyprus → Kingdom of Cyprus
+- Dorset → Dorset culture
+- Eastern North Amercian hunter-gatherers → Eastern North American hunter-gatherers
+- English territory → England
+- Ethiopia → Ethiopian Empire
+- France → Kingdom of France
+- Georgia → Kingdom of Georgia
+- Granada → Nasrid Kingdom of Granada
+- Great Khanate → Northern Yuan Dynasty
+- Hadramaut → Hadhramaut
+- Khoiasan → Khoisan
+- Kingdom of Hungary → Hungary
+- Makkura → Makuria
+- Mali → Mali Empire
+- Mamluke Sultanate → Mamluk Sultanate (Cairo)
+- Mixtec Empire → Mixtec kingdoms
+- Moldova → Principality of Moldavia
+- Morocco → Marinid Sultanate
+- Navarre → Kingdom of Navarre
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific foraging, hunting and fishing peoples
+- Novgorod → Novgorod Republic
+- Orissa → Gajapati Kingdom
+- Plateau fichers and hunter gatherers → Plateau fishers and hunter-gatherers
+- Poland-Lithuania → Polish–Lithuanian Union
+- Portugal → Kingdom of Portugal
+- Principality of Wallachia → Wallachia
+- Sardinia → Kingdom of Sardinia
+- Scotland → Kingdom of Scotland
+- Shoa → Shewa
+- Shogun Japan (Kamakura) → Muromachi Japan
+- Sicily → Kingdom of Sicily
+- Sinhalese kingdom → Kingdom of Gampola
+- Sukhothai → Sukhothai Kingdom
+- Teutonic Knights → State of the Teutonic Order
+- Thule → Thule culture
+- Trebizond → Empire of Trebizond
+- Venice → Republic of Venice
+- Zapotec Empire → Zapotec city-states
+
+PART_OF corrections:
+- Hainan → Ming Dynasty
+- Kingdom of Sicily → Aragón
+- Shewa → Ethiopian Empire
+
+--------------------------------------------------
+
+YEAR 1492
+=========
+Renamed:
+- A'i Cofán/Kofán → Cofán
+- Abenaki / Abénaquis → Abenaki
+- Abitibiwinni Aki → Abitibiwinni (Algonquin)
+- Aceh → Pasai Sultanate
+- Acho Dene Koe → Acho Dene Koe (Slavey)
+- Acjachemen (Juaneño) → Acjachemen
+- Ahtna Nenn’ → Ahtna
+- Ahé (Kawahib) → Ahé
+- Akan → Akan States
+- Alutiiq (Sugpiaq) → Alutiiq
+- Anishinabewaki ᐊᓂᔑᓈᐯᐗᑭ → Anishinaabe
+- Apalachees → Apalachee
+- Arabs → Arab peoples
+- Aragón → Crown of Aragon
+- Arakan → Kingdom of Mrauk-U (Arakan)
+- Aseniwuche Winewak (Rocky Mountain) → Rocky Mountain Cree
+- Atakapa Ishak Chawasha → Atakapa
+- Attiwonderonk (Neutral) → Neutral Nation
+- Australian aboriginal hunter-gatherers → Australian Aboriginal peoples
+- Ayutthaya → Ayutthaya Kingdom
+- Ayuukjä'äy (Mixe) → Mixe
+- Aónikenk (Tehuelche) → Tehuelche
+- Bantou → Bantu peoples
+- Beaver → Dane-zaa
+- Benin → Kingdom of Benin
+- Bia Mbyá → Mbyá Guaraní
+- Bidar → Bidar Sultanate
+- Bijapur → Bijapur Sultanate
+- Bodéwadmiakiwen (Potawatomi) → Potawatomi
+- Bornu-Kanem → Bornu Empire
+- Cabiyari/Kawiyarí → Cabiyari
+- Cambodia → Khmer Empire
+- Canela Apanyekrá → Canela (Apanyekrá)
+- Cape Fear → Cape Fear Indians
+- Carcross/Tagish First Nation (BC) → Tagish and Tlingit (Carcross/Tagish)
+- Carcross/Tagish First Nation (Yukon) → Tagish and Tlingit (Carcross/Tagish)
+- Cascades → Cascades people
+- Castille → Crown of Castile
+- Cayuse, Umatilla and Walla Walla → Cayuse, Umatilla, Walla Walla
+- Central Pomo → Pomo (Central)
+- Ch'orti' → Ch'orti' Maya
+- Chahta Yakni (Choctaw) → Choctaw
+- ChalAt’i’lo t’sikAti (Chalat’) → Chalat'
+- Cherokee (Oklahoma) → Cherokee
+- Chikashsha Yaki (Chickasaw) → Chickasaw
+- Chimariko (territory) → Chimariko
+- Chitonahua/Murunahua → Murunahua
+- Choctaw (Oklahoma) → Choctaw
+- Chontal de Guerrero – Tuxteco → Chontal of Guerrero
+- Comca’ac (Seri) → Seri
+- Confederated Tribes of Grand Ronde → Grand Ronde Tribes (various)
+- Confederated Tribes of Siletz Indians → Siletz Tribes (various)
+- Confederated Villages of Lisjan → Ohlone (Lisjan)
+- Congo → Kingdom of Kongo
+- Coos, Lower Umpqua, Siuslaw → Coos, Lower Umpqua, and Siuslaw Peoples
+- Coyutecos (Nahua) → Coyutecos
+- Cree → Cree Nations
+- Cyprus → Kingdom of Cyprus
+- Dakeł Keyoh (ᑕᗸᒡ ᗲᘏᑋ) → Dakelh
+- Dau Nom Wintu → Wintu
+- Dau Pom Wintu → Wintu (Dau Pom)
+- Deg Xit'an Ngan' (Deg Xit'an) → Deg Hit'an
+- Dena'ina Ełnena → Dena'ina
+- Denendeh (Dënësųłinë́ Nëné) → Dënësųłinë́ Nëné (Chipewyan)
+- Denmark-Norway → Kalmar Union
+- Dokapuara (Tuyuca) → Tuyuca
+- Dyo'xaiya-o-Ivo'tsa (Okaina) → Okaina
+- Eastern Mono/Monache → Eastern Mono
+- Eastern Nehântick → Eastern Niantic
+- Eastern Shawnee (Oklahoma) → Shawnee
+- Eduria (Taiwano) → Taiwano
+- Emberá Katío/Eyabida → Emberá Katío
+- Emirate of the White Sheep Turks → Ak Koyunlu
+- Enenlhet-Toba → Toba (Qom)
+- England → Kingdom of England
+- Envuga (Kawahib) → Kawahib
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Kingdom of Merina
+- Fernandeño Tataviam → Tataviam
+- Georgia → Kingdom of Georgia
+- Gitga’at Lax Yuup → Gitga’at
+- Gitx̱san Lax̱yip → Gitxsan
+- Golkonda → Golkonda Sultanate
+- Gondwana → Gondwana Kingdom
+- Guarijío/Guarijó → Guarijío
+- Guasaves/Tamazulas → Guasave
+- Guna of Wargandí → Guna
+- Gwich'in Nành → Gwich'in
+- Gwitch'in Settlement Region → Gwich'in
+- Günün a atük (Günün a küna) → Günün a küna
+- Haida Gwaii → Haida
+- Henîa-Kamiare → Henîa-Kamiare (Comechingón)
+- Hiaitsiihi → Cheyenne
+- Ho-de-no-sau-nee-ga (Haudenosaunee) → Haudenosaunee (Iroquois Confederacy)
+- Huasteco/Teenek → Huastec
+- Hul'qumi'num Treaty Group → Hul'qumi'num Peoples
+- Hupd'äh → Hupd'äh (Hupda)
+- Hñähñu (Otomí) → Otomí
+- Ikoots/Kunajts/Ikoojts (Huave) → Huave
+- Inikana/Kukama Kukamiria/Kokama → Kukama-Kukamiria
+- Iowa (Oklahoma) → Iowa
+- Ishir Ybytoso → Ishir
+- Ixil → Ixil Maya
+- Juhup-Yuju/Yuhupdëh → Juhup-Yuju
+- Juma (Kawahib) → Juma
+- Jupaú (Kawahib) → Kawahib
+- Kalinago (Island Carib) → Kalinago
+- Kambeba/Omagua → Omagua
+- Kanienʼkehá꞉ka (Mohawk) → Mohawk
+- Karajá do Norte → Karajá
+- Karapana/Muteamasa → Karapanã
+- Kaska Dena Kayeh → Kaska Dena
+- Kauwets'a:ka → Kauwets'a:ka (Mohave)
+- Kaw (Oklahoma) → Kaw
+- Kawahib (Parintintin) → Kawahib
+- Ket Chonhab’ Kob’a (Chuj) → Chuj Maya
+- Khoiasan → Khoisan peoples
+- Kichwa (Amazónico) → Amazonian Kichwa
+- Kichwa Lamista → Kichwa (Lamista)
+- Kichwa Santarrosino → Santarrosino Kichwa
+- Kichwa del Río Napo → Kichwa (Río Napo)
+- Kichwa del Río Pastaza → Kichwa (Río Pastaza)
+- Kichwa del Río Tigre → Kichwa (Río Tigre)
+- Kiowa-Comanche-Apache (Oklahoma) → Kiowa, Comanche, Apache
+- Kl'bal Pom Wintu → Wintu
+- Koasati (Coushatta) → Koasati
+- Kogui/Kaggabba → Kogui
+- Kojomk'awi (Konkow) → Konkow
+- Kriol → Indigenous Peoples of Belize/Central America (Ancestral Kriol)
+- Ktunaxa ɁamakɁis → Ktunaxa
+- Kubéwa/Cubeo → Cubeo
+- Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom) → Hawaiian Islands (Independent Chiefdoms)
+- K’asho Got’ine → K’asho Got’ine (Gwichya Gwich'in)
+- K’áálǫ Got’ine → K’áálǫ Got’ine (Mountain Dene)
+- K’ómoks → K'ómoks
+- Lemhi-Shoshone → Lemhi Shoshone
+- Lhaq’temish (Lummi) → Lummi
+- Lower Chinook → Chinook (Lower)
+- Magüta/Ticuna → Ticuna
+- Malacca → Sultanate of Malacca
+- Mandan, Hidatsa, and Arikara → Mandan, Hidatsa, Arikara
+- Massa-adchu-es-et (Massachusett) → Massachusett
+- Matetamãe/Cinta Larga → Cinta Larga
+- Matsés (Mayoruna) → Matsés
+- Maya Yucateco → Yucatec Maya
+- Mbya → Mbyá Guaraní
+- Me-Wuk (Central Sierra Miwok) → Miwok (Central Sierra)
+- Me-Wuk (Lake Miwok) → Lake Miwok
+- Me-Wuk (Southern Sierra Miwok) → Southern Sierra Miwok
+- Mexicanero (Nahuas) → Nahuas
+- Meškwahki·aša·hina (Fox) → Fox (Meskwaki)
+- Me̱'pha̱a̱ (Tlapaneco) → Tlapanec
+- Mi'kma'ki → Mi'kmaq
+- Miami (Oklahoma) → Miami
+- Michif Piyii (Métis) → Indigenous Peoples (Proto-Métis)
+- Miwkoʔ Waaliʔ → Miwok (Central Sierra)
+- Modoc (Oklahoma) → Modoc
+- Mount Tabor Indian Community → Mount Tabor Indian Community (ancestral peoples)
+- Mountain Métis → Indigenous Peoples (Proto-Métis)
+- Munsee Lenape → Munsee (Lenape)
+- Muscogee (Oklahoma) → Muscogee (Creek)
+- Muteamasa (Karapanã) → Karapanã
+- Muwekma → Ohlone (Muwekma)
+- Mvskoke (Muscogee / Creek) → Muscogee (Creek) Confederacy
+- Mwenemutapa → Mutapa Empire
+- Mánekenk/Haush → Haush
+- NWT Métis Nation → Métis (Northwest Territories)
+- Nahua ( Morelos, Puebla, Tlaxcala, Veracruz, Hidalgo, San Luis Potosi) → Nahuas
+- Nahua (Guerrero) → Nahuas
+- Nahua (Mexico) → Nahuas
+- Nahua → Nahua Peoples
+- Nanrantsouak → Norridgewock (Abenaki)
+- Navarre → Kingdom of Navarre
+- Ndee/Nnēē: (Western Apache) → Western Apache
+- Ndongo → Kingdom of Ndongo
+- Ndé Kónitsąąíí Gokíyaa (Lipan Apache) → Lipan Apache
+- Nentego (Nanticoke) → Nanticoke
+- Newe (Western Shoshone) → Western Shoshone
+- Ngi-iva (Popoloca) → Popoloca
+- Nicarao/Nahoa → Nicarao
+- Niitsítpiis-stahkoii ᖹᐟᒧᐧᐨᑯᐧ ᓴᐦᖾᐟ (Blackfoot / Niitsítapi ᖹᐟᒧᐧᒣᑯ) → Blackfoot Confederacy
+- Nimiipuu (Nez Perce) → Nez Perce
+- Nom Ti Pom Wintu → Wintu (Nom Ti Pom)
+- Northeastern Pomo → Pomo (Northeastern)
+- Nunatsiavut → Labrador Inuit
+- NunatuKavut → Inuit of NunatuKavut
+- Nunavik → Inuit of Nunavik
+- Nuwuvi (Southern Paiute) → Southern Paiute
+- Nyvukagmit (Naukan) → Naukan Yupik
+- Náayerite (Cora) → Cora
+- Núu-agha-tʉvʉ-pʉ̱ (Ute) → Ute
+- Nłeʔkepmx Tmíxʷ (Nlaka'pamux) → Nlaka'pamux
+- Nʉmʉnʉʉ (Comanche) → Comanche
+- O-ga-xpa Ma-zhoⁿ (O-ga-xpa) → Omaha
+- Onundagaonoga (Onondaga) → Onondaga
+- Onöndowa'ga:' (Seneca) → Seneca
+- Osage (Oklahoma) → Osage
+- Otoe-Missouria (Oklahoma) → Otoe-Missouria
+- Ottawa (Oklahoma) → Ottawa
+- Oyo → Oyo Empire
+- Očhéthi Šakówiŋ → Očhéthi Šakówiŋ (Sioux)
+- Paipai (Akwa'ala) → Paipai
+- Papua New Guinea → Indigenous Peoples of Papua New Guinea
+- Patamona/Ingarikó → Patamona
+- Pawnee (Oklahoma) → Pawnee
+- Payómkawichum (Luiseño) → Luiseño
+- Peoria (Oklahoma) → Peoria
+- Philippines → Indigenous Peoples and Sultanates of the Philippines
+- Piipaash (Maricopa) → Maricopa
+- Pipa Aha Macav (Mojave) → Mojave
+- Pit River → Pit River Tribe
+- Ponca (Oklahoma) → Ponca
+- Popoluca (mixe-zoque) → Popoluca
+- Poqomchi’ → Poqomchi’ Maya
+- Powhatan → Powhatan Confederacy
+- Pueblos → Pueblo peoples
+- Punjab → Punjab region
+- P’urhépecha → Purépecha Empire
+- Q'eqchi' → Q'eqchi' Maya
+- Quechan (Kwatsáan) → Quechan
+- Quw'utsun → Cowichan
+- Rajastan → Rajput States (Rajasthan)
+- Rarámuri (Tarahumara-Guarijio) → Rarámuri (Tarahumara)
+- Resighini Rancheria (Yurok) → Yurok
+- Ryazan → Grand Principality of Ryazan
+- Sac and Fox (Oklahoma) → Sac and Fox
+- Sahtu Dene and Metis → Sahtu Dene
+- Sahtú Got’ine → Sahtú Got’ine (Hare Dene)
+- Salish Kootenai (Flathead) → Salish Kootenai
+- Schitsu’umsh (Coeur d’Alene) → Coeur d’Alene
+- Scottland → Kingdom of Scotland
+- Seminole Tribe of Florida (Big Cypress Reservation) → Muscogee (Creek) and related groups (Ancestral Seminole)
+- Seminole Tribe of Florida (Hollywood Reservation) → Muscogee (Creek) and related groups (Ancestral Seminole)
+- Seminole Tribe of Florida (Immokalee Reservation) → Muscogee (Creek) and related groups (Ancestral Seminole)
+- Seminole Tribe of Florida (Tampa Reservation) → Seminole
+- Shiwinna (Zuni) → Zuni
+- Shoalwater Bay → Shoalwater Bay Tribe
+- Sicaog (Saukiog) → Saukiog
+- Siekopa’aiInte/Aido-Pãi (Secoya) → Secoya
+- Siginygmit (Sireniki) Yupik → Sireniki Yupik
+- Siria-masã (Siriano) → Siriano
+- Skaruhreh/Tuscarora (North Carolina) → Tuscarora
+- Skwxwú7mesh-ulh Temíx̱w (Squamish) → Squamish
+- So'to (Yekuana) → Yekuana
+- Somi Se'k (Esto’k Gna) → Esto’k Gna
+- Songhai → Songhai Empire
+- Southeastern Pomo → Pomo (Southeastern)
+- St̓át̓imc Tmicw (St'at'imc) → St'at'imc
+- Sultanate of Delhi → Delhi Sultanate (Lodi Dynasty)
+- Surui Paiter → Suruí Paiter
+- Syilx tmixʷ (Okanagan) → Okanagan
+- S’atsoyaha (Yuchi) → Yuchi
+- S’ólh Téméxw (Stó:lō) → Stó:lō
+- Taiwan → Indigenous Peoples of Taiwan
+- Tamien Nation → Tamien (Ohlone)
+- Tampachoa (Mansos) → Mansos
+- Tapieté/Guaraní-Ñandeva → Tapieté
+- Tekohá (Guarani) → Guarani
+- Tekohá (Paĩ Tavytera/Kaiowá) → Paĩ Tavytera
+- Tekohá (Ñandeva - Avá Guaraní) → Ñandeva (Avá Guaraní)
+- Teutonic Knights → State of the Teutonic Order
+- Te’mexw Treaty Association → Coast Salish Peoples (Te'mexw)
+- Thule → Thule people
+- Tolowa Dee-ni’ → Tolowa
+- Tontotuna (Totoró) → Totoró
+- Ts'msyen La̱xyuup (Tsimshian) → Tsimshian
+- Tsa'chila → Tsáchila
+- Tsase/Piapoco → Piapoco
+- Tse’khene → Sekani
+- Tsuu T'ina → Tsuut'ina
+- Twana/Skokomish → Twana (Skokomish)
+- Tzjon Non/ Tzo'tyio (Amuzgo) → Amuzgo
+- Tāłtān Konelīne (Tahltan) → Tahltan
+- Tłı̨chǫ Ndè → Tłı̨chǫ (Dogrib)
+- Umoⁿhoⁿ (Omaha) → Omaha
+- Umukomasã/Desana → Desana
+- Ungazigmit (Chaplino) Yupik → Chaplino Yupik
+- Vijayanagara → Vijayanagara Empire
+- Waccamaw (Woccon) → Waccamaw
+- Wakuenai/Walimanai (Kuripako) → Kuripako
+- Wallmapu (Mapuche) → Mapuche
+- Wanano/Kotiria → Wanano
+- Wapishana/Wapixana → Wapishana
+- Wari’ → Wari' people
+- Wasco and Wishram → Wasco-Wishram
+- Washtáge Moⁿzháⁿ (Kaw / Kansa) → Kaw (Kansa)
+- Wattasid Caliphate → Wattasid Sultanate
+- Waípinõmakã (Bará) → Bará
+- Wašišiw Ɂítdeʔ (Washoe) → Washoe
+- Weenhayek/Wichí → Wichí
+- Wendake-Nionwentsïo → Huron-Wendat Confederacy
+- Western Mono/Monache → Western Mono
+- Westo → Westo (Proto-Westo)
+- White Horde → Successor States of the White Horde
+- White River-Kluane → Kluane First Nation
+- WiYaPeMiAk (Weapemeoc-Yeopim) → Weapemeoc
+- Wichita-Caddo-Delaware (Oklahoma) → Wichita, Caddo, Delaware
+- Winaq Qo’ (Mam) → Mam Maya
+- Winikon bä lojon/Xk’ukwits/Ajlumob/Otulob (Ch'ol) → Ch'ol Maya
+- Winnimem Wintu → Wintu
+- Wintʰu• Po•m (Northern Wintu) → Wintu
+- Wixárika (Huichol) → Huichol
+- Wolastoqiyik Wahsipekuk (Maliseet) → Maliseet (Wolastoqiyik)
+- Wyandot (Anderdon) → Wyandot
+- Wyandotte (Oklahoma) → Wyandot
+- Xawiƚƚ kwñchawaay (Cocopah) → Cocopah
+- Yamayeka (Yamaye) → Yamaye (Taino)
+- Ye"pâ-masa → Ye'pâ-masa (Desana)
+- Yemen → Yemeni Imamates and Sultanates
+- Yihamwo (Yagua) → Yagua
+- Yoeme (Yaqui) → Yaqui
+- Yuhaviatam/Maarenga’yam (Serrano) → Serrano
+- Yup’ik/Cup’ik → Yup'ik
+- ZioBain (Siona) → Siona
+- Zoró/Pangyjej → Zoró
+- ditidaqiic̓aq disib̓aʔk (Ditidaht) → Ditidaht
+- np̓əšqʷáw̓səxʷ (Wenatchi) → Wenatchi
+- nuučaan̓uuɫɁatḥ nism̓a (Nuu-chah-nulth) → Nuu-chah-nulth
+- pʌʌsíʌhʌ (Andoque/Paasiaja) → Andoque
+- sc̓əwaθenaɁɬ təməxʷ (Tsawwassen) → Tsawwassen
+- snʕickstx tmxʷúlaʔxʷ (Sinixt) → Sinixt
+- sq̓əc̓iy̓aɁɬ təməxʷ (Katzie) → Katzie
+- səl̓ilwətaɁɬ təməxʷ (Tsleil-Waututh) → Tsleil-Waututh
+- x̣àʼisla w̓áwís (Haisla) → Haisla
+- Á,LEṈENEȻ ȽTE (W̱SÁNEĆ) → W̱SÁNEĆ (Saanich)
+- Älsé (Alsea) → Alsea
+- Ñuu Savi (Mixtecapan) → Mixtec
+- Ópata (Tegüima-Eudebe-Hoba) → Ópata
+- ᓀᐦᐃᔭᐤ ᐊᐢᑭᕀ Nêhiyaw-Askiy (Plains Cree) → Plains Cree
+- 𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage) → Osage
+
+PART_OF corrections:
+- Accomack → Powhatan Confederacy
+- Appamattuck → Powhatan Confederacy
+- Arosaguntacook → Wabanaki Confederacy
+- Calvas → Inca Empire
+- Chankas → Inca Empire
+- Chesapeake → Powhatan Confederacy
+- Chickahominy → Powhatan Confederacy
+- Chimú → Inca Empire
+- Crimean Khanate → Ottoman Empire
+- Cuica → Inca Empire
+- Huancas → Inca Empire
+- Huaylas → Inca Empire
+- Karanki → Inca Empire
+- Killaka Asanajaqi → Inca Empire
+- Kingdom of Cyprus → Republic of Venice
+- Kolla → Inca Empire
+- Lickanantay → Inca Empire
+- Mazahua → Aztec Empire (Triple Alliance)
+- Mohawk → Haudenosaunee (Iroquois Confederacy)
+- Nahuas → Aztec Empire (Triple Alliance)
+- Nahuas → Aztec Empire (Triple Alliance)
+- Nahuas → Aztec Empire (Triple Alliance)
+- Nahuas → Aztec Empire (Triple Alliance)
+- Nahuas → Aztec Empire (Triple Alliance)
+- Occohannock → Powhatan Confederacy
+- Oglala → Očhéthi Šakówiŋ
+- Omaguaca → Inca Empire
+- Onondaga → Iroquois Confederacy
+- Otavalo → Inca Empire
+- Panzaleo → Inca Empire
+- Paspahegh → Powhatan Confederacy
+- Puruwá → Inca Empire
+- Qhara Qhara → Inca Empire
+- Quillacinga → Inca Empire
+- Quiyoughcohannock → Powhatan Confederacy
+- Saraguro → Inca Empire
+- Seneca → Iroquois Confederacy
+- Sweden → Kalmar Union
+- Tomabela → Inca Empire
+- Wari' people → Inca Empire
+- Warraskoyack → Powhatan Confederacy
+- Yaros → Inca Empire
+
+--------------------------------------------------
+
+YEAR 1500
+=========
+Renamed:
+- Alwa → Alodia
+- Bantou → Bantu Peoples
+- Bengal → Bengal Sultanate
+- Benin → Benin Empire
+- Bornu-Kanem → Bornu Empire
+- Britany → Duchy of Brittany
+- Burmese kingdoms → Burmese Kingdoms
+- Cambodia → Khmer Kingdom
+- Cherookee → Cherokee
+- Congo → Kingdom of Kongo
+- Cyprus → Kingdom of Cyprus
+- Emirate of the White Sheep Turks → Aq Qoyunlu
+- England → Kingdom of England
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Madagascar
+- France → Kingdom of France
+- Funj → Funj Sultanate
+- Georgia → Kingdoms of Georgia
+- Golden Horde → Great Horde
+- Hafsid Caliphate → Hafsid Sultanate
+- Imperial Hungary → Kingdom of Hungary
+- Iroquois → Iroquois Nations
+- Japan → Japan (Sengoku period)
+- Khoiasan → Khoisan
+- Korea → Joseon Dynasty
+- Laos → Lan Xang
+- Malacca → Sultanate of Malacca
+- Mali → Mali Empire
+- Mamluke Sultanate → Mamluk Sultanate (Cairo)
+- Ming Chinese Empire → Ming Dynasty
+- Mixtec Empire → Mixtec Kingdoms
+- Muscat → Imamate of Oman
+- Mwenemutapa → Mutapa Empire
+- Navarre → Kingdom of Navarre
+- Ndongo → Kingdom of Ndongo
+- North American Pacifi foraging, hunting and fishing peoples → North American Pacific Foraging, Hunting and Fishing Peoples
+- Novgorod-Seversky → Principality of Novgorod-Seversky
+- Orissa → Gajapati Kingdom
+- Oyo → Oyo Empire
+- Pegu → Hanthawaddy Kingdom
+- Plain bison hunters → Plain Bison Hunters
+- Plateau fichers and hunter gatherers → Plateau Fishers and Hunter-Gatherers
+- Poland-Lithuania → Kingdom of Poland and Grand Duchy of Lithuania
+- Portugal → Kingdom of Portugal
+- Pskov → Pskov Republic
+- Rajastan → Rajput States
+- Ryazan → Principality of Ryazan
+- Savanna hunter-gatherers → Savanna Hunter-Gatherers
+- Scottland → Kingdom of Scotland
+- Songhai → Songhai Empire
+- Subarctic forest hunter-gatherers → Subarctic Forest Hunter-Gatherers
+- Sultanate of Delhi → Delhi Sultanate (Lodi Dynasty)
+- Swiss Confederation → Old Swiss Confederacy
+- Taiwan → Indigenous Tribes of Taiwan
+- Tasmanian hunter-gatherers → Tasmanian Hunter-Gatherers
+- Teutonic Knights → State of the Teutonic Order
+- Thule → Thule People
+- Timurid Emirates → Timurid Empire (Fragmented)
+- Tlinoit → Tlingit
+- Venice → Republic of Venice
+- Vijayanagara → Vijayanagara Empire
+- Wattasid Caliphate → Wattasid Sultanate
+- Zayyanid Caliphate → Zayyanid Sultanate
+
+PART_OF corrections:
+- Aragón → Crown of Castile and Aragon
+- Castille → Crown of Castile and Aragon
+- Duchy of Brittany → France
+- Guanches → Crown of Castile and Aragon
+- Kingdom of Cyprus → Venice
+
+--------------------------------------------------
+
+YEAR 1530
+=========
+Renamed:
+- Aaniiih → Aaniiih (Gros Ventre)
+- Abnaki → Abenaki
+- Acaxea → Acaxee
+- Aceh → Aceh Sultanate
+- Adal → Adal Sultanate
+- Ahmadnagar → Ahmadnagar Sultanate
+- Akan → Akan States
+- Alabama → Alabama (tribe)
+- Assiniboin → Assiniboine
+- Athabaskan → Athabaskan Peoples
+- Ayutthaya → Ayutthaya Kingdom
+- Bagirmi → Bagirmi Kingdom
+- Bengal → Bengal Sultanate
+- Benin → Benin Empire
+- Bidar → Bidar Sultanate
+- Bijapur → Bijapur Sultanate
+- Blackfoot → Blackfoot Confederacy
+- Bornu-Kanem → Bornu Empire
+- Britany → Duchy of Brittany
+- Bukara Khanate → Bukhara Khanate
+- Caddo → Caddo Confederacy
+- Cahitas → Cahita
+- Cahulia → Coahuiltecan
+- Caohuiltecs → Coahuiltecan
+- Caxcane → Caxcan
+- Chicaksaw → Chickasaw
+- Chtimacha → Chitimacha
+- Cochimà → Cochimí
+- Congo → Kingdom of Kongo
+- Costanoan → Ohlone (Costanoan)
+- Cuba (Spain) → Cuba
+- Darfur → Darfur Sultanate
+- Delaware → Lenape (Delaware)
+- England and Ireland → Kingdom of England and Lordship of Ireland
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Merina Kingdom
+- Eyaq → Eyak
+- Flathead → Flathead (Salish)
+- Florence → Republic of Florence
+- Fox → Fox (Meskwaki)
+- France → Kingdom of France
+- Genoa → Republic of Genoa
+- Golkonda → Golkonda Sultanate
+- Guachichiles → Guachichil
+- Guachimis → Guachime
+- Guamar / Pecchichitane → Guamar
+- Hadramaut → Hadramaut Sultanates
+- Hispaniola (Spain) → Hispaniola
+- Hopie → Hopi
+- Illinnois → Illinois Confederacy
+- Inupiaq → Iñupiaq
+- Iowa → Iowa (tribe)
+- Iroquois → Iroquois Confederacy
+- Irritilas → Irritila
+- Janabres → Janambre
+- Japan (Warring States) → Japan (Sengoku Period)
+- Jicarilla → Jicarilla Apache
+- Kamia → Kumeyaay (Kamia)
+- Kawahsu → Kawaiisu
+- Kijkitat → Klickitat
+- Knucati → Ktunaxa (Kootenai)
+- Komi → Komi Peoples
+- Korea → Joseon Dynasty (Korea)
+- Kwakwaka'wakw → Kwakwakaʼwakw
+- Laos → Lan Xang (Laos)
+- Lipan → Lipan Apache
+- Luba → Luba Kingdom
+- Luiseno → Luiseño
+- Lunda → Lunda Kingdom
+- Madagascar → Madagascar (various kingdoms)
+- Mahicacn → Mahican
+- Mahra → Mahra Sultanate
+- Maoris → Māori
+- Masachuset → Massachusett
+- Mayas → Maya City-States
+- Menomini → Menominee
+- Mescalero → Mescalero Apache
+- Mi'kma'ki → Miꞌkmaq
+- Miami → Miami (tribe)
+- Milan → Duchy of Milan
+- Ming Chinese Empire → Ming Dynasty
+- Missouri → Missouri (tribe)
+- Montagnais Innu → Montagnais (Innu)
+- Mossi States → Mossi Kingdoms
+- Muskogee → Muscogee (Creek)
+- Mwenemutapa → Mutapa Empire
+- Naples → Kingdom of Naples
+- Naskapi Innu → Naskapi (Innu)
+- Navaho → Navajo
+- Nayarit → Nayarit (indigenous peoples)
+- Ninticoy → Nanticoke
+- Obiwa → Ojibwe
+- Oman → Imamate of Oman
+- Orissa → Gajapati Kingdom (Orissa)
+- Oto → Otoe
+- Otomies → Otomi
+- Oyo → Oyo Empire
+- Papago → Tohono Oʼodham (Papago)
+- Papous → Papuan Peoples
+- Pegu → Hanthawaddy Kingdom (Pegu)
+- Pima → Pima (Akimel Oʼodham)
+- Pocumtuk → Pocumtuc
+- Poland-Llituania → Polish-Lithuanian Commonwealth
+- Portugal → Kingdom of Portugal
+- Prussia → Duchy of Prussia
+- Quazaq Khanate → Kazakh Khanate
+- Rajputana → Rajputana States
+- Republic of the Seven Zenden → Habsburg Netherlands
+- Sardinia → Kingdom of Sardinia
+- Savoy → Duchy of Savoy
+- Saylan → Kotte Kingdom (Ceylon)
+- Scotland → Kingdom of Scotland
+- Senegal → Senegal (various states)
+- Serano → Serrano
+- Shoshoni → Shoshone
+- Sicily → Kingdom of Sicily
+- Songhai → Songhai Empire
+- Spain → Spanish Empire
+- Suspiaq → Sugpiaq (Alutiiq)
+- Susquehanna → Susquehannock
+- Sweden → Kingdom of Sweden
+- Swiss Confederation → Old Swiss Confederacy
+- T'atsaot'ine → Tłı̨chǫ (Dogrib)
+- Tamalipueca → Tamaulipas (indigenous peoples)
+- Tepehuane → Tepehuan
+- Teton → Teton Sioux
+- Thompson → Nlakaʼpamux (Thompson)
+- Venice → Republic of Venice
+- Vice Royalty of New Spain → New Spain
+- Vijayanagara → Vijayanagara Empire
+- Wadai → Wadai Sultanate
+- Walapai → Hualapai (Walapai)
+- Wappynger → Wappinger
+- Watassid Morocco → Wattasid Sultanate (Morocco)
+- Winebago → Winnebago (Ho-Chunk)
+- Yakima → Yakama
+- Yankontai → Yanktonai Sioux
+- Yankton → Yankton Sioux
+- Yukagir → Yukaghir
+- Yuma → Quechan (Yuma)
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik
+- Zacatecs → Zacatec
+
+PART_OF corrections:
+- Cuba → Spain
+- Duchy of Prussia → Polish-Lithuanian Commonwealth
+- Guanches → Spain
+- Habsburg Netherlands → Holy Roman Empire
+- Habsburg Netherlands → Holy Roman Empire
+- Hispaniola → Spain
+- Kingdom of Naples → Spain
+- Kingdom of Sardinia → Spain
+- Kingdom of Sicily → Spain
+- Malacca → Portugal
+- New Spain → Spain
+
+--------------------------------------------------
+
+YEAR 1600
+=========
+Renamed:
+- Aceh → Sultanate of Aceh
+- Adal → Adal Sultanate
+- Ahmadnagar → Ahmadnagar Sultanate
+- Ainu → Ainu People
+- Akan → Akan States
+- Amazon hunter-gatherers → Amazon Indigenous Peoples
+- Andean hunter-gatherers → Andean Indigenous Peoples
+- Apache → Apache Peoples
+- Assiniboin → Assiniboine
+- Athabascan → Athabaskan Peoples
+- Athabaskan → Athabaskan Peoples
+- Australian aboriginal hunter-gatherers → Australian Aboriginal Peoples
+- Ayutthaya → Ayutthaya Kingdom
+- Bagirmi → Sultanate of Bagirmi
+- Bengal → Bengal Subah
+- Benin → Benin Empire
+- Bidar → Bidar Sultanate
+- Bijapur → Bijapur Sultanate
+- Blackfoot → Blackfoot Confederacy
+- Bornu-Kanem → Bornu Empire
+- Burmese kingdoms → Toungoo Dynasty
+- Caddo → Caddo Confederacy
+- Cahitas → Cahita Peoples
+- Caloosahatchee culture → Calusa
+- Cambodia → Khmer Kingdom (Post-Angkor Period)
+- Caohuiltecs → Coahuiltecan Peoples
+- Caribbean hunter-gatherers → Caribbean Indigenous Peoples
+- Caxcane → Caxcan
+- Chicaksaw → Chickasaw
+- Chtimacha → Chitimacha
+- Congo → Kingdom of Kongo
+- Costanoan → Ohlone
+- Cuba (Spain) → Captaincy General of Cuba
+- Darfur → Sultanate of Darfur
+- Delaware → Lenape
+- Doolboong/Miriwoong → Doolboong and Miriwoong Peoples
+- Dyungungoo (Gubbi Gubbi) → Gubbi Gubbi
+- England and Ireland → Kingdom of England
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Kingdom of Imerina
+- Eyaq → Eyak
+- Flathead → Salish (Flathead)
+- Florence → Grand Duchy of Tuscany
+- Fox → Meskwaki
+- France → Kingdom of France
+- Genoa → Republic of Genoa
+- Golkonda → Golkonda Sultanate
+- Guamar / Pecchichitane → Guamar and Pecchichitane Peoples
+- Hadramaut → Hadramawt Sultanates
+- Hispaniola (Spain) → Captaincy General of Santo Domingo
+- Hopie → Hopi
+- Illinnois → Illinois Confederation
+- Inca Empire → Neo-Inca State
+- Iroquois → Iroquois Confederacy
+- Islamic and Hindu states → Various Islamic and Hindu States (Indian Subcontinent)
+- Islamic city-states → Various Islamic City-States
+- Japan (Warring States) → Japan (Tokugawa Shogunate)
+- Jukun → Kwararafa Kingdom
+- Kalaako/Malpa → Kalaako and Malpa Peoples
+- Kaurna Pangkarra → Kaurna
+- Khiva Khanate → Khanate of Khiva
+- Korea → Joseon Dynasty
+- Lan Na → Lan Na Kingdom
+- Laos → Lan Xang Kingdom
+- Luba → Luba Empire
+- Luiseno → Luiseño
+- Lunda → Lunda Empire
+- Madagascar → Malagasy Kingdoms
+- Mahicacn → Mahican
+- Mahra → Mahra Sultanate
+- Malacca → Portuguese Malacca
+- Malaysian Islamic states → Malay Sultanates
+- Maoris → Māori Peoples
+- Masachuset → Massachusett
+- Maya → Maya Peoples
+- Mayas → Maya Peoples
+- Menomini → Menominee
+- Meru → Meru Kingdom
+- Mi'kma'ki → Mi'kmaq
+- Milan → Duchy of Milan
+- Ming Chinese Empire → Ming Dynasty
+- Montagnais Innu → Montagnais-Naskapi
+- Montana → Indigenous Peoples (Montana Region)
+- Muskogee → Muscogee (Creek) Nation
+- Mwenemutapa → Mutapa Empire
+- Naples → Kingdom of Naples
+- Naskapi Innu → Montagnais-Naskapi
+- Navaho → Navajo
+- Nayarit → Cora People
+- Obiwa → Ojibwe
+- Oman → Imamate of Oman
+- Orissa → Gajapati Kingdom (Orissa)
+- Oromo → Oromo Peoples
+- Otomies → Otomí Peoples
+- Oyo → Oyo Empire
+- Pampas cultures → Pampas Indigenous Peoples
+- Papago → Tohono O'odham
+- Papous → Papuan Peoples
+- Patagonian shellfish and marine mammal hunters → Patagonian Indigenous Peoples
+- Pegu → Hanthawaddy Kingdom
+- Pima → Akimel O'odham
+- Poland-Llituania → Polish-Lithuanian Commonwealth
+- Polynesians → Polynesian Peoples
+- Portugal → Kingdom of Portugal
+- Prussia → Duchy of Prussia
+- Quazaq Khanate → Kazakh Khanate
+- Rajputana → Rajput States
+- Republic of the Seven Zenden → Dutch Republic
+- Sardinia → Kingdom of Sardinia
+- Savanna hunter-gatherers → Savanna Indigenous Hunter-Gatherers
+- Savoy → Duchy of Savoy
+- Saylan → Kandy Kingdom
+- Scotland → Kingdom of Scotland
+- Senegal → Senegambian Kingdoms
+- Serano → Serrano
+- Shan states → Shan States
+- Shoshoni → Shoshone
+- Sicily → Kingdom of Sicily
+- Songhai → Songhai Empire (remnants)
+- Spain → Spanish Empire
+- Subarctic forest hunter-gatherers → Subarctic Indigenous Hunter-Gatherers
+- Susquehanna → Susquehannock
+- Sweden → Kingdom of Sweden
+- Swiss Confederation → Old Swiss Confederacy
+- T'atsaot'ine → Tłı̨chǫ (Dogrib)
+- Tasmanian hunter-gatherers → Tasmanian Aboriginal Peoples
+- Tepehuane → Tepehuan
+- Thul Garrie Waja (Bindal) → Bindal
+- Tibet → Tibet (various polities)
+- Tsardom of Muscovy → Tsardom of Russia
+- Venice → Republic of Venice
+- Vice Royalty of New Spain → Viceroyalty of New Spain
+- Vijayanagara → Vijayanagara Empire (remnants)
+- Wadai → Wadai Sultanate
+- Walapai → Hualapai
+- Wappynger → Wappinger
+- Watassid Morocco → Saadi Sultanate
+- Winebago → Ho-Chunk
+- Yankontai → Yanktonai
+- Yuma → Quechan
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik Peoples
+- central Asian khanates → Central Asian Khanates
+
+PART_OF corrections:
+- Bengal Subah → Mughal Empire
+- Captaincy General of Cuba → Spain
+- Captaincy General of Santo Domingo → Spain
+- Crimean Khanate → Ottoman Empire
+- Duchy of Milan → Spain
+- Duchy of Prussia → Polish-Lithuanian Commonwealth
+- Finnmark → Denmark-Norway
+- Gajapati Kingdom (Orissa) → Mughal Empire
+- Guanches → Spain
+- Habsburg Netherlands → Spain
+- Hanthawaddy Kingdom → Toungoo Dynasty
+- Kingdom of Naples → Spain
+- Kingdom of Sardinia → Spain
+- Kingdom of Sicily → Spain
+- Neo-Inca State → Vice Royalty of New Spain
+- Portuguese Malacca → Portugal
+- Viceroyalty of New Spain → Spain
+
+--------------------------------------------------
+
+YEAR 1650
+=========
+Renamed:
+- Australian aboriginal hunter-gatherers → Indigenous Australians
+- Austrian Empire → Habsburg Monarchy
+- Bornu-Kanem → Bornu Empire
+- Ceylon (Dutch) → Dutch Ceylon
+- Chtimacha → Chitimacha
+- Congo → Kingdom of Kongo
+- Cuba (Spain) → Cuba
+- Doolboong/Miriwoong → Doolboong-Miriwoong
+- Dyungungoo (Gubbi Gubbi) → Dyungungoo
+- Expansionist Kingdom of Merina → Merina Kingdom
+- Eyaq → Eyak
+- Florida → Spanish Florida
+- Genoa → Republic of Genoa
+- Hadramaut → Hadhramaut
+- Hispaniola (Spain) → Hispaniola
+- Hopie → Hopi
+- Illinnois → Illinois
+- Iroquois → Iroquois Confederacy
+- Jukun → Kwararafa Kingdom
+- Kalaako/Malpa → Kalaako-Malpa
+- Kandy → Kingdom of Kandy
+- Kaurna Pangkarra → Kaurna
+- Korea → Joseon Dynasty
+- Luba → Luba Empire
+- Lucca → Republic of Lucca
+- Lunda → Lunda Empire
+- Malaya → Malay Sultanates
+- Mali → Mali Empire
+- Manchu Empire → Qing Dynasty
+- Massa → Duchy of Massa and Carrara
+- Massachusetts Bay → Massachusetts Bay Colony
+- Maya → Maya Peoples
+- Menomini → Menominee
+- Mi'kma'ki → Mi'kmaq
+- Milan → Duchy of Milan
+- Modena → Duchy of Modena and Reggio
+- Montagnais Innu → Innu
+- Morocco → Saadi Sultanate
+- Naples → Kingdom of Naples
+- Naskapi Innu → Naskapi
+- Nepal → Kingdoms of Nepal
+- Obiwa → Ojibwe
+- Oman → Imamate of Oman
+- Oyo → Oyo Empire
+- Papous → Papuan Peoples
+- Parma → Duchy of Parma
+- Philippines → Spanish East Indies
+- Post-Ming Warlords → Qing Dynasty
+- Prussia → Duchy of Prussia
+- Quazaq Khanate → Kazakh Khanate
+- Republic of the Seven Zenden → Dutch Republic
+- Rozwi → Rozvi Empire
+- Sardinia → Kingdom of Sardinia
+- Sardinia-Piedmont → Kingdom of Sardinia
+- Scottalnd → Scotland
+- Senegal → French Senegal
+- Shoshoni → Shoshone
+- Sicily → Kingdom of Sicily
+- South Carolina → Carolina Colony (claimed)
+- Spain → Spanish Empire
+- Surinam → Suriname
+- Sweden → Swedish Empire
+- T'atsaot'ine → Tłı̨chǫ
+- Tano → Taíno
+- Tasmanian hunter-gatherers → Tasmanian Aboriginal people
+- Thul Garrie Waja (Bindal) → Thul Garrie Waja
+- Tsardom of Muscovy → Tsardom of Russia
+- Tuscany → Grand Duchy of Tuscany
+- Venice → Republic of Venice
+- Vice Royalty of Peru → Viceroyalty of Peru
+- Vice-Royalty of New Spain → Viceroyalty of New Spain
+- Virginia → Colony of Virginia
+- Wadai → Wadai Sultanate
+- Winebago → Ho-Chunk
+- Yankontai → Yanktonai
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik
+- central Asian khanates → Central Asian Khanates
+
+PART_OF corrections:
+- Ahmadnagar → Mughal Empire
+- Algiers → Ottoman Empire
+- Belize → Spain
+- Bidar → Bijapur
+- Carolina Colony (claimed) → England and Ireland
+- Cayenne → France
+- Colony of Virginia → England and Ireland
+- Cuba → Spain
+- Delagoa Bay → Portugal
+- Duchy of Milan → Spain
+- Duchy of Prussia → Polish–Lithuanian Commonwealth
+- Dutch Brazil → Dutch Republic
+- Dutch Ceylon → Dutch Republic
+- Dutch East Indies → Dutch Republic
+- Dutch Formosa → Dutch Republic
+- Essequibo → Dutch Republic
+- Finnmark → Denmark-Norway
+- Fivizzano → Tuscany
+- Franche-Comté → Spain
+- French Senegal → France
+- Guanches → Spain
+- Hispaniola → Spain
+- Hong Kong → Manchu Empire
+- Kingdom of Naples → Spain
+- Kingdom of Sardinia → Spain
+- Kingdom of Sardinia → Spain
+- Kingdom of Sicily → Spain
+- Lan Na → Ava
+- Luxembourg → Spain
+- Massachusetts Bay Colony → England and Ireland
+- New Amsterdam → Dutch Republic
+- New France → France
+- Pontremoli → Tuscany
+- Portuguese Brazil → Portugal
+- Portuguese East Africa → Portugal
+- Portuguese Guinea → Portugal
+- Shan states → Ava
+- Spanish East Indies → Spain
+- Spanish Florida → Spain
+- Suriname → England and Ireland
+- Taíno → Spain
+- Tunis → Ottoman Empire
+- Viceroyalty of New Spain → Spain
+- Viceroyalty of Peru → Spain
+
+--------------------------------------------------
+
+YEAR 1700
+=========
+Renamed:
+- Arakan (Indian princely state) → Arakan
+- Ceylon (Dutch) → Ceylon
+- Chtimacha → Chitimacha
+- Cuba (Spain) → Cuba
+- Doolboong/Miriwoong → Doolboong and Miriwoong
+- Dyungungoo (Gubbi Gubbi) → Dyungungoo
+- Expansionist Kingdom of Merina → Merina Kingdom
+- Hispaniola (Spain) → Hispaniola
+- Hopie → Hopi
+- Illinnois → Illinois
+- Kalaako/Malpa → Kalaako and Malpa
+- Kaurna Pangkarra → Kaurna
+- Kundjey’mi → Kundjeymi
+- Kuuku-ya’u → Kuuku-yau
+- Mi'kma'ki → Mi'kmaq
+- Ngan’gikurunggurr → Ngangikurunggurr
+- Ngan’giwumirri → Ngangiwiwumirri
+- Obiwa → Ojibwe
+- Papous → Papuan Peoples
+- Portuguese Brazil → Brazil
+- Portuguese East Africa → Portuguese Mozambique
+- Quazaq Khanate → Kazakh Khanate
+- Republic of the Seven Zenden → Dutch Republic
+- Sardinia-Piedmont → Savoy-Piedmont
+- Scottalnd → Scotland
+- T'atsaot'ine → Tatsaot'ine
+- Thul Garrie Waja (Bindal) → Thul Garrie Waja
+- Tuʻi Tonga Empire → Tui Tonga Empire
+- Vice Royalty of Peru → Viceroyalty of Peru
+- Vice-Royalty of New Spain → Viceroyalty of New Spain
+- Winebago → Winnebago
+- Yankontai → Yanktonai
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik
+- central Asian khanates → Central Asian Khanates
+- Đại Việt → Dai Viet
+
+PART_OF corrections:
+- Ainu → Tokugawa Shogunate
+- Arakan → Mughal Empire
+- Awsa → Ethiopia
+- Belize → Spain
+- Brazil → Portugal
+- Cambodia → Ayutthaya
+- Cayenne → France
+- Ceylon → Dutch Republic
+- Ceylon → Dutch Republic
+- Chukchi → Tsardom of Muscovy
+- Congo → Portugal
+- Cuba → Spain
+- Delagoa Bay → Portugal
+- Dutch Brazil → Dutch Republic
+- Dutch East Indies → Dutch Republic
+- Dutch Formosa → Dutch Republic
+- Essequibo → Dutch Republic
+- Finnmark → Denmark-Norway
+- Florida → Spain
+- Franche-Comté → France
+- Guanches → Spain
+- Hadramaut → Oman
+- Hispaniola → Spain
+- Hong Kong → Manchu Empire
+- Itelmen → Tsardom of Muscovy
+- Koryaks → Tsardom of Muscovy
+- Lan Na → Ayutthaya
+- Lombardy → Holy Roman Empire
+- Luxembourg → Holy Roman Empire
+- Mahra → Oman
+- Massachusetts Bay → England and Ireland
+- Milan → Holy Roman Empire
+- Naples → Spain
+- New Amsterdam → England and Ireland
+- New France → France
+- Nogai Horde → Tsardom of Muscovy
+- Philippines → Spain
+- Portuguese Guinea → Portugal
+- Portuguese Mozambique → Portugal
+- Post-Ming Warlords → Manchu Empire
+- Sardinia → Spain
+- Senegal → France
+- Serano → Dutch Republic
+- Shan states → Ava
+- Sicily → Spain
+- South Carolina → England and Ireland
+- Surinam → Dutch Republic
+- Tano → Spain
+- Tibet → Manchu Empire
+- Viceroyalty of New Spain → Spain
+- Viceroyalty of Peru → Spain
+- Virginia → England and Ireland
+
+--------------------------------------------------
+
+YEAR 1715
+=========
+Renamed:
+- Arakan (Indian princely state) → Arakan
+- Barbados (UK) → Barbados
+- British American colonies → British American Colonies
+- Ceylon (Dutch) → Dutch Ceylon
+- Ceylon → Kandy
+- Chtimacha → Chitimacha
+- Cuba (Spain) → Cuba
+- Doolboong/Miriwoong → Miriwoong
+- Dyungungoo (Gubbi Gubbi) → Gubbi Gubbi
+- Expansionist Kingdom of Merina → Merina Kingdom
+- Eyaq → Eyak
+- Florida (Spain) → Florida
+- Guyana (Netherlands) → Dutch Guiana
+- Haiti → Saint-Domingue
+- Illinnois → Illinois Confederacy
+- Iroquois → Iroquois Confederacy
+- Jamaica (UK) → Jamaica
+- Kalaako/Malpa → Kalaako
+- Kaurna Pangkarra → Kaurna
+- Kawahsu → Kawaiisu
+- Kingdom of Ireland → Ireland
+- Lombardy → Duchy of Milan
+- Manchu Empire → Qing Dynasty
+- Maratha → Maratha Confederacy
+- Massa → Duchy of Massa and Carrara
+- Menomini → Menominee
+- Mi'kma'ki → Mi'kmaq
+- Milan → Duchy of Milan
+- Modena → Duchy of Modena and Reggio
+- Montagnais Innu → Innu
+- Mosquito Coast → Miskito Kingdom
+- Naples → Kingdom of Naples
+- Naskapi Innu → Naskapi
+- Netherlands → Dutch Republic
+- Oman → Oman Sultanate
+- Parma → Duchy of Parma and Piacenza
+- Quazaq Khanate → Kazakh Khanate
+- Republic of the Seven Zenden → Dutch Republic
+- Rozwi → Rozvi Empire
+- Saint Kitts and Nevis (UK) → Saint Kitts and Nevis
+- Santo Domingo (Spain) → Santo Domingo
+- Sardinia → Kingdom of Sardinia
+- Sardinia-Piedmont → Savoy
+- Segu → Segu Empire
+- Serano → Serrano people
+- Sicily → Kingdom of Sicily
+- Suspiaq → Sugpiaq
+- T'atsaot'ine → Yellowknives
+- Tekrur → Tekrour
+- Thul Garrie Waja (Bindal) → Bindal
+- Tokugawa shogunate → Tokugawa Shogunate
+- Tsardom of Muscovy → Tsardom of Russia
+- Tuscany → Grand Duchy of Tuscany
+- Venice → Republic of Venice
+- Vice-Royalty of Brazil → Brazil
+- Vice-Royalty of New Spain → New Spain
+- Vice-Royalty of Peru → Peru
+- Virgin Islands (Danemark) → Danish Virgin Islands
+- Virgin Islands (UK) → British Virgin Islands
+- Winebago → Ho-Chunk
+- Yankontai → Yanktonai
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik
+
+PART_OF corrections:
+- Algiers → Ottoman Empire
+- Anguilla → United Kingdom
+- Antigua and Barbuda → United Kingdom
+- Austrian Netherlands → Austrian Empire
+- Baden → Holy Roman Empire
+- Barbados → United Kingdom
+- Belize → United Kingdom
+- Brandenburg → Prussia
+- Brazil → Portugal
+- Bremen → Holy Roman Empire
+- British American Colonies → United Kingdom
+- British Virgin Islands → United Kingdom
+- Cape Colony → Dutch Republic
+- Cayenne → France
+- Cuba → Spain
+- Cyrenaica → Ottoman Empire
+- Danish Virgin Islands → Denmark-Norway
+- Delagoa Bay → Portugal
+- Dominica → France
+- Duchy of Milan → Austrian Empire
+- Duchy of Milan → Austrian Empire
+- Dutch Ceylon → Dutch Republic
+- Dutch East Indies → Dutch Republic
+- Dutch Guiana → Dutch Republic
+- Egypt → Ottoman Empire
+- Florida → Spain
+- Grenada → France
+- Guadeloupe → France
+- Guanches → Spain
+- Hamburg → Holy Roman Empire
+- Hanover → Holy Roman Empire
+- Hohenzollern → Holy Roman Empire
+- Hong Kong → Manchu Empire
+- Ireland → United Kingdom
+- Jamaica → United Kingdom
+- Kingdom of Naples → Austrian Empire
+- Kingdom of Sardinia → Austrian Empire
+- Kingdom of Sicily → Savoy
+- Louisiana → France
+- Luxembourg → Austrian Empire
+- Lübeck → Holy Roman Empire
+- Martinique → France
+- Miskito Kingdom → United Kingdom
+- Montserrat → United Kingdom
+- Netherlands Antilles → Dutch Republic
+- New Spain → Spain
+- Oldenburg → Holy Roman Empire
+- Peru → Spain
+- Philippines → Spain
+- Portuguese East Africa → Portugal
+- Portuguese Guinea → Portugal
+- Rupert's Land → United Kingdom
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Saint Lucia → France
+- Saint Vincent and the Grenadines → France
+- Saint-Domingue → France
+- Santo Domingo → Spain
+- Senegal → France
+- South Carolina → United Kingdom
+- Trinidad → Spain
+- Tripolitania → Ottoman Empire
+- Tunis → Ottoman Empire
+- Yemen → Ottoman Empire
+
+--------------------------------------------------
+
+YEAR 1783
+=========
+Renamed:
+- Acadian Peninsula (UK) → Acadian Peninsula
+- Air → Aïr Massif
+- Bornu-Kanem → Bornu Empire
+- Ceylon (Dutch) → Dutch Ceylon
+- Congo → Kingdom of Kongo
+- Doolboong/Miriwoong → Miriwoong
+- Dyungungoo (Gubbi Gubbi) → Gubbi Gubbi
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Merina Kingdom
+- Funj → Sennar Sultanate
+- Japan → Tokugawa Shogunate
+- Jukun → Kwararafa
+- Kalaako/Malpa → Kalaako
+- Kandy → Kingdom of Kandy
+- Kaurna Pangkarra → Kaurna
+- Kingdom of the Two Sicilies → Kingdom of Naples and Sicily
+- Korea → Joseon Dynasty
+- Lippe-Detmold → Principality of Lippe
+- Lozi → Barotseland
+- Luba → Luba Empire
+- Lucca → Republic of Lucca
+- Luisiana → Spanish Louisiana
+- Lunda → Lunda Empire
+- M?ori → Māori
+- Mahratta states → Maratha Confederacy
+- Massa → Duchy of Massa and Carrara
+- Milano (Austria) → Duchy of Milan
+- Modena → Duchy of Modena and Reggio
+- Morocco → Alaouite Sultanate
+- Mysore → Kingdom of Mysore
+- Nejd → First Saudi State
+- Nepal → Kingdom of Nepal
+- Netherlands → Dutch Republic
+- Oman → Al Busaid Sultanate
+- Oudh → Oudh State
+- Oyo → Oyo Empire
+- Parma → Duchy of Parma
+- Persia → Zand Dynasty
+- Poland → Polish–Lithuanian Commonwealth
+- Portugal → Kingdom of Portugal
+- Portuguese East Africa → Portuguese Mozambique
+- Prussia → Kingdom of Prussia
+- Quebec → Province of Quebec
+- Republic of the Seven Zenden → Dutch Republic
+- Rozwi → Rozvi Empire
+- Saxony → Electorate of Saxony
+- Schaumburg-Lippe → Principality of Schaumburg-Lippe
+- Segu → Segu Empire
+- Sotho → Basotho
+- Spain → Spanish Empire
+- Sweden → Swedish Empire
+- Swiss Confederation → Old Swiss Confederacy
+- T'atsaot'ine → Tłı̨chǫ
+- Thul Garrie Waja (Bindal) → Bindal
+- Thuringia → Thuringian states
+- Travancore → Kingdom of Travancore
+- Tuscany → Grand Duchy of Tuscany
+- United Kingdom → United Kingdom of Great Britain
+- Venetia → Republic of Venice
+- Vice-Royalty of Brazil → Portuguese Brazil
+- Vice-Royalty of New Granada → Viceroyalty of New Granada
+- Vice-Royalty of New Spain → Viceroyalty of New Spain
+- Vice-Royalty of Peru → Viceroyalty of Peru
+- Wadai → Wadai Sultanate
+- Waldeck → Principality of Waldeck and Pyrmont
+- Württemberg → Duchy of Württemberg
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik
+- Zulu → Zulu Kingdom
+
+PART_OF corrections:
+- Acadian Peninsula → United Kingdom of Great Britain
+- Algiers → Ottoman Empire
+- Anguilla → United Kingdom of Great Britain
+- Austrian Netherlands → Austrian Empire
+- Bahamas → United Kingdom of Great Britain
+- Bengal → British East India Company
+- British Guiana → United Kingdom of Great Britain
+- Cape Colony → Netherlands
+- Carnatic → British East India Company
+- Cochin China → Đại Việt
+- Cochin → Indian princely states
+- Cuxhaven → Bremen
+- Cyrenaica → Ottoman Empire
+- Delagoa Bay → Portugal
+- Dominica → United Kingdom of Great Britain
+- Duchy of Milan → Austrian Empire
+- Dutch Ceylon → Netherlands
+- Dutch East Indies → Netherlands
+- Dutch settlements → Netherlands
+- Fivizzano → Tuscany
+- Goa → Portugal
+- Golconda → Indian princely states
+- Gooty → Mysore
+- Guanches → Spain
+- Holstein → Denmark-Norway
+- Kingdom of Ireland → United Kingdom of Great Britain
+- Kingdom of Travancore → Indian princely states
+- Lahore → Indian princely states
+- Lombardy → Austrian Empire
+- Luxembourg → Austrian Empire
+- Madras → British East India Company
+- Malabar → Indian princely states
+- Multan → Indian princely states
+- Netherlands Antilles → Netherlands
+- Oudh State → Indian princely states
+- Paraguay → Viceroyalty of the Río de la Plata
+- Philippines → Spain
+- Pontremoli → Tuscany
+- Portuguese Brazil → Portugal
+- Portuguese Guinea → Portugal
+- Portuguese Mozambique → Portugal
+- Province of Quebec → United Kingdom of Great Britain
+- Rupert's Land → United Kingdom of Great Britain
+- Saint Barthelemy → France
+- Saint Martin → France
+- Senegal → France
+- Spanish Louisiana → Spain
+- Tripolitania → Ottoman Empire
+- Tunis → Ottoman Empire
+- Turks and Caicos Islands → United Kingdom of Great Britain
+- Viceroyalty of New Granada → Spain
+- Viceroyalty of New Spain → Spain
+- Viceroyalty of Peru → Spain
+- Viceroyalty of the Río de la Plata → Spain
+- Zanzibar → Oman
+
+--------------------------------------------------
+
+YEAR 1800
+=========
+Renamed:
+- Aboriginal Tasmanians → Tasmanian Aboriginal Peoples
+- Acadian Peninsula (UK) → Acadian Peninsula
+- Afghanistan → Durrani Empire (Afghanistan)
+- Air → Sultanate of Aïr
+- Algiers → Algiers (Ottoman Regency)
+- Andyamathanha → Adnyamathanha
+- Anhalt → Anhalt Duchies
+- Arakan → Arakan Kingdom
+- Asante → Ashanti Empire
+- Australian aboriginal hunter-gatherers → Australian Aboriginal Peoples
+- Baden → Margraviate of Baden
+- Bagirmi → Bagirmi Sultanate
+- Bavaria → Electorate of Bavaria
+- Bornu-Kanem → Bornu Empire
+- Bremen → Free City of Bremen
+- Brunswick → Duchy of Brunswick
+- Burma → Konbaung Dynasty (Burma)
+- Ceylon (Dutch) → Ceylon
+- Circars → Northern Circars
+- Cochin → Kingdom of Cochin
+- Dahomey → Dahomey Kingdom
+- Darfur → Darfur Sultanate
+- Doolboong/Miriwoong → Miriwoong People
+- Dutch settlements → Dutch Colonial Settlements
+- Dyungungoo (Gubbi Gubbi) → Kabi Kabi People
+- Ethiopia → Ethiopian Empire
+- Expansionist Kingdom of Merina → Kingdom of Imerina
+- Funj → Sultanate of Sennar (Funj)
+- Guanches → Guanche People
+- Hamburg → Free City of Hamburg
+- Hanover → Electorate of Hanover
+- Hausa States → Hausa City-States
+- Hohenzollern → Hohenzollern Principalities
+- Holstein → Duchy of Holstein
+- Japan → Tokugawa Shogunate (Japan)
+- Jukun → Jukun Kingdom
+- Kalaako/Malpa → Kalaako People
+- Kaurna Pangkarra → Kaurna People
+- Korea → Joseon Dynasty (Korea)
+- Laos → Lao Kingdoms
+- Lippe-Detmold → Principality of Lippe-Detmold
+- Lombardy → Lombardy (Austrian)
+- Lozi → Lozi Kingdom
+- Luba → Luba Kingdom
+- Lucca → Republic of Lucca
+- Luisiana → Spanish Louisiana
+- Lunda → Lunda Empire
+- Luxembourg → Luxembourg (French)
+- Lübeck → Free City of Lübeck
+- M?ori → Māori
+- Madras → Madras Presidency
+- Malaya → Malay Sultanates
+- Maya → Maya Peoples
+- Mecklenburg-Schwerin → Duchy of Mecklenburg-Schwerin
+- Mecklenburg-Strelitz → Duchy of Mecklenburg-Strelitz
+- Modena → Duchy of Modena
+- Morocco → Sultanate of Morocco
+- Mossi States → Mossi Kingdoms
+- Mysore → Kingdom of Mysore
+- Nejd → Emirate of Nejd
+- Nepal → Kingdom of Nepal
+- Nizam's Dominions → Nizam's Dominions (Hyderabad)
+- Oldenburg → Duchy of Oldenburg
+- Oman → Sultanate of Oman
+- Oyo → Oyo Empire
+- Pampas cultures → Pampas Indigenous Peoples
+- Papua New Guinea → Papuan Indigenous Peoples
+- Parma → Duchy of Parma
+- Patagonian shellfish and marine mammal hunters → Patagonian Indigenous Peoples
+- Persia → Qajar Persia
+- Polynesians → Polynesian Peoples
+- Prussia → Kingdom of Prussia
+- Qing Empire → Qing Dynasty (China)
+- Quebec → Lower Canada (Quebec)
+- Rajputs → Rajput States
+- Rattanakosin Kingdom → Rattanakosin Kingdom (Siam)
+- Rozwi → Rozwi Empire
+- Saint Barthelemy → Saint Barthélemy
+- Saxony → Electorate of Saxony
+- Schaumburg-Lippe → Principality of Schaumburg-Lippe
+- Segu → Segu Empire
+- Senegal → Senegalese States and European Posts
+- Shuar → Shuar People
+- Sikhs → Sikh Confederacy
+- Sotho → Sotho Chiefdoms
+- Thul Garrie Waja (Bindal) → Bindal People
+- Thuringia → Thuringian States
+- Tripolitania → Tripolitania (Ottoman Regency)
+- Tunis → Beylik of Tunis
+- Tuscany → Grand Duchy of Tuscany
+- Tuʻi Tonga Empire → Kingdom of Tonga
+- Venetia → Venetia (Austrian)
+- Waldeck → Principality of Waldeck
+- Wargamaygan → Wargamay
+- Württemberg → Duchy of Württemberg
+- Xhosa → Xhosa Kingdoms
+- Yemen → Yemeni Imamates
+- Yup'ik & Cup'ik → Yup'ik and Cup'ik Peoples
+- Zulu → Zulu Chiefdoms
+
+PART_OF corrections:
+- Acadian Peninsula → United Kingdom
+- Algiers (Ottoman Regency) → Ottoman Empire
+- Anguilla → United Kingdom
+- Arakan Kingdom → Konbaung Dynasty (Burma)
+- Austrian Netherlands → France
+- Bahamas → United Kingdom
+- Batavian Republic → France
+- Beylik of Tunis → Ottoman Empire
+- British Guiana → United Kingdom
+- Cape Colony → United Kingdom
+- Carnatic → United Kingdom
+- Ceylon → United Kingdom
+- Cochin China → Dai Viet
+- Cuxhaven → Free City of Hamburg
+- Cyrenaica → Ottoman Empire
+- Delagoa Bay → Portugal
+- Dominica → United Kingdom
+- Duchy of Holstein → Denmark-Norway
+- Dutch Colonial Settlements → Batavian Republic
+- Dutch East Indies → Batavian Republic
+- Electorate of Hanover → United Kingdom
+- Finnmark → Denmark-Norway
+- Fivizzano → Grand Duchy of Tuscany
+- Goa → Portugal
+- Gooty → United Kingdom
+- Helvetic Republic → France
+- Hong Kong → Qing Dynasty (China)
+- Kanara → United Kingdom
+- Kingdom of Cochin → British India
+- Kingdom of Ireland → United Kingdom
+- Kingdom of Mysore → United Kingdom
+- Kuril Islands → Kuril Islands (Disputed)
+- Lombardy (Austrian) → Austrian Empire
+- Lower Canada (Quebec) → United Kingdom
+- Luxembourg (French) → France
+- Madras Presidency → United Kingdom
+- Massa → Grand Duchy of Tuscany
+- Netherlands Antilles → Batavian Republic
+- Nizam's Dominions (Hyderabad) → United Kingdom
+- Northern Circars → United Kingdom
+- Oudh → United Kingdom
+- Paraguay → Spain
+- Philippines → Spain
+- Pontremoli → Grand Duchy of Tuscany
+- Portuguese East Africa → Portugal
+- Portuguese Guinea → Portugal
+- Rupert's Land → United Kingdom
+- Saint Barthélemy → Sweden
+- Spanish Louisiana → Spain
+- Travancore → United Kingdom
+- Tripolitania (Ottoman Regency) → Ottoman Empire
+- Turks and Caicos Islands → United Kingdom
+- Venetia (Austrian) → Austrian Empire
+- Viceroyalty of the Río de la Plata → Spain
+- Zanzibar → Sultanate of Oman
+
+--------------------------------------------------
+
+YEAR 1815
+=========
+Renamed:
+- Kongldom of Hawaii → Kingdom of Hawaii
+- Mysore (Indian princely state) → Mysore
+- Papou → Papua
+- Sikkim (Indian princely state) → Sikkim
+- United Kingdom of Great Britain and Ireland → United Kingdom
+- Vice-Royalty of New Granada → Viceroyalty of New Granada
+- Vice-Royalty of New Spain → Viceroyalty of New Spain
+- Vice-Royalty of Peru → Viceroyalty of Peru
+
+PART_OF corrections:
+- Algiers → Ottoman Empire
+- Angola → Portugal
+- Anguilla → United Kingdom
+- Antigua and Barbuda → United Kingdom
+- Arakan → Burma
+- Barbados → United Kingdom
+- British East India Company → United Kingdom
+- Canada → United Kingdom
+- Cape Colony → United Kingdom
+- Ceylon → United Kingdom
+- Cochin China → Annam
+- Cuxhaven → Hamburg
+- Cyrenaica → Ottoman Empire
+- Delagoa Bay → Portugal
+- Dominica → United Kingdom
+- Dutch East Indies → Netherlands
+- Egypt → Ottoman Empire
+- Goa → Portugal
+- Grenada → United Kingdom
+- Guadeloupe → France
+- Guanches → Spain
+- Holstein → Denmark
+- Hong Kong → Manchu Empire
+- Lombardy → Austrian Empire
+- Luxembourg → Netherlands
+- Martinique → France
+- Montserrat → United Kingdom
+- Netherlands Antilles → Netherlands
+- New South Wales → United Kingdom
+- Philippines → Spain
+- Portuguese East Africa → Portugal
+- Portuguese Guinea → Portugal
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Saint Lucia → United Kingdom
+- Saint Martin → France
+- Saint Vincent and the Grenadines → United Kingdom
+- Schleswig → Denmark
+- Senegal → France
+- Sierra Leone → United Kingdom
+- Trinidad → United Kingdom
+- Tripolitania → Ottoman Empire
+- Tunis → Ottoman Empire
+- Venetia → Austrian Empire
+- Viceroyalty of Brazil → Portugal
+- Viceroyalty of New Granada → Spain
+- Viceroyalty of New Spain → Spain
+- Viceroyalty of Peru → Spain
+- Wetzlar → Prussia
+- Zanzibar → Oman
+
+--------------------------------------------------
 
 YEAR 1880
 =========
+Renamed:
+- Algeria (FR) → Algeria
+- American Samoa → Samoa
+- Angola (Portugal) → Angola
+- Austria Hungary → Austria-Hungary
+- Belize → Belize (British Honduras)
+- Benin → Dahomey
+- Bokhara Khanate → Khanate of Bukhara
+- Bosnia-Herzegovina → Bosnia and Herzegovina
+- British Raj → British Raj (India)
+- Gold Coast (GB) → Gold Coast
+- Harer (Egypt) → Harar
+- Imperial Japan → Japan
+- Kingdom of Brazil → Empire of Brazil
+- Kingdom of Hawaii → Hawaii
+- M?ori → Māori (New Zealand)
+- Manchu Empire → Qing Dynasty (China)
+- Mirambo Unyanyembe Ukimbu → Mirambo's Kingdom
+- New South Wales (UK) → New South Wales
+- Northern Territory (UK) → Northern Territory
+- Queensland (UK) → Queensland
+- Rattanakosin Kingdom → Siam
+- Senegal (FR) → Senegal
+- South Australia (UK) → South Australia
+- Sultinate of Zanzibar → Sultanate of Zanzibar
+- Sweden–Norway → Sweden-Norway
+- United Kingdom of Great Britain and Ireland → United Kingdom
+- United States Virgin Islands → Danish West Indies
+- United States of America → United States
+- Victoria (UK) → Victoria
+- Western Australia (UK) → Western Australia
+- central Asian khanates → Central Asian Khanates
+
 PART_OF corrections:
-- British Raj → United Kingdom of Great Britain and Ireland
+- Algeria → France
+- Angola → Portugal
+- Anguilla → United Kingdom
+- Annam → France
+- Antigua and Barbuda → United Kingdom
+- Basutoland → United Kingdom
+- Belize (British Honduras) → United Kingdom
+- Bosnia and Herzegovina → Austria-Hungary
+- British Guiana → United Kingdom
+- British Raj (India) → United Kingdom
+- Brunei → United Kingdom
+- Bulgaria → Ottoman Empire
+- Calabar → United Kingdom
+- Canada → United Kingdom
+- Cape Colony → United Kingdom
+- Central Asian Khanates → Russian Empire
+- Ceylon → United Kingdom
+- Cotonou → Dahomey
+- Danish West Indies → Denmark
+- Dominica → United Kingdom
+- Dutch Guiana → Netherlands
+- Egypt → Ottoman Empire
+- Fiji → United Kingdom
+- French Guiana → France
+- Gabon → France
+- Gambia → United Kingdom
+- Gold Coast → United Kingdom
+- Greenland → Denmark
+- Griqualand West → United Kingdom
+- Guadeloupe → France
+- Harar → Egypt
+- Hong Kong → United Kingdom
+- Iceland → Denmark
+- Khanate of Bukhara → Russian Empire
+- Lagos → United Kingdom
+- Malta → United Kingdom
+- Montserrat → United Kingdom
+- Mozambique → Portugal
+- Māori (New Zealand) → United Kingdom
+- Natal → United Kingdom
+- Netherlands Antilles → Netherlands
+- Netherlands Indies → Netherlands
+- New South Wales → United Kingdom
+- Northern Territory → United Kingdom
+- Philippines → Spain
+- Portuguese Guinea → Portugal
+- Qatar → Ottoman Empire
+- Queensland → United Kingdom
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Senegal → France
+- Sierra Leone → United Kingdom
+- South Australia → United Kingdom
+- Spanish Guinea → Spain
+- Taiwan → Qing Dynasty (China)
+- Trucial Oman → United Kingdom
+- Victoria → United Kingdom
+- Western Australia → United Kingdom
+
+--------------------------------------------------
+
+YEAR 1900
+=========
+Renamed:
+- Ato trading confederacy → Aro Confederacy
+- Austria Hungary → Austria-Hungary
+- Belize → British Honduras
+- Congo → Congo Free State
+- Harer (Egypt) → Harar
+- Imperial Japan → Japan
+- India → British Raj
+- Kingdom of Brazil → Brazil
+- Kingdom of Hawaii → Hawaii
+- Manchu Empire → Qing Dynasty
+- New South Wales (UK) → New South Wales
+- Northern Territory (UK) → Northern Territory
+- Queensland (UK) → Queensland
+- Rapa Nui → Easter Island
+- Rattanakosin Kingdom → Siam
+- Samoa → German Samoa
+- South Australia (UK) → South Australia
+- Sultinate of Zanzibar → Sultanate of Zanzibar
+- Sweden–Norway → Sweden-Norway
+- United Kingdom of Great Britain and Ireland → United Kingdom
+- United States Virgin Islands → Danish West Indies
+- Victoria (UK) → Victoria
+- Western Australia (UK) → Western Australia
+
+PART_OF corrections:
+- Accra → United Kingdom
+- Algeria → France
+- American Samoa → United States of America
+- Angola → Portugal
+- Anguilla → United Kingdom
+- Antigua and Barbuda → United Kingdom
+- Asante → United Kingdom
+- Barotse → United Kingdom
+- Basutoland → United Kingdom
+- Benin → United Kingdom
+- Bosnia-Herzegovina → Austria-Hungary
+- British Guiana → United Kingdom
+- British Honduras → United Kingdom
+- British Raj → United Kingdom
+- British Raj → United Kingdom
+- Brunei → United Kingdom
+- Buganda → United Kingdom
+- Bunyoro → United Kingdom
+- Burundi → Germany
+- Calabar → United Kingdom
+- Canada → United Kingdom
+- Cape Colony → United Kingdom
+- Ceylon → United Kingdom
+- Cotonou → France
+- Dahomey → France
+- Danish West Indies → Denmark
+- Dominica → United Kingdom
+- Dutch Guiana → Netherlands
+- Easter Island → Chile
+- Egypt → United Kingdom
+- Fiji → United Kingdom
+- First Samori Empire → France
+- French Guiana → France
+- French Indochina → France
+- Futa Jalon → France
+- Futa Toro → France
+- Gabon → France
+- Gambia → United Kingdom
+- German Samoa → Germany
+- Greenland → Denmark
+- Griqualand West → Cape Colony
+- Guadeloupe → France
+- Harar → Ethiopia
+- Hawaii → United States of America
+- Hong Kong → United Kingdom
+- Ibadan → United Kingdom
+- Iceland → Denmark
+- Imerina → France
+- Ivory Coast → France
+- Kong → France
+- Kuba → Congo Free State
+- Lagos → United Kingdom
+- Lozi → United Kingdom
+- Luba → Congo Free State
+- Lunda → Congo Free State
+- M?ori → United Kingdom
+- Madagascar → France
+- Malaya → United Kingdom
+- Malta → United Kingdom
+- Mbailundu → Portugal
+- Mirambo Unyanyembe Ukimbu → Germany
+- Montserrat → United Kingdom
+- Mossi States → France
+- Natal → United Kingdom
+- Ndebele → United Kingdom
+- Netherlands Antilles → Netherlands
+- Netherlands Indies → Netherlands
+- New South Wales → United Kingdom
+- Ngwato → United Kingdom
+- Niue → United Kingdom
+- Northern Territory → United Kingdom
+- Opobo → United Kingdom
+- Orange Free State → United Kingdom
+- Ovimbundu → Portugal
+- Oyo → United Kingdom
+- Philippines → United States of America
+- Portuguese East Africa → Portugal
+- Portuguese Guinea → Portugal
+- Qatar → United Kingdom
+- Queensland → United Kingdom
+- Rwanda → Germany
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Second Samori Empire → France
+- Senegal → France
+- Shona → United Kingdom
+- Sierra Leone → United Kingdom
+- Sokoto Caliphate → United Kingdom
+- South Australia → United Kingdom
+- Spanish Guinea → Spain
+- Sultanate of Utetera → Congo Free State
+- Sultanate of Zanzibar → United Kingdom
+- Swaziland → United Kingdom
+- Teke → France
+- Tonga → United Kingdom
+- Transvaal → United Kingdom
+- Trucial Oman → United Kingdom
+- Tukular Caliphate → France
+- Tunisia → France
+- Victoria → United Kingdom
+- Wallis and Futuna Islands → France
+- Western Australia → United Kingdom
+- Yaka → Congo Free State
+- Yeke → Congo Free State
+- Zululand → United Kingdom
+- central Asian khanates → Russian Empire
+
+--------------------------------------------------
+
+YEAR 1914
+=========
+Renamed:
+- Anglo-Egyption Sudan → Anglo-Egyptian Sudan
+- Arabia (Nejd) → Nejd
+- Belize → British Honduras
+- Botswana → Bechuanaland Protectorate
+- British Raj → British India
+- Djibouti → French Somaliland
+- Empire of Japan → Japan
+- Equatorial Guinea → Spanish Guinea
+- Finland → Grand Duchy of Finland
+- Gambia, The → Gambia
+- German E. Africa (Tanganyika) → German East Africa
+- Guyana → British Guiana
+- Kingfom of Italy → Italy
+- Lesotho → Basutoland
+- Madagascar (France) → Madagascar
+- Malawi → Nyasaland
+- Malaya → British Malaya
+- Manchu Empire → China
+- Netherlands Antilles → Curaçao and Dependencies
+- Netherlands Indies → Dutch East Indies
+- Papua New Guinea → New Guinea
+- Rapa Nui → Easter Island
+- Rattanakosin Kingdom → Siam
+- Rio De Oro → Spanish Sahara
+- Sakhalin (RU) → Sakhalin
+- Samoa → German Samoa
+- South Africa → Union of South Africa
+- Suriname → Dutch Guiana
+- United Kingdom of Great Britain and Ireland → United Kingdom
+- United States Virgin Islands → Danish West Indies
+- Wallis and Futuna Islands → Wallis and Futuna
+
+PART_OF corrections:
+- Algeria → France
+- American Samoa → United States
+- Anglo-Egyptian Sudan → United Kingdom
+- Angola → Portugal
+- Anguilla → United Kingdom
+- Antigua and Barbuda → United Kingdom
+- Armenia → Russian Empire
+- Australia → United Kingdom
+- Azerbaijan → Russian Empire
+- Barbados → United Kingdom
+- Basutoland → United Kingdom
+- Bechuanaland Protectorate → United Kingdom
+- Belgian Congo → Belgium
+- Bhutan → United Kingdom
+- British East Africa → United Kingdom
+- British Guiana → United Kingdom
+- British Honduras → United Kingdom
+- British India → United Kingdom
+- British Malaya → United Kingdom
+- British Somaliland → United Kingdom
+- Brunei → United Kingdom
+- Canada → United Kingdom
+- Ceylon → United Kingdom
+- Curaçao and Dependencies → Netherlands
+- Danish West Indies → Denmark
+- Dominica → United Kingdom
+- Dutch East Indies → Netherlands
+- Dutch Guiana → Netherlands
+- Easter Island → Chile
+- Egypt → United Kingdom
+- Eritrea → Italy
+- Fiji → United Kingdom
+- French Equatorial Africa → France
+- French Guiana → France
+- French Indochina → France
+- French Somaliland → France
+- French West Africa → France
+- Gambia → United Kingdom
+- Georgia → Russian Empire
+- German East Africa → German Empire
+- German Samoa → German Empire
+- German South-West Africa → German Empire
+- Gold Coast → United Kingdom
+- Grand Duchy of Finland → Russian Empire
+- Grenada → United Kingdom
+- Guadeloupe → France
+- Hong Kong → United Kingdom
+- Iceland → Denmark
+- Italian Somaliland → Italy
+- Kamerun → German Empire
+- Kuwait → United Kingdom
+- Libya → Italy
+- Madagascar → France
+- Malta → United Kingdom
+- Martinique → France
+- Montserrat → United Kingdom
+- Morocco → France
+- Mozambique → Portugal
+- New Zealand → United Kingdom
+- Nigeria → United Kingdom
+- Niue → New Zealand
+- Nyasaland → United Kingdom
+- Philippines → United States
+- Portuguese Guinea → Portugal
+- Puerto Rico → United States
+- Qatar → United Kingdom
+- Rhodesia → United Kingdom
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Saint Lucia → United Kingdom
+- Saint Vincent and the Grenadines → United Kingdom
+- Sierra Leone → United Kingdom
+- Spanish Guinea → Spain
+- Spanish Morocco → Spain
+- Spanish Sahara → Spain
+- Spanish Sahara → Spain
+- Swaziland → United Kingdom
+- Togoland → German Empire
+- Tonga → United Kingdom
+- Tunisia → France
+- Uganda → United Kingdom
+- Union of South Africa → United Kingdom
+- Wallis and Futuna → France
+- Xinjiang → China
+
+--------------------------------------------------
+
+YEAR 1920
+=========
+Renamed:
+- Algeria → French Algeria
+- Angola → Portuguese Angola
+- Armenia → First Republic of Armenia
+- Austria → First Austrian Republic
+- Azerbaijan → Azerbaijan Democratic Republic
+- Belize → British Honduras
+- Botswana → Bechuanaland Protectorate
+- British Raj → British India
+- Burundi → Ruanda-Urundi (Belgian Mandate)
+- Ceylon → British Ceylon
+- Dominion of Newfoundland → Newfoundland
+- Egypt → Sultanate of Egypt
+- Equatorial Guinea → Spanish Guinea
+- Eritrea → Italian Eritrea
+- Ethiopia → Ethiopian Empire
+- Far Eastern SSR → Far Eastern Republic
+- French Cameroons → French Cameroon
+- Gambia, The → Gambia Colony and Protectorate
+- Georgia → Democratic Republic of Georgia
+- Germany → Weimar Republic
+- Ghana → Gold Coast
+- Guinea-Bissau → Portuguese Guinea
+- Guyana → British Guiana
+- Hail → Emirate of Jabal Shammar
+- Hejaz → Kingdom of Hejaz
+- Hungary → Kingdom of Hungary
+- Iran → Qajar Persia
+- Kenya → Kenya Colony
+- Lesotho → Basutoland
+- Libya (IT) → Italian Libya
+- Madagascar (France) → French Madagascar
+- Malawi → Nyasaland Protectorate
+- Malaysia → British Malaya
+- Mandatory Palestine (GB) → Mandatory Palestine
+- Mesopotamia (GB) → Mandatory Iraq
+- Mongolia → Bogd Khanate of Mongolia
+- Morocco → French Morocco
+- Mozambique → Portuguese East Africa
+- Muscat and Oman → Sultanate of Muscat and Oman
+- Netherlands Antilles → Curaçao and Dependencies
+- Nigeria → British Nigeria
+- Ottoman Sultanate → Ottoman Empire
+- Papua New Guinea → Territory of New Guinea and Papua
+- Philippines → Philippine Islands
+- Poland → Second Polish Republic
+- Rapa Nui → Easter Island
+- Rattanakosin Kingdom → Siam
+- Rio De Oro → Spanish Sahara
+- Rwanda (Belgium) → Ruanda-Urundi (Belgian Mandate)
+- Saint Kitts and Nevis → Saint Kitts-Nevis-Anguilla
+- Saint Martin → French Saint Martin
+- Samoa → Western Samoa (New Zealand Mandate)
+- South Russia → White Movement (South Russia)
+- Sudan → Anglo-Egyptian Sudan
+- Suriname → Dutch Guiana
+- Swaziland → Swaziland Protectorate
+- Syria (France) → Mandatory Syria
+- Tanzania, United Republic of → Tanganyika and Zanzibar
+- Togo → Togoland (French Mandate)
+- Trinidad → Trinidad and Tobago
+- Trucial Oman → Trucial States
+- Tunisia → French Tunisia
+- USSR → Soviet Russia
+- Uganda → Uganda Protectorate
+- Ukraine → Ukrainian SSR
+- Wallis and Futuna Islands → Wallis and Futuna
+- White Russia → Byelorussian SSR
+- Yemen → Mutawakkilite Kingdom of Yemen
+- Yugoslavia → Kingdom of Serbs, Croats and Slovenes
+- Zaire (Belgium) → Belgian Congo
+- Zambia → Northern Rhodesia
+- Zimbabwe → Southern Rhodesia
+
+PART_OF corrections:
+- American Samoa → United States
+- Anglo-Egyptian Sudan → United Kingdom of Great Britain and Ireland
+- Anguilla → United Kingdom of Great Britain and Ireland
+- Annam → French Indo-China
+- Antigua and Barbuda → United Kingdom of Great Britain and Ireland
+- Azerbaijan Democratic Republic → Soviet Russia
+- Barbados → United Kingdom of Great Britain and Ireland
+- Basutoland → United Kingdom of Great Britain and Ireland
+- Bechuanaland Protectorate → United Kingdom of Great Britain and Ireland
+- Belgian Congo → Belgium
+- British Ceylon → United Kingdom of Great Britain and Ireland
+- British Guiana → United Kingdom of Great Britain and Ireland
+- British Honduras → United Kingdom of Great Britain and Ireland
+- British India → United Kingdom of Great Britain and Ireland
+- British Malaya → United Kingdom of Great Britain and Ireland
+- British Nigeria → United Kingdom of Great Britain and Ireland
+- British Somaliland → United Kingdom of Great Britain and Ireland
+- Brunei → United Kingdom of Great Britain and Ireland
+- Byelorussian SSR → Soviet Russia
+- Cochin China → French Indo-China
+- Curaçao and Dependencies → Netherlands
+- Dominica → United Kingdom of Great Britain and Ireland
+- Dominican Republic → United States
+- Dutch East Indies → Netherlands
+- Dutch Guiana → Netherlands
+- East Prussia → Germany
+- Easter Island → Chile
+- Fiji → United Kingdom of Great Britain and Ireland
+- French Algeria → France
+- French Cameroon → France
+- French Equatorial Africa → France
+- French Guiana → France
+- French Indo-China → France
+- French Madagascar → France
+- French Morocco → France
+- French Saint Martin → France
+- French Somaliland → France
+- French Tunisia → France
+- French West Africa → France
+- Gambia Colony and Protectorate → United Kingdom of Great Britain and Ireland
+- Gold Coast → United Kingdom of Great Britain and Ireland
+- Grenada → United Kingdom of Great Britain and Ireland
+- Guadeloupe → France
+- Haiti → United States
+- Hong Kong → United Kingdom of Great Britain and Ireland
+- Italian Eritrea → Italy
+- Italian Libya → Italy
+- Italian Somaliland → Italy
+- Jamaica → United Kingdom of Great Britain and Ireland
+- Kenya Colony → United Kingdom of Great Britain and Ireland
+- Mandatory Iraq → United Kingdom of Great Britain and Ireland
+- Mandatory Palestine → United Kingdom of Great Britain and Ireland
+- Mandatory Syria → France
+- Martinique → France
+- Montserrat → United Kingdom of Great Britain and Ireland
+- Niue → New Zealand
+- Northern Rhodesia → United Kingdom of Great Britain and Ireland
+- Nyasaland Protectorate → United Kingdom of Great Britain and Ireland
+- Philippine Islands → United States
+- Portuguese Angola → Portugal
+- Portuguese East Africa → Portugal
+- Portuguese Guinea → Portugal
+- Puerto Rico → United States
+- Qatar → United Kingdom of Great Britain and Ireland
+- Ruanda-Urundi (Belgian Mandate) → Belgium
+- Ruanda-Urundi (Belgian Mandate) → Belgium
+- Saint Barthelemy → France
+- Saint Kitts-Nevis-Anguilla → United Kingdom of Great Britain and Ireland
+- Saint Lucia → United Kingdom of Great Britain and Ireland
+- Saint Vincent and the Grenadines → United Kingdom of Great Britain and Ireland
+- Sierra Leone → United Kingdom of Great Britain and Ireland
+- Southern Rhodesia → United Kingdom of Great Britain and Ireland
+- Spanish Guinea → Spain
+- Spanish Sahara → Spain
+- Spanish Sahara → Spain
+- Sultanate of Egypt → United Kingdom of Great Britain and Ireland
+- Swaziland Protectorate → United Kingdom of Great Britain and Ireland
+- Tanganyika and Zanzibar → United Kingdom of Great Britain and Ireland
+- Territory of New Guinea and Papua → Australia
+- Togoland (French Mandate) → France
+- Trinidad and Tobago → United Kingdom of Great Britain and Ireland
+- Trucial States → United Kingdom of Great Britain and Ireland
+- Uganda Protectorate → United Kingdom of Great Britain and Ireland
+- Ukrainian SSR → Soviet Russia
+- United States Virgin Islands → United States
+- Wallis and Futuna → France
+- Western Samoa (New Zealand Mandate) → New Zealand
+
+--------------------------------------------------
+
+YEAR 1930
+=========
+Renamed:
+- Algeria → French Algeria
+- Angola → Portuguese Angola
+- Armenia → Armenian SSR
+- Azerbaijan → Azerbaijan SSR
+- Belize → British Honduras
+- Botswana → Bechuanaland Protectorate
+- British Raj → British India
+- Burundi → Ruanda-Urundi
+- Ceylon → British Ceylon
+- Chinese Warlords → Republic of China
+- Danzig → Free City of Danzig
+- Dominion of Newfoundland → Newfoundland
+- Egypt → Kingdom of Egypt
+- Empire of Japan → Japan
+- Equatorial Guinea → Spanish Guinea
+- Eritrea → Italian Eritrea
+- Ethiopia → Ethiopian Empire
+- Far Eastern SSR → Far Eastern Krai
+- French Indo-China → French Indochina
+- Gambia, The → Gambia
+- Georgia → Georgian SSR
+- Ghana → Gold Coast
+- Guinea-Bissau → Portuguese Guinea
+- Guyana → British Guiana
+- Hail → Emirate of Jabal Shammar
+- Hejaz → Kingdom of Hejaz and Nejd
+- Iceland → Kingdom of Iceland
+- Iran → Imperial State of Iran
+- Kenya → Kenya Colony and Protectorate
+- Lesotho → Basutoland
+- Libya (IT) → Italian Libya
+- Madagascar (France) → French Madagascar
+- Malawi → Nyasaland
+- Malaysia → British Malaya
+- Mandatory Palestine (GB) → Mandatory Palestine
+- Mesopotamia (GB) → Kingdom of Iraq
+- Mongolia → Mongolian People's Republic
+- Morocco → French Protectorate of Morocco
+- Mozambique → Portuguese Mozambique
+- Muscat and Oman → Sultanate of Muscat and Oman
+- Netherlands Antilles → Curaçao and Dependencies
+- Ottoman Sultanate → Turkey
+- Papua New Guinea → Territory of Papua and New Guinea
+- Philippines → Philippine Islands
+- Rapa Nui → Easter Island
+- Rattanakosin Kingdom → Siam
+- Rio De Oro → Spanish Sahara
+- Rwanda (Belgium) → Ruanda-Urundi
+- Saint Martin → Saint Martin (French part)
+- Samoa → Western Samoa
+- Sudan → Anglo-Egyptian Sudan
+- Suriname → Dutch Guiana
+- Syria (France) → French Mandate of Syria and Lebanon
+- Tanzania, United Republic of → Tanganyika Territory
+- Togo → French Togoland
+- Trinidad → Trinidad and Tobago
+- Trucial Oman → Trucial States
+- Tunisia → French Protectorate of Tunisia
+- USSR → Soviet Union
+- Uganda → Uganda Protectorate
+- Ukraine → Ukrainian SSR
+- United Kingdom of Great Britain and Ireland → United Kingdom
+- Wallis and Futuna Islands → Wallis and Futuna
+- White Russia → Byelorussian SSR
+- Xinjiang → Xinjiang Province
+- Yemen → Kingdom of Yemen
+- Yugoslavia → Kingdom of Yugoslavia
+- Zaire (Belgium) → Belgian Congo
+- Zambia → Northern Rhodesia
+- Zimbabwe → Southern Rhodesia
+
+PART_OF corrections:
+- American Samoa → United States
+- Anglo-Egyptian Sudan → United Kingdom
+- Anguilla → United Kingdom
+- Annam → French Indochina
+- Antigua and Barbuda → United Kingdom
+- Armenian SSR → USSR
+- Azerbaijan SSR → USSR
+- Barbados → United Kingdom
+- Basutoland → United Kingdom
+- Bechuanaland Protectorate → United Kingdom
+- Belgian Congo → Belgium
+- British Ceylon → United Kingdom
+- British Guiana → United Kingdom
+- British Honduras → United Kingdom
+- British India → United Kingdom
+- British Malaya → United Kingdom
+- British Somaliland → United Kingdom
+- Brunei → United Kingdom
+- Byelorussian SSR → USSR
+- Cochin China → French Indochina
+- Curaçao and Dependencies → Netherlands
+- Dominica → United Kingdom
+- Dutch East Indies → Netherlands
+- Dutch Guiana → Netherlands
+- East Prussia → Germany
+- Easter Island → Chile
+- Emirate of Bin Shal'an → Kingdom of Hejaz and Nejd
+- Emirate of Jabal Shammar → Kingdom of Hejaz and Nejd
+- Far Eastern Krai → USSR
+- Fiji → United Kingdom
+- French Algeria → France
+- French Cameroons → France
+- French Equatorial Africa → France
+- French Guiana → France
+- French Indochina → France
+- French Madagascar → France
+- French Mandate of Syria and Lebanon → France
+- French Protectorate of Morocco → France
+- French Protectorate of Tunisia → France
+- French Somaliland → France
+- French Togoland → France
+- French West Africa → France
+- Gambia → United Kingdom
+- Georgian SSR → USSR
+- Gold Coast → United Kingdom
+- Grenada → United Kingdom
+- Guadeloupe → France
+- Hong Kong → United Kingdom
+- Italian Eritrea → Italy
+- Italian Libya → Italy
+- Italian Somaliland → Italy
+- Jamaica → United Kingdom
+- Kenya Colony and Protectorate → United Kingdom
+- Kingdom of Iceland → Denmark
+- Kingdom of Iraq → United Kingdom
+- Manchuria → Republic of China
+- Mandatory Palestine → United Kingdom
+- Martinique → France
+- Montserrat → United Kingdom
+- Nigeria → United Kingdom
+- Niue → New Zealand
+- Northern Rhodesia → United Kingdom
+- Nyasaland → United Kingdom
+- Philippine Islands → United States
+- Portuguese Angola → Portugal
+- Portuguese Guinea → Portugal
+- Portuguese Mozambique → Portugal
+- Puerto Rico → United States
+- Qatar → United Kingdom
+- Ruanda-Urundi → Belgium
+- Ruanda-Urundi → Belgium
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Saint Lucia → United Kingdom
+- Saint Martin (French part) → France
+- Saint Vincent and the Grenadines → United Kingdom
+- Sierra Leone → United Kingdom
+- Southern Rhodesia → United Kingdom
+- Spanish Guinea → Spain
+- Spanish Sahara → Spain
+- Spanish Sahara → Spain
+- Swaziland → United Kingdom
+- Tanganyika Territory → United Kingdom
+- Territory of Papua and New Guinea → Australia
+- Tonga → United Kingdom
+- Trinidad and Tobago → United Kingdom
+- Trucial States → United Kingdom
+- Uganda Protectorate → United Kingdom
+- Ukrainian SSR → USSR
+- United States Virgin Islands → United States
+- Wallis and Futuna → France
+- Western Samoa → New Zealand
+- Xinjiang Province → Republic of China
+
+--------------------------------------------------
+
+YEAR 1938
+=========
+Renamed:
+- Algeria (France) → Algeria
+- Angola (Portugal) → Angola
+- Belgian Congo → Congo (Belgium)
+- Belize → British Honduras
+- Botswana → Bechuanaland Protectorate
+- British Raj → British India
+- British Somaliland → Somaliland (British)
+- Cochin China → Cochinchina
+- Congo (France) → French Congo
+- Dominion of Newfoundland → Newfoundland
+- Dutch East Indies → Indonesia (Netherlands)
+- Empire of Japan → Japan
+- Equatorial Guinea → Spanish Guinea
+- Eritrea (Italy) → Eritrea
+- Ethiopia (Italy) → Ethiopia
+- French Cameroons → Cameroon (France)
+- French Indo-China → French Indochina
+- French Somaliland → Somaliland (French)
+- Gambia, The → Gambia
+- Gilbert and Elice Islands → Gilbert and Ellice Islands
+- Guinea-Bissau → Portuguese Guinea
+- Guyana → British Guiana
+- India → British India
+- Israel → Palestine (British Mandate)
+- Italian Somaliland → Somaliland (Italian)
+- Jordan → Transjordan
+- Lesotho → Basutoland
+- Madagascar (France) → Madagascar
+- Malawi → Nyasaland
+- Malaysia → British Malaya
+- Mandatory Palestine (GB) → Palestine (British Mandate)
+- Mesopotamia (GB) → Iraq
+- Morocco (France) → Morocco (French Protectorate)
+- Mozambique (Portugal) → Mozambique
+- Muscat and Oman → Oman
+- Netherlands Antilles → Curaçao and Dependencies
+- Oman (British Raj) → Oman (British Protectorate)
+- Rapa Nui → Easter Island
+- Rio De Oro → Spanish Sahara
+- Rwanda (Belgium) → Rwanda
+- Samoa → Samoa (New Zealand Mandate)
+- Siam → Thailand
+- Sudan → Anglo-Egyptian Sudan
+- Suriname → Dutch Guiana
+- Syria (France) → Syria
+- Tanzania, United Republic of → Tanganyika (British Mandate)
+- Togo → Togoland (Mandate)
+- Trinidad → Trinidad and Tobago
+- Trucial Oman → Trucial States
+- Walbis Bay → Walvis Bay
+- Yemen (UK) → Aden Protectorate
+
+PART_OF corrections:
+- Aden Protectorate → United Kingdom
+- Algeria → France
+- American Samoa → United States
+- Angola → Portugal
+- Anguilla → United Kingdom
+- Antigua and Barbuda → United Kingdom
+- Armenia → USSR
+- Bahamas → United Kingdom
+- Barbados → United Kingdom
+- Basutoland → United Kingdom
+- Bechuanaland Protectorate → United Kingdom
+- British Guiana → United Kingdom
+- British Honduras → United Kingdom
+- British India → United Kingdom
+- British India → United Kingdom
+- British Malaya → United Kingdom
+- Brunei → United Kingdom
+- Burundi → Belgium
+- Cambodia → France
+- Cameroon (France) → France
+- Ceylon → United Kingdom
+- Cochinchina → France
+- Congo (Belgium) → Belgium
+- Curaçao and Dependencies → Netherlands
+- Dominica → United Kingdom
+- Dutch Guiana → Netherlands
+- Easter Island → Chile
+- Eritrea → Italy
+- Ethiopia → Italy
+- Fiji → United Kingdom
+- French Congo → France
+- French Equatorial Africa → France
+- French Guiana → France
+- French Indochina → France
+- French West Africa → France
+- Gambia → United Kingdom
+- Gilbert and Ellice Islands → United Kingdom
+- Gold Coast → United Kingdom
+- Grenada → United Kingdom
+- Guadeloupe → France
+- Guam → United States
+- Hail → Saudi Arabia
+- Hejaz → Saudi Arabia
+- Hong Kong → United Kingdom
+- Indonesia (Netherlands) → Netherlands
+- Jamaica → United Kingdom
+- Kenya → United Kingdom
+- Kuwait → United Kingdom
+- Laos → France
+- Libya → Italy
+- Madagascar → France
+- Martinique → France
+- Montserrat → United Kingdom
+- Morocco (French Protectorate) → France
+- Mozambique → Portugal
+- New Caledonia → France
+- Newfoundland → United Kingdom
+- Nigeria → United Kingdom
+- Niue → New Zealand
+- Northern Rhodesia → United Kingdom
+- Nyasaland → United Kingdom
+- Oman (British Protectorate) → United Kingdom
+- Palestine (British Mandate) → United Kingdom
+- Palestine (British Mandate) → United Kingdom
+- Philippines → United States
+- Portuguese Guinea → Portugal
+- Puerto Rico → United States
+- Qatar → United Kingdom
+- Rwanda → Belgium
+- Saint Barthelemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Saint Lucia → United Kingdom
+- Saint Martin → France
+- Saint Vincent and the Grenadines → United Kingdom
+- Saipan → Japan
+- Samoa (New Zealand Mandate) → New Zealand
+- Sierra Leone → United Kingdom
+- Somaliland (British) → United Kingdom
+- Somaliland (French) → France
+- Somaliland (Italian) → Italy
+- Southern Rhodesia → United Kingdom
+- Spanish Guinea → Spain
+- Spanish Sahara → Spain
+- Spanish Sahara → Spain
+- Swaziland → United Kingdom
+- Syria → France
+- Tanganyika (British Mandate) → United Kingdom
+- Tonga → United Kingdom
+- Transjordan → United Kingdom
+- Trinidad and Tobago → United Kingdom
+- Trucial States → United Kingdom
+- Tunisia → France
+- Turks and Caicos Islands → United Kingdom
+- Uganda → United Kingdom
+- United States Virgin Islands → United States
+- Wallis and Futuna Islands → France
+- Walvis Bay → Union of South Africa
+
+--------------------------------------------------
+
+YEAR 1945
+=========
+Renamed:
+- Angola (Portugal) → Angola
+- Annam → French Indochina
+- Bangladesh → British India
+- Belize → British Honduras
+- Benin → French Dahomey
+- Botswana → Bechuanaland Protectorate
+- Burkina Faso → French Upper Volta
+- Burundi → Ruanda-Urundi
+- Cambodia → French Indochina
+- Cameroon → French Cameroons
+- Central African Republic → French Oubangui-Chari
+- Chad → French Chad
+- Cochin China → French Indochina
+- Congo → French Middle Congo
+- Cyraneica (UK Lybia) → Cyrenaica
+- Djibouti → French Somaliland
+- Dutch Guinea → Suriname
+- Equatorial Guinea → Spanish Guinea
+- Fezzan (Frech Lybia) → Fezzan
+- Gabon → French Gabon
+- Gambia, The → Gambia
+- Germany (France) → Germany (French Zone)
+- Germany (Soviet) → Germany (Soviet Zone)
+- Germany (UK) → Germany (British Zone)
+- Germany (USA) → Germany (American Zone)
+- Guinea → French Guinea
+- Guinea-Bissau (Portugal) → Portuguese Guinea
+- Guyana → British Guiana
+- India → British India
+- Indonesia → Netherlands East Indies
+- Israel → Palestine (British Mandate)
+- Ivory Coast → French Ivory Coast
+- Jamaica (UK) → Jamaica
+- Japan (USA) → Japan
+- Jordan → Transjordan
+- Korea (USA) → Korea (US Zone)
+- Korea (USSR) → Korea (Soviet Zone)
+- Laos → French Indochina
+- Lesotho → Basutoland
+- Madagascar (France) → Madagascar
+- Malaysia → British Malaya
+- Mali → French Sudan
+- Martinique (France) → Martinique
+- Mauritania → French Mauritania
+- Morocco → French Morocco
+- Mozambique (Portugal) → Mozambique
+- Namibia → South West Africa
+- Niger → French Niger
+- Pakistan → British India
+- Papua New Guinea → Territory of Papua and New Guinea
+- Philippines → Philippines (US Commonwealth)
+- Rapa Nui → Easter Island
+- Rhodesia → Southern Rhodesia
+- Rwanda → Ruanda-Urundi
+- Saar Protectorate → Saarland
+- Saint Barthelemy → Saint Barthélemy
+- Samoa → Western Samoa
+- Senegal → French Senegal
+- Somalia → Somalia (British Administration)
+- Southern Cameroon → British Cameroons
+- Sri Lanka → Ceylon
+- Sudan → Anglo-Egyptian Sudan
+- Tanzania, United Republic of → Tanganyika (British Mandate)
+- Togo → Togoland (Mandate)
+- Tonkin → French Indochina
+- Trinidad → Trinidad and Tobago
+- Tripolitana (UK Lybia) → Tripolitania
+- United Arab Emirates → Trucial States
+- Western Sahara → Spanish Sahara
+- Yemen → Yemen (Kingdom)
+- Zaire → Belgian Congo
+
+PART_OF corrections:
+- Algeria → France
+- American Samoa → United States
+- Anglo-Egyptian Sudan → United Kingdom
+- Angola → Portugal
+- Anguilla → United Kingdom
+- Antigua and Barbuda → United Kingdom
+- Bahamas → United Kingdom
+- Barbados → United Kingdom
+- Basutoland → United Kingdom
+- Bechuanaland Protectorate → United Kingdom
+- Belgian Congo → Belgium
+- British Cameroons → United Kingdom
+- British Guiana → United Kingdom
+- British Honduras → United Kingdom
+- British India → United Kingdom
+- British India → United Kingdom
+- British India → United Kingdom
+- British Malaya → United Kingdom
+- British Somaliland → United Kingdom
+- Brunei → United Kingdom
+- Burma → United Kingdom
+- Ceylon → United Kingdom
+- Cyrenaica → United Kingdom
+- Dominica → United Kingdom
+- Easter Island → Chile
+- Eritrea → United Kingdom
+- Fezzan → France
+- Fiji → United Kingdom
+- French Cameroons → France
+- French Chad → France
+- French Dahomey → France
+- French Gabon → France
+- French Guiana → France
+- French Guinea → France
+- French Indochina → France
+- French Indochina → France
+- French Indochina → France
+- French Indochina → France
+- French Indochina → France
+- French Ivory Coast → France
+- French Mauritania → France
+- French Middle Congo → France
+- French Morocco → France
+- French Niger → France
+- French Oubangui-Chari → France
+- French Senegal → France
+- French Somaliland → France
+- French Sudan → France
+- French Upper Volta → France
+- Gambia → United Kingdom
+- Germany (American Zone) → Germany
+- Germany (British Zone) → Germany
+- Germany (French Zone) → Germany
+- Germany (Soviet Zone) → Germany
+- Gold Coast → United Kingdom
+- Grenada → United Kingdom
+- Guadeloupe → France
+- Hong Kong → United Kingdom
+- Jamaica → United Kingdom
+- Kenya → United Kingdom
+- Korea (Soviet Zone) → Korea
+- Korea (US Zone) → Korea
+- Kuwait → United Kingdom
+- Madagascar → France
+- Manchuria → China
+- Martinique → France
+- Montserrat → United Kingdom
+- Mozambique → Portugal
+- Netherlands Antilles → Netherlands
+- Netherlands East Indies → Netherlands
+- Nigeria → United Kingdom
+- Niue → New Zealand
+- Northern Rhodesia → United Kingdom
+- Nyasaland → United Kingdom
+- Palestine (British Mandate) → United Kingdom
+- Philippines (US Commonwealth) → United States
+- Portuguese Guinea → Portugal
+- Puerto Rico → United States
+- Qatar → United Kingdom
+- Ruanda-Urundi → Belgium
+- Ruanda-Urundi → Belgium
+- Saarland → Germany
+- Saint Barthélemy → France
+- Saint Kitts and Nevis → United Kingdom
+- Saint Lucia → United Kingdom
+- Saint Vincent and the Grenadines → United Kingdom
+- Sierra Leone → United Kingdom
+- Somalia (British Administration) → United Kingdom
+- South West Africa → South Africa
+- Southern Rhodesia → United Kingdom
+- Spanish Guinea → Spain
+- Spanish Sahara → Spain
+- Suriname → Netherlands
+- Suriname → Netherlands
+- Swaziland → United Kingdom
+- Taiwan → China
+- Tanganyika (British Mandate) → United Kingdom
+- Territory of Papua and New Guinea → Australia
+- Tonga → United Kingdom
+- Transjordan → United Kingdom
+- Trinidad and Tobago → United Kingdom
+- Tripolitania → United Kingdom
+- Trucial States → United Kingdom
+- Tunisia → France
+- Turks and Caicos Islands → United Kingdom
+- Uganda → United Kingdom
+- United States Virgin Islands → United States
+- Wallis and Futuna Islands → France
+- Western Samoa → New Zealand
+- Xinjiang → China
+
+--------------------------------------------------
+
+YEAR 1960
+=========
+Renamed:
+- Belize → British Honduras
+- Benin → Dahomey
+- Botswana → Bechuanaland Protectorate
+- Burkina Faso → Upper Volta
+- China → People's Republic of China
+- Congo → Republic of the Congo (Brazzaville)
+- Djibouti → French Somaliland
+- East Germany → German Democratic Republic
+- Equatorial Guinea → Spanish Guinea
+- Gambia, The → Gambia
+- Guinea-Bissau → Portuguese Guinea
+- Guyana → British Guiana
+- Ivory Coast → Côte d'Ivoire
+- Korea, Democratic People's Republic of → North Korea
+- Korea, Republic of → South Korea
+- Lesotho → Basutoland
+- Madagascar → Malagasy Republic
+- Malawi → Nyasaland
+- Malaysia → Federation of Malaya
+- Namibia → South West Africa
+- Papua New Guinea → Territory of Papua and New Guinea
+- Rapa Nui → Easter Island
+- Samoa → Western Samoa
+- Somalia → Somali Republic
+- Sri Lanka → Ceylon
+- Taiwan → Republic of China
+- Tanzania, United Republic of → Tanganyika
+- Trinidad → Trinidad and Tobago
+- USSR → Soviet Union
+- United Arab Emirates → Trucial States
+- Wallis and Futuna Islands → Wallis and Futuna
+- West Germany → Federal Republic of Germany
+- Western Sahara → Spanish Sahara
+- Yemen → Yemen Arab Republic
+- Zaire → Republic of the Congo (Léopoldville)
+- Zambia → Northern Rhodesia
+- Zimbabwe → Southern Rhodesia
+
+PART_OF corrections:
+- Algeria → France
+- American Samoa → United States
+- Angola → Portugal
+- Bahamas → United Kingdom
+- Basutoland → United Kingdom
+- Bechuanaland Protectorate → United Kingdom
+- British Guiana → United Kingdom
+- British Honduras → United Kingdom
+- Brunei → United Kingdom
+- Burundi → Belgium
+- Cyprus → United Kingdom
+- Easter Island → Chile
+- Eritrea → Ethiopia
+- Fiji → United Kingdom
+- French Guiana → France
+- French Somaliland → France
+- Gambia → United Kingdom
+- Greenland → Denmark
+- Hong Kong → United Kingdom
+- Jamaica → United Kingdom
+- Kenya → United Kingdom
+- Kuwait → United Kingdom
+- Mozambique → Portugal
+- Niue → New Zealand
+- Northern Rhodesia → United Kingdom
+- Nyasaland → United Kingdom
+- Portuguese Guinea → Portugal
+- Puerto Rico → United States
+- Qatar → United Kingdom
+- Rwanda → Belgium
+- Sierra Leone → United Kingdom
+- South West Africa → South Africa
+- Southern Rhodesia → United Kingdom
+- Spanish Guinea → Spain
+- Spanish Sahara → Spain
+- Suriname → Netherlands
+- Swaziland → United Kingdom
+- Tanganyika → United Kingdom
+- Territory of Papua and New Guinea → Australia
+- Tibet → China
+- Tonga → United Kingdom
+- Trinidad and Tobago → United Kingdom
+- Trucial States → United Kingdom
+- Turks and Caicos Islands → United Kingdom
+- Uganda → United Kingdom
+- Wallis and Futuna → France
+- Western Samoa → New Zealand
+
+--------------------------------------------------
+
+YEAR 1994
+=========
+Renamed:
+- Byelarus → Belarus
+- Congo → Republic of the Congo
+- Gambia, The → Gambia
+- Ivory Coast → Côte d'Ivoire
+- Korea, Democratic People's Republic of → North Korea
+- Korea, Republic of → South Korea
+- Macedonia → Republic of Macedonia
+- Rapa Nui → Easter Island
+- Russia → Russian Federation
+- Saint Barthelemy → Saint Barthélemy
+- Taiwan → Taiwan (Republic of China)
+- Tanzania, United Republic of → Tanzania
+- Trinidad → Trinidad and Tobago
+- Turkish Cypriot-administered area → Northern Cyprus
+- Zaire → Zaire (Democratic Republic of the Congo)
+
+PART_OF corrections:
+- American Samoa → United States
+- Anguilla → United Kingdom
+- Easter Island → Chile
+- French Guiana → France
+- Greenland → Denmark
+- Guadeloupe → France
+- Hong Kong → United Kingdom
+- Martinique → France
+- Montserrat → United Kingdom
+- Netherlands Antilles → Netherlands
+- Niue → New Zealand
+- Puerto Rico → United States
+- Saint Barthélemy → France
+- Saint Martin → France
+- Turks and Caicos Islands → United Kingdom
+- United States Virgin Islands → United States
+- Wallis and Futuna Islands → France
+
+--------------------------------------------------
+
+YEAR 2000
+=========
+Renamed:
+- Byelarus → Belarus
+- Congo → Republic of the Congo
+- Gambia, The → Gambia
+- Korea, Democratic People's Republic of → North Korea
+- Korea, Republic of → South Korea
+- Rapa Nui → Easter Island
+- Saint Barthelemy → Saint Barthélemy
+- Tanzania, United Republic of → Tanzania
+- Trinidad → Trinidad and Tobago
+- Turkish Cypriot-administered area → Northern Cyprus
+- Wallis and Futuna Islands → Wallis and Futuna
+- Zaire → Democratic Republic of the Congo
+
+PART_OF corrections:
+- American Samoa → United States
+- Anguilla → United Kingdom
+- Easter Island → Chile
+- French Guiana → France
+- Greenland → Denmark
+- Guadeloupe → France
+- Hong Kong → China
+- Martinique → France
+- Montenegro → Federal Republic of Yugoslavia
+- Montserrat → United Kingdom
+- Netherlands Antilles → Netherlands
+- Niue → New Zealand
+- Puerto Rico → United States
+- Saint Barthélemy → France
+- Serbia → Federal Republic of Yugoslavia
+- Turks and Caicos Islands → United Kingdom
+- United States Virgin Islands → United States
+- Wallis and Futuna → France
+
+--------------------------------------------------
+
+YEAR 2010
+=========
+Renamed:
+- Burma → Myanmar
+- Byelarus → Belarus
+- Congo → Republic of the Congo
+- Gambia, The → Gambia
+- Ivory Coast → Côte d'Ivoire
+- Korea, Democratic People's Republic of → North Korea
+- Korea, Republic of → South Korea
+- Rapa Nui → Easter Island
+- Saint Barthelemy → Saint Barthélemy
+- Tanzania, United Republic of → Tanzania
+- Trinidad → Trinidad and Tobago
+- Turkish Cypriot-administered area → Northern Cyprus
+- Zaire → Democratic Republic of the Congo
+
+PART_OF corrections:
+- American Samoa → United States
+- Anguilla → United Kingdom
+- Easter Island → Chile
+- French Guiana → France
+- Greenland → Denmark
+- Guadeloupe → France
+- Hong Kong → China
+- Martinique → France
+- Montserrat → United Kingdom
+- Netherlands Antilles → Netherlands
+- Niue → New Zealand
+- Northern Cyprus → Cyprus
+- Puerto Rico → United States
+- Saint Barthélemy → France
+- Saint Martin → France
+- Turks and Caicos Islands → United Kingdom
+- United States Virgin Islands → United States
+- Wallis and Futuna Islands → France
+- Western Sahara → Morocco
 
 --------------------------------------------------
 

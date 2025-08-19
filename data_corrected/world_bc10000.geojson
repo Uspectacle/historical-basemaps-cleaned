@@ -3147,7 +3147,7 @@
       "properties": {
         "NAME": "Aboriginal Tasmanians",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Aboriginal Tasmanians"
+        "PART_OF": "Aboriginal tribes"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8855,7 +8855,7 @@
       "properties": {
         "NAME": "Levantine Corridor (Neolithic Farmers)",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Levantine Corridor (Neolithic Farmers)"
+        "PART_OF": "Neolithic Farmers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8926,7 +8926,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "HIghland Mesolithic Hunter-Foragers",
+        "NAME": "Highland Mesolithic Hunter-Foragers",
         "BORDER_PRECISION": 1,
         "PART_OF": "HIghland Mesolithic Hunter-Foragers"
       },

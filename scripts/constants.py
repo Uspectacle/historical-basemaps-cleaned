@@ -20,3 +20,11 @@ INF_INT = 1 << 1000
 # Valid border precision values
 VALID_BORDER_PRECISION = {'1', '2', '3'}
 DEFAULT_BORDER_PRECISION = 1
+
+# Gemini API configuration
+MODEL_NAME = "gemini-2.5-flash"
+MAX_WORKERS = 15
+MAX_REQUESTS_PER_MINUTE = 15
+REQUEST_TIMEOUT_SECONDS = 300  # 5 minutes
+MAX_NAMES_PER_REQUEST = 500
+MAX_ATTEMPT = 5

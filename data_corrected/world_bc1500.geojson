@@ -5178,7 +5178,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zhoa",
+        "NAME": "Zhou Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zhoa"
       },
@@ -5770,7 +5770,7 @@
       "properties": {
         "NAME": "Kush",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kush"
+        "PART_OF": "Egypt"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8064,7 +8064,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -18063,7 +18063,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -27420,7 +27420,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -60137,7 +60137,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sinic",
+        "NAME": "Shang Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sinic"
       },

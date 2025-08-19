@@ -6,7 +6,7 @@
       "properties": {
         "NAME": "Simhala",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Simhala"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -1716,7 +1716,7 @@
       "properties": {
         "NAME": "Greek city-states",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Greek city-states"
+        "PART_OF": "Empire of Alexander"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3337,7 +3337,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hindu kingdoms and republics",
+        "NAME": "Hindu kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms and republics"
       },
@@ -3868,7 +3868,7 @@
       "properties": {
         "NAME": "Magadha",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Magadha"
+        "PART_OF": "Hindu kingdoms"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4460,7 +4460,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zhow states",
+        "NAME": "Zhou states",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zhow states"
       },
@@ -5312,7 +5312,7 @@
       "properties": {
         "NAME": "Atropatene",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Atropatene"
+        "PART_OF": "Empire of Alexander"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5513,7 +5513,7 @@
       "properties": {
         "NAME": "Armenia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Armenia"
+        "PART_OF": "Empire of Alexander"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5582,7 +5582,7 @@
       "properties": {
         "NAME": "Colchis",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Colchis"
+        "PART_OF": "Empire of Alexander"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5655,7 +5655,7 @@
       "properties": {
         "NAME": "Cappadocia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cappadocia"
+        "PART_OF": "Empire of Alexander"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10183,7 +10183,7 @@
       "properties": {
         "NAME": "Sabines",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sabines"
+        "PART_OF": "Rome"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -41555,7 +41555,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -41632,7 +41632,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -42741,7 +42741,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -46624,7 +46624,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },

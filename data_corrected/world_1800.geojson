@@ -4,9 +4,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Luxembourg",
+        "NAME": "Luxembourg (French)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Luxembourg"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7857,7 +7857,7 @@
       "properties": {
         "NAME": "Philippines",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Philippines"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10872,7 +10872,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "M?ori",
+        "NAME": "Māori",
         "BORDER_PRECISION": 3,
         "PART_OF": "M?ori"
       },
@@ -11911,7 +11911,7 @@
       "properties": {
         "NAME": "Austrian Netherlands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Habsburg Austria"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -12584,7 +12584,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Malaya",
+        "NAME": "Malay Sultanates",
         "BORDER_PRECISION": 3,
         "PART_OF": "Malaya"
       },
@@ -13325,7 +13325,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Papua New Guinea",
+        "NAME": "Papuan Indigenous Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Papua New Guinea"
       },
@@ -13970,7 +13970,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aboriginal Tasmanians",
+        "NAME": "Tasmanian Aboriginal Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Aboriginal Tasmanians"
       },
@@ -16133,7 +16133,7 @@
       "properties": {
         "NAME": "Dutch East Indies",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch East Indies"
+        "PART_OF": "Batavian Republic"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20538,7 +20538,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hohenzollern",
+        "NAME": "Hohenzollern Principalities",
         "BORDER_PRECISION": 3,
         "PART_OF": "Hohenzollern"
       },
@@ -20591,7 +20591,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Waldeck",
+        "NAME": "Principality of Waldeck",
         "BORDER_PRECISION": 3,
         "PART_OF": "Waldeck"
       },
@@ -20724,7 +20724,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lippe-Detmold",
+        "NAME": "Principality of Lippe-Detmold",
         "BORDER_PRECISION": 3,
         "PART_OF": "Lippe-Detmold"
       },
@@ -20885,7 +20885,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Brunswick",
+        "NAME": "Duchy of Brunswick",
         "BORDER_PRECISION": 3,
         "PART_OF": "Brunswick"
       },
@@ -21218,7 +21218,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Anhalt",
+        "NAME": "Anhalt Duchies",
         "BORDER_PRECISION": 3,
         "PART_OF": "Anhalt"
       },
@@ -21523,7 +21523,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lübeck",
+        "NAME": "Free City of Lübeck",
         "BORDER_PRECISION": 3,
         "PART_OF": "Lübeck"
       },
@@ -21568,7 +21568,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oldenburg",
+        "NAME": "Duchy of Oldenburg",
         "BORDER_PRECISION": 3,
         "PART_OF": "Oldenburg"
       },
@@ -21929,9 +21929,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hanover",
+        "NAME": "Electorate of Hanover",
         "BORDER_PRECISION": 3,
-        "PART_OF": "UK"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -22130,7 +22130,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bremen",
+        "NAME": "Free City of Bremen",
         "BORDER_PRECISION": 3,
         "PART_OF": "Bremen"
       },
@@ -22173,7 +22173,7 @@
       "properties": {
         "NAME": "Cuxhaven",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cuxhaven"
+        "PART_OF": "Free City of Hamburg"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -22208,9 +22208,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Holstein",
+        "NAME": "Duchy of Holstein",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Holstein"
+        "PART_OF": "Denmark-Norway"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -22417,7 +22417,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hamburg",
+        "NAME": "Free City of Hamburg",
         "BORDER_PRECISION": 3,
         "PART_OF": "Hamburg"
       },
@@ -22474,7 +22474,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Schaumburg-Lippe",
+        "NAME": "Principality of Schaumburg-Lippe",
         "BORDER_PRECISION": 3,
         "PART_OF": "Schaumburg-Lippe"
       },
@@ -22527,7 +22527,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Prussia",
+        "NAME": "Kingdom of Prussia",
         "BORDER_PRECISION": 3,
         "PART_OF": "Prussia"
       },
@@ -24416,7 +24416,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Algiers",
+        "NAME": "Algiers (Ottoman Regency)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Ottoman Empire"
       },
@@ -24725,7 +24725,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tunis",
+        "NAME": "Beylik of Tunis",
         "BORDER_PRECISION": 3,
         "PART_OF": "Ottoman Empire"
       },
@@ -24922,7 +24922,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hausa States",
+        "NAME": "Hausa City-States",
         "BORDER_PRECISION": 3,
         "PART_OF": "Hausa States"
       },
@@ -24991,7 +24991,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tripolitania",
+        "NAME": "Tripolitania (Ottoman Regency)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Ottoman Empire"
       },
@@ -25245,7 +25245,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oman",
+        "NAME": "Sultanate of Oman",
         "BORDER_PRECISION": 3,
         "PART_OF": "Oman"
       },
@@ -25430,7 +25430,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nejd",
+        "NAME": "Emirate of Nejd",
         "BORDER_PRECISION": 3,
         "PART_OF": "Nejd"
       },
@@ -25519,7 +25519,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yemen",
+        "NAME": "Yemeni Imamates",
         "BORDER_PRECISION": 3,
         "PART_OF": "Yemen"
       },
@@ -25676,7 +25676,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Laos",
+        "NAME": "Lao Kingdoms",
         "BORDER_PRECISION": 3,
         "PART_OF": "Laos"
       },
@@ -26092,7 +26092,7 @@
       "properties": {
         "NAME": "Cochin China",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Cochin China"
+        "PART_OF": "Dai Viet"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -26792,7 +26792,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Morocco",
+        "NAME": "Sultanate of Morocco",
         "BORDER_PRECISION": 3,
         "PART_OF": "Morocco"
       },
@@ -27039,7 +27039,7 @@
       "properties": {
         "NAME": "British Guiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "UK"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -30463,7 +30463,7 @@
       "properties": {
         "NAME": "Viceroyalty of the Río de la Plata",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Viceroyalty of the Río de la Plata"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -31426,9 +31426,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Arakan",
+        "NAME": "Arakan Kingdom",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Arakan"
+        "PART_OF": "Konbaung Dynasty (Burma)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -31591,9 +31591,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Venetia",
+        "NAME": "Venetia (Austrian)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Venetia"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -31848,7 +31848,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Parma",
+        "NAME": "Duchy of Parma",
         "BORDER_PRECISION": 3,
         "PART_OF": "Parma"
       },
@@ -32392,7 +32392,7 @@
       "properties": {
         "NAME": "Pontremoli",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Pontremoli"
+        "PART_OF": "Grand Duchy of Tuscany"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -32453,7 +32453,7 @@
       "properties": {
         "NAME": "Fivizzano",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Fivizzano"
+        "PART_OF": "Grand Duchy of Tuscany"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -32492,7 +32492,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lucca",
+        "NAME": "Republic of Lucca",
         "BORDER_PRECISION": 3,
         "PART_OF": "Lucca"
       },
@@ -32573,7 +32573,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tuscany",
+        "NAME": "Grand Duchy of Tuscany",
         "BORDER_PRECISION": 3,
         "PART_OF": "Tuscany"
       },
@@ -32818,7 +32818,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Modena",
+        "NAME": "Duchy of Modena",
         "BORDER_PRECISION": 3,
         "PART_OF": "Modena"
       },
@@ -32993,7 +32993,7 @@
       "properties": {
         "NAME": "Massa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Massa"
+        "PART_OF": "Grand Duchy of Tuscany"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33038,7 +33038,7 @@
       "properties": {
         "NAME": "Goa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Goa"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33099,7 +33099,7 @@
       "properties": {
         "NAME": "Cape Colony",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Netherlands"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33262,9 +33262,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dutch settlements",
+        "NAME": "Dutch Colonial Settlements",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dutch settlements"
+        "PART_OF": "Batavian Republic"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33431,7 +33431,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Xhosa",
+        "NAME": "Xhosa Kingdoms",
         "BORDER_PRECISION": 3,
         "PART_OF": "Xhosa"
       },
@@ -33512,7 +33512,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zulu",
+        "NAME": "Zulu Chiefdoms",
         "BORDER_PRECISION": 3,
         "PART_OF": "Zulu"
       },
@@ -33627,7 +33627,7 @@
       "properties": {
         "NAME": "Delagoa Bay",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Delagoa Bay"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33690,7 +33690,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Expansionist Kingdom of Merina",
+        "NAME": "Kingdom of Imerina",
         "BORDER_PRECISION": 3,
         "PART_OF": "Expansionist Kingdom of Merina"
       },
@@ -33747,7 +33747,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Senegal",
+        "NAME": "Senegalese States and European Posts",
         "BORDER_PRECISION": 3,
         "PART_OF": "Senegal"
       },
@@ -33810,7 +33810,7 @@
       "properties": {
         "NAME": "Portuguese Guinea",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Portuguese Guinea"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -33873,7 +33873,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Burma",
+        "NAME": "Konbaung Dynasty (Burma)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Burma"
       },
@@ -34470,9 +34470,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Acadian Peninsula (UK)",
+        "NAME": "Acadian Peninsula",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Acadian Peninsula (UK)"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -37144,7 +37144,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bornu-Kanem",
+        "NAME": "Bornu Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Bornu-Kanem"
       },
@@ -37225,7 +37225,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Air",
+        "NAME": "Sultanate of Aïr",
         "BORDER_PRECISION": 3,
         "PART_OF": "Air"
       },
@@ -37372,7 +37372,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Segu",
+        "NAME": "Segu Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Segu"
       },
@@ -37449,7 +37449,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mossi States",
+        "NAME": "Mossi Kingdoms",
         "BORDER_PRECISION": 3,
         "PART_OF": "Mossi States"
       },
@@ -37498,7 +37498,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Asante",
+        "NAME": "Ashanti Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Asante"
       },
@@ -37684,7 +37684,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dahomey",
+        "NAME": "Dahomey Kingdom",
         "BORDER_PRECISION": 3,
         "PART_OF": "Dahomey"
       },
@@ -37809,7 +37809,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oyo",
+        "NAME": "Oyo Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Oyo"
       },
@@ -37911,7 +37911,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sotho",
+        "NAME": "Sotho Chiefdoms",
         "BORDER_PRECISION": 3,
         "PART_OF": "Sotho"
       },
@@ -38020,7 +38020,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bagirmi",
+        "NAME": "Bagirmi Sultanate",
         "BORDER_PRECISION": 3,
         "PART_OF": "Bagirmi"
       },
@@ -38122,7 +38122,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Darfur",
+        "NAME": "Darfur Sultanate",
         "BORDER_PRECISION": 3,
         "PART_OF": "Darfur"
       },
@@ -38175,7 +38175,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lunda",
+        "NAME": "Lunda Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Lunda"
       },
@@ -38228,7 +38228,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Luba",
+        "NAME": "Luba Kingdom",
         "BORDER_PRECISION": 3,
         "PART_OF": "Luba"
       },
@@ -38442,7 +38442,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lozi",
+        "NAME": "Lozi Kingdom",
         "BORDER_PRECISION": 3,
         "PART_OF": "Lozi"
       },
@@ -38527,7 +38527,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rozwi",
+        "NAME": "Rozwi Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Rozwi"
       },
@@ -38633,9 +38633,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Circars",
+        "NAME": "Northern Circars",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Circars"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -38948,9 +38948,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cochin",
+        "NAME": "Kingdom of Cochin",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Netherlands"
+        "PART_OF": "British India"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39019,7 +39019,7 @@
       "properties": {
         "NAME": "Travancore",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Netherlands"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39108,7 +39108,7 @@
       "properties": {
         "NAME": "Kanara",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Kanara"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39246,7 +39246,7 @@
       "properties": {
         "NAME": "Carnatic",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Carnatic"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39501,9 +39501,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Madras",
+        "NAME": "Madras Presidency",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Madras"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39568,7 +39568,7 @@
       "properties": {
         "NAME": "Gooty",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Gooty"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39619,9 +39619,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nizam's Dominions",
+        "NAME": "Nizam's Dominions (Hyderabad)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Nizam's Dominions"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39874,7 +39874,7 @@
       "properties": {
         "NAME": "Portuguese East Africa",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Portuguese East Africa"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -39943,7 +39943,7 @@
       "properties": {
         "NAME": "Zanzibar",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Zanzibar"
+        "PART_OF": "Sultanate of Oman"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -40222,7 +40222,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Funj",
+        "NAME": "Sultanate of Sennar (Funj)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Funj"
       },
@@ -40428,7 +40428,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ethiopia",
+        "NAME": "Ethiopian Empire",
         "BORDER_PRECISION": 3,
         "PART_OF": "Ethiopia"
       },
@@ -40610,7 +40610,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mecklenburg-Strelitz",
+        "NAME": "Duchy of Mecklenburg-Strelitz",
         "BORDER_PRECISION": 3,
         "PART_OF": "UK"
       },
@@ -41631,7 +41631,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bavaria",
+        "NAME": "Electorate of Bavaria",
         "BORDER_PRECISION": 3,
         "PART_OF": "Bavaria"
       },
@@ -41924,7 +41924,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mecklenburg-Schwerin",
+        "NAME": "Duchy of Mecklenburg-Schwerin",
         "BORDER_PRECISION": 3,
         "PART_OF": "Mecklenburg-Schwerin"
       },
@@ -42333,7 +42333,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Thuringia",
+        "NAME": "Thuringian States",
         "BORDER_PRECISION": 3,
         "PART_OF": "Thuringia"
       },
@@ -42646,7 +42646,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saxony",
+        "NAME": "Electorate of Saxony",
         "BORDER_PRECISION": 3,
         "PART_OF": "Saxony"
       },
@@ -43339,7 +43339,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Persia",
+        "NAME": "Qajar Persia",
         "BORDER_PRECISION": 3,
         "PART_OF": "Persia"
       },
@@ -46028,7 +46028,7 @@
       "properties": {
         "NAME": "Kingdom of Ireland",
         "BORDER_PRECISION": 3,
-        "PART_OF": "UK"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -46411,7 +46411,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Guanches",
+        "NAME": "Guanche People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Guanches"
       },
@@ -46520,9 +46520,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Quebec",
+        "NAME": "Lower Canada (Quebec)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "France"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -49599,7 +49599,7 @@
       "properties": {
         "NAME": "Dominica",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Dominica"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -49760,7 +49760,7 @@
       "properties": {
         "NAME": "Anguilla",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Anguilla"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -49861,7 +49861,7 @@
       "properties": {
         "NAME": "Netherlands Antilles",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Netherlands Antilles"
+        "PART_OF": "Batavian Republic"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -50317,9 +50317,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saint Barthelemy",
+        "NAME": "Saint Barthélemy",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Saint Barthelemy"
+        "PART_OF": "Sweden"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -50390,7 +50390,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Polynesians",
+        "NAME": "Polynesian Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Polynesians"
       },
@@ -50719,7 +50719,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shuar",
+        "NAME": "Shuar People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Shuar"
       },
@@ -51445,7 +51445,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yup'ik & Cup'ik",
+        "NAME": "Yup'ik and Cup'ik Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Yup'ik & Cup'ik"
       },
@@ -53002,7 +53002,7 @@
       "properties": {
         "NAME": "Rupert's Land",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Rupert's Land"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -56595,7 +56595,7 @@
       "properties": {
         "NAME": "Turks and Caicos Islands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Turks and Caicos Islands"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -57048,7 +57048,7 @@
       "properties": {
         "NAME": "Bahamas",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Bahamas"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61179,9 +61179,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ceylon (Dutch)",
+        "NAME": "Ceylon",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Netherlands"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -65801,7 +65801,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nepal",
+        "NAME": "Kingdom of Nepal",
         "BORDER_PRECISION": 3,
         "PART_OF": "Nepal"
       },
@@ -66278,9 +66278,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Luisiana",
+        "NAME": "Spanish Louisiana",
         "BORDER_PRECISION": 3,
-        "PART_OF": "France"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -66681,7 +66681,7 @@
       "properties": {
         "NAME": "Helvetic Republic",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Helvetic Republic"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -68305,9 +68305,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lombardy",
+        "NAME": "Lombardy (Austrian)",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Lombardy"
+        "PART_OF": "Austrian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -70319,7 +70319,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Baden",
+        "NAME": "Margraviate of Baden",
         "BORDER_PRECISION": 3,
         "PART_OF": "Baden"
       },
@@ -70584,7 +70584,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Württemberg",
+        "NAME": "Duchy of Württemberg",
         "BORDER_PRECISION": 3,
         "PART_OF": "Württemberg"
       },
@@ -72970,7 +72970,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Patagonian shellfish and marine mammal hunters",
+        "NAME": "Patagonian Indigenous Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Patagonian shellfish and marine mammal hunters"
       },
@@ -74031,7 +74031,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pampas cultures",
+        "NAME": "Pampas Indigenous Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Pampas cultures"
       },
@@ -74584,7 +74584,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kalaako/Malpa",
+        "NAME": "Kalaako People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Kalaako/Malpa"
       },
@@ -77404,7 +77404,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maya",
+        "NAME": "Maya Peoples",
         "BORDER_PRECISION": 3,
         "PART_OF": "Maya"
       },
@@ -77517,7 +77517,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dyungungoo (Gubbi Gubbi)",
+        "NAME": "Kabi Kabi People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Dyungungoo (Gubbi Gubbi)"
       },
@@ -80340,7 +80340,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Jukun",
+        "NAME": "Jukun Kingdom",
         "BORDER_PRECISION": 3,
         "PART_OF": "Jukun"
       },
@@ -80990,7 +80990,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Doolboong/Miriwoong",
+        "NAME": "Miriwoong People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Doolboong/Miriwoong"
       },
@@ -81631,7 +81631,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kaurna Pangkarra",
+        "NAME": "Kaurna People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Kaurna Pangkarra"
       },
@@ -88548,7 +88548,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wargamaygan",
+        "NAME": "Wargamay",
         "BORDER_PRECISION": 3,
         "PART_OF": "Wargamaygan"
       },
@@ -103308,7 +103308,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Andyamathanha",
+        "NAME": "Adnyamathanha",
         "BORDER_PRECISION": 3,
         "PART_OF": "Andyamathanha"
       },
@@ -113994,7 +113994,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Thul Garrie Waja (Bindal)",
+        "NAME": "Bindal People",
         "BORDER_PRECISION": 3,
         "PART_OF": "Thul Garrie Waja (Bindal)"
       },
@@ -121775,7 +121775,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Australian aboriginal hunter-gatherers",
+        "NAME": "Australian Aboriginal Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Australian aboriginal hunter-gatherers"
       },
@@ -127666,7 +127666,7 @@
       "properties": {
         "NAME": "Batavian Republic",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Batavian Republic"
+        "PART_OF": "France"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -152246,7 +152246,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Japan",
+        "NAME": "Tokugawa Shogunate (Japan)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Japan"
       },
@@ -154917,7 +154917,7 @@
       "properties": {
         "NAME": "Kuril Islands",
         "BORDER_PRECISION": 3,
-        "PART_OF": "(Russian and Japanese claim)"
+        "PART_OF": "Kuril Islands (Disputed)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -156768,7 +156768,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Korea",
+        "NAME": "Joseon Dynasty (Korea)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Korea"
       },
@@ -161720,7 +161720,7 @@
       "properties": {
         "NAME": "Oudh",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Oudh"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -161843,9 +161843,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mysore",
+        "NAME": "Kingdom of Mysore",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Mysore"
+        "PART_OF": "United Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -162032,7 +162032,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rajputs",
+        "NAME": "Rajput States",
         "BORDER_PRECISION": 3,
         "PART_OF": "Rajputs"
       },
@@ -162698,7 +162698,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Afghanistan",
+        "NAME": "Durrani Empire (Afghanistan)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Afghanistan"
       },
@@ -163533,7 +163533,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sikhs",
+        "NAME": "Sikh Confederacy",
         "BORDER_PRECISION": 3,
         "PART_OF": "Sikhs"
       },
@@ -163690,7 +163690,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Qing Empire",
+        "NAME": "Qing Dynasty (China)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Qing Empire"
       },
@@ -166623,7 +166623,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rattanakosin Kingdom",
+        "NAME": "Rattanakosin Kingdom (Siam)",
         "BORDER_PRECISION": 3,
         "PART_OF": "Rattanakosin Kingdom"
       },
@@ -167496,7 +167496,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tuʻi Tonga Empire",
+        "NAME": "Kingdom of Tonga",
         "BORDER_PRECISION": 3,
         "PART_OF": "Tuʻi Tonga Empire"
       },
@@ -173267,7 +173267,7 @@
       "properties": {
         "NAME": "Hong Kong",
         "BORDER_PRECISION": 3,
-        "PART_OF": "Hong Kong"
+        "PART_OF": "Qing Dynasty (China)"
       },
       "geometry": {
         "type": "MultiPolygon",

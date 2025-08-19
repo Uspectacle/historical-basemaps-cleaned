@@ -3147,7 +3147,7 @@
       "properties": {
         "NAME": "Aboriginal Tasmanians",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Aboriginal Tasmanians"
+        "PART_OF": "Hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3324,7 +3324,7 @@
       "properties": {
         "NAME": "Jōmon",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Jōmon"
+        "PART_OF": "Hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4069,7 +4069,7 @@
       "properties": {
         "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Khoisan"
+        "PART_OF": "Hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5000,7 +5000,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hunters-gatherers",
+        "NAME": "Hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hunters-gatherers"
       },
@@ -5621,7 +5621,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Okhotsk culture",
+        "NAME": "Okhotsk Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Okhotsk culture"
       },
@@ -7431,9 +7431,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aboriginal tribes",
+        "NAME": "Aboriginal Tribes",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Aboriginal tribes"
+        "PART_OF": "Hunter-gatherers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9690,7 +9690,7 @@
       "properties": {
         "NAME": "Steppe Mesolithic Hunter-Foragers",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Steppe Mesolithic Hunter-Foragers"
+        "PART_OF": "Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9923,7 +9923,7 @@
       "properties": {
         "NAME": "Alluvial Lowland Mesolithic Hunter-Foragers",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Alluvial Lowland Mesolithic Hunter-Foragers"
+        "PART_OF": "Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10042,9 +10042,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Levantine Corridor (Neolithic Farmers)",
+        "NAME": "Levantine Corridor Neolithic Farmers",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Levantine Corridor (Neolithic Farmers)"
+        "PART_OF": "Neolithic Farmers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10115,9 +10115,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "HIghland Mesolithic Hunter-Foragers",
+        "NAME": "Highland Mesolithic Hunter-Foragers",
         "BORDER_PRECISION": 1,
-        "PART_OF": "HIghland Mesolithic Hunter-Foragers"
+        "PART_OF": "Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10162,7 +10162,7 @@
       "properties": {
         "NAME": "Coastal and Woodland Mesolithic Hunter-Foragers",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Coastal and Woodland Mesolithic Hunter-Foragers"
+        "PART_OF": "Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -10660,7 +10660,7 @@
       "properties": {
         "NAME": "Highland Mesolithic Hunter-Foragers",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Highland Mesolithic Hunter-Foragers"
+        "PART_OF": "Mesolithic Hunter-Foragers"
       },
       "geometry": {
         "type": "MultiPolygon",

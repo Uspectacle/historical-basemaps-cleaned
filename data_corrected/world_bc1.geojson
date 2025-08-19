@@ -4,7 +4,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Meroe",
+        "NAME": "Kingdom of Meroë",
         "BORDER_PRECISION": 1,
         "PART_OF": "Meroe"
       },
@@ -125,7 +125,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saka Kingdom",
+        "NAME": "Indo-Scythian Kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saka Kingdom"
       },
@@ -462,7 +462,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Satavahanihara",
+        "NAME": "Satavahana Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Satavahanihara"
       },
@@ -719,7 +719,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hadramaut",
+        "NAME": "Kingdom of Hadhramaut",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hadramaut"
       },
@@ -1113,7 +1113,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Armenia",
+        "NAME": "Kingdom of Armenia",
         "BORDER_PRECISION": 1,
         "PART_OF": "Armenia"
       },
@@ -1266,7 +1266,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hindu kingdoms",
+        "NAME": "Hindu Kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms"
       },
@@ -1829,7 +1829,7 @@
       "properties": {
         "NAME": "Hainan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hainan"
+        "PART_OF": "Han Dynasty"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -1948,7 +1948,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Anuradhapura Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -2105,7 +2105,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maya chiefdoms and states",
+        "NAME": "Maya Chiefdoms and States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Maya chiefdoms and states"
       },
@@ -2939,7 +2939,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dumonii",
+        "NAME": "Dumnonii",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dumonii"
       },
@@ -3056,7 +3056,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Moche",
+        "NAME": "Moche Culture (Early)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Moche"
       },
@@ -3290,7 +3290,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Axum",
+        "NAME": "Kingdom of Aksum",
         "BORDER_PRECISION": 1,
         "PART_OF": "Axum"
       },
@@ -3411,9 +3411,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Suren Kingdom",
+        "NAME": "Suren Family Domain",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Suren Kingdom"
+        "PART_OF": "Parthian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3560,7 +3560,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dacia",
+        "NAME": "Dacian Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dacia"
       },
@@ -3754,7 +3754,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Teotihuacán",
+        "NAME": "Teotihuacan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Teotihuacán"
       },
@@ -3920,7 +3920,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Boihaenum",
+        "NAME": "Boihaemum",
         "BORDER_PRECISION": 1,
         "PART_OF": "Boihaenum"
       },
@@ -3965,7 +3965,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bosporian Kingdom",
+        "NAME": "Bosporan Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Roman Empire"
       },
@@ -10966,7 +10966,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Xiongnu",
+        "NAME": "Xiongnu Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Xiongnu"
       },
@@ -11143,7 +11143,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Subarctic forest hunter-gatherers",
+        "NAME": "Subarctic Forest Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Subarctic forest hunter-gatherers"
       },
@@ -12852,7 +12852,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Australian aboriginal hunter-gatherers",
+        "NAME": "Australian Aboriginal Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Australian aboriginal hunter-gatherers"
       },
@@ -15109,7 +15109,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tasmanian hunter-gatherers",
+        "NAME": "Tasmanian Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tasmanian hunter-gatherers"
       },
@@ -19043,7 +19043,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Paleo-Siberian hunter-gatherers",
+        "NAME": "Paleo-Siberian Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Paleo-Siberian hunter-gatherers"
       },
@@ -20512,7 +20512,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saami",
+        "NAME": "Sami People",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saami"
       },
@@ -21477,7 +21477,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Finno-Ugric taiga hunter-gatherers",
+        "NAME": "Finno-Ugric Taiga Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Finno-Ugric taiga hunter-gatherers"
       },
@@ -23502,7 +23502,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Arctic marine mammal hunters",
+        "NAME": "Arctic Marine Mammal Hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Arctic marine mammal hunters"
       },
@@ -33319,7 +33319,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Andean hunter-gatherers",
+        "NAME": "Andean Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Andean hunter-gatherers"
       },
@@ -33748,7 +33748,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pampas cultures",
+        "NAME": "Pampas Cultures",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pampas cultures"
       },
@@ -34417,7 +34417,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caribbean hunter-gatherers",
+        "NAME": "Caribbean Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caribbean hunter-gatherers"
       },
@@ -37994,7 +37994,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Patagonian shellfish and marine mammal hunters",
+        "NAME": "Patagonian Shellfish and Marine Mammal Hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Patagonian shellfish and marine mammal hunters"
       },
@@ -39236,7 +39236,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Savanna hunter-gatherers",
+        "NAME": "Savanna Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Savanna hunter-gatherers"
       },
@@ -39725,7 +39725,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Amazon hunter-gatherers",
+        "NAME": "Amazonian Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Amazon hunter-gatherers"
       },
@@ -39922,7 +39922,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Desert hunter-gatherers",
+        "NAME": "Desert Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Desert hunter-gatherers"
       },
@@ -40919,7 +40919,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau Fishers and Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -40996,7 +40996,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific Foraging, Hunting and Fishing Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -43424,7 +43424,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -46126,7 +46126,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Miller",
+        "NAME": "Miller Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Miller"
       },
@@ -46187,7 +46187,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Laurel complex",
+        "NAME": "Laurel Complex",
         "BORDER_PRECISION": 1,
         "PART_OF": "Laurel complex"
       },
@@ -47380,7 +47380,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Copena",
+        "NAME": "Copena Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Copena"
       },
@@ -47465,7 +47465,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Porter",
+        "NAME": "Porter Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Porter"
       },
@@ -48293,7 +48293,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Point Peninsula",
+        "NAME": "Point Peninsula Complex",
         "BORDER_PRECISION": 1,
         "PART_OF": "Point Peninsula"
       },
@@ -49575,7 +49575,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain bison hunters",
+        "NAME": "Plains Bison Hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plain bison hunters"
       },
@@ -49852,7 +49852,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nazca",
+        "NAME": "Nazca Culture (Early)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nazca"
       },
@@ -53799,7 +53799,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mascat",
+        "NAME": "Muscat Region",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mascat"
       },
@@ -54100,7 +54100,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pomeranian culture",
+        "NAME": "Pomeranian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -54325,7 +54325,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sambian-Nothangian culture",
+        "NAME": "Sambian-Nothangian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -54446,7 +54446,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bell-shaped burials culture",
+        "NAME": "Bell-shaped Burials Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -54571,7 +54571,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Western Masurian culture",
+        "NAME": "Western Masurian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -54708,7 +54708,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern Masurian culture",
+        "NAME": "Eastern Masurian Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -54970,7 +54970,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Brushed Pottery culture",
+        "NAME": "Brushed Pottery Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -55147,7 +55147,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Milograd culture",
+        "NAME": "Milograd Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -55224,7 +55224,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain-Pottery culture",
+        "NAME": "Plain-Pottery Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Baltic archeological cultures"
       },
@@ -55410,7 +55410,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nabatean Kingdom",
+        "NAME": "Nabataean Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nabatean Kingdom"
       },
@@ -55615,7 +55615,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Han",
+        "NAME": "Han Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Han"
       },
@@ -57064,7 +57064,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Koguryo",
+        "NAME": "Goguryeo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Koguryo"
       },

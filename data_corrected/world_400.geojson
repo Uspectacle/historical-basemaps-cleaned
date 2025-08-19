@@ -121,7 +121,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Satavahanihara",
+        "NAME": "Satavahana (defunct by 400 CE)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Satavahanihara"
       },
@@ -248,7 +248,7 @@
       "properties": {
         "NAME": "Hadramaut",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hadramaut"
+        "PART_OF": "Himyarite Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -636,7 +636,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Paekche",
+        "NAME": "Baekje",
         "BORDER_PRECISION": 1,
         "PART_OF": "Paekche"
       },
@@ -793,7 +793,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Jin",
+        "NAME": "Eastern Jin Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Jin"
       },
@@ -1803,7 +1803,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Anuradhapura Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -3700,7 +3700,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Persia",
+        "NAME": "Sasanian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Persi"
       },
@@ -13317,7 +13317,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Skirii",
+        "NAME": "Scirii",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hunnic Empire"
       },
@@ -19752,7 +19752,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Koguryo",
+        "NAME": "Goguryeo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Koguryo"
       },
@@ -20488,7 +20488,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ruanruan",
+        "NAME": "Rouran Khaganate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ruanruan"
       },
@@ -42137,7 +42137,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -42214,7 +42214,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -43323,7 +43323,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -47306,7 +47306,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Miller",
+        "NAME": "Miller Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Miller"
       },
@@ -48645,7 +48645,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Porter",
+        "NAME": "Porter Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Porter"
       },
@@ -52428,9 +52428,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Suren Kingdom",
+        "NAME": "Suren family (part of Sasanian Empire)",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Suren Kingdom"
+        "PART_OF": "Sasanian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",

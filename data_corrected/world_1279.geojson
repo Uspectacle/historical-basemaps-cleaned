@@ -4,7 +4,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Thule",
+        "NAME": "Thule people",
         "BORDER_PRECISION": 1,
         "PART_OF": "Thule"
       },
@@ -7215,7 +7215,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cyprus",
+        "NAME": "Kingdom of Cyprus",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cyprus"
       },
@@ -11141,7 +11141,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Madagascar",
+        "NAME": "Madagascan kingdoms and chiefdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Madagascar"
       },
@@ -12721,7 +12721,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Portugal",
+        "NAME": "Kingdom of Portugal",
         "BORDER_PRECISION": 1,
         "PART_OF": "Portugal"
       },
@@ -13026,7 +13026,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Expansionist Kingdom of Merina",
+        "NAME": "Merina Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Expansionist Kingdom of Merina"
       },
@@ -13218,7 +13218,7 @@
       "properties": {
         "NAME": "Hainan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hainan"
+        "PART_OF": "Yuan Dynasty"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13337,7 +13337,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sinhalese kingdom",
+        "NAME": "Kingdom of Dambadeniya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sinhalese kingdom"
       },
@@ -13494,7 +13494,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Teutonic Knights",
+        "NAME": "State of the Teutonic Order",
         "BORDER_PRECISION": 1,
         "PART_OF": "Teutonic Knights"
       },
@@ -13995,7 +13995,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Navarre",
+        "NAME": "Kingdom of Navarre",
         "BORDER_PRECISION": 1,
         "PART_OF": "Navarre"
       },
@@ -14100,7 +14100,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shoa",
+        "NAME": "Sultanate of Showa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shoa"
       },
@@ -14185,7 +14185,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Benin",
+        "NAME": "Kingdom of Benin",
         "BORDER_PRECISION": 1,
         "PART_OF": "Benin"
       },
@@ -14294,7 +14294,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bornu-Kanem",
+        "NAME": "Kanem-Bornu Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bornu-Kanem"
       },
@@ -14443,7 +14443,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yemen",
+        "NAME": "Rasulid Sultanate and other Yemeni states",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yemen"
       },
@@ -14600,7 +14600,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Orissa",
+        "NAME": "Eastern Ganga Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Orissa"
       },
@@ -14986,7 +14986,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mixtec Empire",
+        "NAME": "Mixtec city-states",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mixtec Empire"
       },
@@ -15027,7 +15027,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zapotec Empire",
+        "NAME": "Zapotec city-states",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zapotec Empire"
       },
@@ -15583,7 +15583,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Merinides",
+        "NAME": "Marinid Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Merinides"
       },
@@ -15708,7 +15708,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mali",
+        "NAME": "Mali Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mali"
       },
@@ -15933,7 +15933,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ethiopia",
+        "NAME": "Ethiopian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ethiopia"
       },
@@ -16075,7 +16075,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Makkura",
+        "NAME": "Makuria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Makkura"
       },
@@ -16156,7 +16156,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Alwa",
+        "NAME": "Kingdom of Alwa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Alwa"
       },
@@ -16211,7 +16211,7 @@
       "properties": {
         "NAME": "Hadramaut",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hadramaut"
+        "PART_OF": "Rasulid Sultanate and other Yemeni states"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -16466,7 +16466,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Muscat",
+        "NAME": "Imamate of Oman",
         "BORDER_PRECISION": 1,
         "PART_OF": "Muscat"
       },
@@ -16956,7 +16956,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pandya state",
+        "NAME": "Pandya Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pandya state"
       },
@@ -17117,9 +17117,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chola state",
+        "NAME": "Chola Dynasty",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Chola state"
+        "PART_OF": "Pandya Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -18327,7 +18327,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pagan",
+        "NAME": "Pagan Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pagan"
       },
@@ -18640,7 +18640,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Đại Việt",
+        "NAME": "Đại Việt (Trần Dynasty)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Đại Việt"
       },
@@ -19275,7 +19275,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Luva",
+        "NAME": "Luwa Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Luva"
       },
@@ -19336,7 +19336,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tibet",
+        "NAME": "Tibetan polities",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mongol Empire"
       },
@@ -19870,7 +19870,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kashmir and Ladakh",
+        "NAME": "Kashmir and Ladakh kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kashmir and Ladakh"
       },
@@ -20108,7 +20108,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Poland",
+        "NAME": "Kingdom of Poland",
         "BORDER_PRECISION": 1,
         "PART_OF": "Poland"
       },
@@ -20417,7 +20417,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lithuania",
+        "NAME": "Grand Duchy of Lithuania",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lithuania"
       },
@@ -20534,7 +20534,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bulgar Khanate",
+        "NAME": "Volga Bulgaria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bulgar Khanate"
       },
@@ -20723,7 +20723,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Novgorod",
+        "NAME": "Novgorod Republic",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mongol Empire"
       },
@@ -21196,9 +21196,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ryazan",
+        "NAME": "Principality of Ryazan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mongol Empire"
+        "PART_OF": "Khanate of the Golden Horde"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -21501,7 +21501,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Siberians",
+        "NAME": "Siberian peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Siberians"
       },
@@ -25758,7 +25758,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Serbia",
+        "NAME": "Kingdom of Serbia",
         "BORDER_PRECISION": 1,
         "PART_OF": "Serbia"
       },
@@ -25907,7 +25907,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Venice",
+        "NAME": "Republic of Venice",
         "BORDER_PRECISION": 1,
         "PART_OF": "Venice"
       },
@@ -26806,9 +26806,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sicily",
+        "NAME": "Kingdom of Sicily",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sicily"
+        "PART_OF": "Crown of Aragon"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -27403,7 +27403,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hungary",
+        "NAME": "Kingdom of Hungary",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hungary"
       },
@@ -27800,7 +27800,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "France",
+        "NAME": "Kingdom of France",
         "BORDER_PRECISION": 1,
         "PART_OF": "France"
       },
@@ -28789,7 +28789,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Granada",
+        "NAME": "Emirate of Granada",
         "BORDER_PRECISION": 1,
         "PART_OF": "Granada"
       },
@@ -28906,7 +28906,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Castile",
+        "NAME": "Crown of Castile",
         "BORDER_PRECISION": 1,
         "PART_OF": "Castile"
       },
@@ -29367,7 +29367,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mamluke Sultanate",
+        "NAME": "Mamluk Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mamluke Sultanate"
       },
@@ -30653,7 +30653,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Trebizond",
+        "NAME": "Empire of Trebizond",
         "BORDER_PRECISION": 1,
         "PART_OF": "Trebizond"
       },
@@ -31939,7 +31939,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Georgia",
+        "NAME": "Kingdom of Georgia",
         "BORDER_PRECISION": 1,
         "PART_OF": "Georgia"
       },
@@ -34947,7 +34947,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kediri",
+        "NAME": "Kediri Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kediri"
       },
@@ -35584,7 +35584,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sukhothai",
+        "NAME": "Sukhothai Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sukhothai"
       },
@@ -35869,7 +35869,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Scotland",
+        "NAME": "Kingdom of Scotland",
         "BORDER_PRECISION": 1,
         "PART_OF": "Scotland"
       },
@@ -36266,7 +36266,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "English territory",
+        "NAME": "England",
         "BORDER_PRECISION": 1,
         "PART_OF": "England"
       },
@@ -37243,7 +37243,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Denmark",
+        "NAME": "Kingdom of Denmark",
         "BORDER_PRECISION": 1,
         "PART_OF": "Denmark"
       },
@@ -41278,7 +41278,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shogun Japan (Kamakura)",
+        "NAME": "Kamakura Shogunate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shogun Japan (Kamakura)"
       },
@@ -43913,7 +43913,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dorset",
+        "NAME": "Dorset culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dorset"
       },
@@ -54328,7 +54328,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -55318,7 +55318,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -56625,7 +56625,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -57274,7 +57274,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -63885,7 +63885,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Abdelouadides",
+        "NAME": "Abd al-Wadid Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Abdelouadides"
       },
@@ -63990,7 +63990,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Touareg",
+        "NAME": "Tuareg people",
         "BORDER_PRECISION": 1,
         "PART_OF": "Touareg"
       },
@@ -64299,7 +64299,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Britany",
+        "NAME": "Duchy of Brittany",
         "BORDER_PRECISION": 1,
         "PART_OF": "Britany"
       },
@@ -64492,7 +64492,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bantou",
+        "NAME": "Bantu peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bantou"
       },
@@ -65225,7 +65225,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caloosahatchee cultureure",
+        "NAME": "Caloosahatchee culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caloosahatchee cultureure"
       },
@@ -65386,7 +65386,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sweden",
+        "NAME": "Kingdom of Sweden",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sweden"
       },
@@ -66495,9 +66495,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Seljuk Caliphate",
+        "NAME": "Sultanate of Rum",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mongol Empire"
+        "PART_OF": "Ilkhanate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -66764,7 +66764,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aragón",
+        "NAME": "Crown of Aragon",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aragón"
       },
@@ -67185,7 +67185,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Norway",
+        "NAME": "Kingdom of Norway",
         "BORDER_PRECISION": 1,
         "PART_OF": "Norway"
       },
@@ -76548,7 +76548,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Great Khanate",
+        "NAME": "Yuan Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mongol Empire"
       },

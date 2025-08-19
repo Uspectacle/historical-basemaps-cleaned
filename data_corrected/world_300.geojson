@@ -4,7 +4,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Meroe",
+        "NAME": "Kingdom of Meroë",
         "BORDER_PRECISION": 1,
         "PART_OF": "Meroe"
       },
@@ -121,7 +121,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saka Kingdom",
+        "NAME": "Saka Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saka Kingdom"
       },
@@ -458,7 +458,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Satavahanihara",
+        "NAME": "Deccan Kingdoms (Post-Satavahana)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Satavahanihara"
       },
@@ -717,7 +717,7 @@
       "properties": {
         "NAME": "Hadramaut",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hadramaut"
+        "PART_OF": "Himyarite Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -1107,7 +1107,7 @@
       "properties": {
         "NAME": "Armenia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Armenia"
+        "PART_OF": "Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -1286,7 +1286,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Jin",
+        "NAME": "Western Jin Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Jin"
       },
@@ -2687,7 +2687,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gupta Empire",
+        "NAME": "Gupta Kingdom (early period)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Gupta Empire"
       },
@@ -3137,7 +3137,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Anuradhapura Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -4130,7 +4130,7 @@
       "properties": {
         "NAME": "Dumonii",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Dumonii"
+        "PART_OF": "Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4245,7 +4245,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Moche",
+        "NAME": "Moche Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Moche"
       },
@@ -4535,7 +4535,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Parthian Empire",
+        "NAME": "Sasanian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Parthian Empire"
       },
@@ -5004,9 +5004,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Suren Kingdom",
+        "NAME": "Suren House",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Suren Kingdom"
+        "PART_OF": "Sasanian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -5286,7 +5286,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hindu kingdoms",
+        "NAME": "Various Hindu Kingdoms (India)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms"
       },
@@ -5624,7 +5624,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rome (Constantinus)",
+        "NAME": "Roman Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rome (Constantinus)"
       },
@@ -6593,7 +6593,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rome (Maximian)",
+        "NAME": "Roman Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rome (Maximian)"
       },
@@ -8862,7 +8862,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rome (Galerius)",
+        "NAME": "Roman Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rome (Galerius)"
       },
@@ -10723,7 +10723,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rome (Diocletianus)",
+        "NAME": "Roman Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rome (Diocletianus)"
       },
@@ -41906,7 +41906,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau Fishers and Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -41983,7 +41983,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific Foraging, Hunting and Fishing Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -43092,7 +43092,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -47075,7 +47075,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Miller",
+        "NAME": "Miller Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Miller"
       },
@@ -48414,7 +48414,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Porter",
+        "NAME": "Porter Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Porter"
       },
@@ -50777,7 +50777,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nazca",
+        "NAME": "Nazca Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nazca"
       },
@@ -51019,7 +51019,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Empire of Ghana",
+        "NAME": "Early West African States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Empire of Ghana"
       },
@@ -51354,7 +51354,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Koguryo",
+        "NAME": "Goguryeo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Koguryo"
       },
@@ -51771,7 +51771,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Paekche",
+        "NAME": "Baekje",
         "BORDER_PRECISION": 1,
         "PART_OF": "Paekche"
       },

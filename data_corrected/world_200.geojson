@@ -4,7 +4,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Meroe",
+        "NAME": "Kingdom of Kush (Meroë)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Meroe"
       },
@@ -121,7 +121,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saka Kingdom",
+        "NAME": "Indo-Scythian Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saka Kingdom"
       },
@@ -458,7 +458,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Satavahanihara",
+        "NAME": "Satavahana Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Satavahanihara"
       },
@@ -715,7 +715,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hadramaut",
+        "NAME": "Hadhramaut",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hadramaut"
       },
@@ -1105,7 +1105,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Paekche",
+        "NAME": "Baekje",
         "BORDER_PRECISION": 1,
         "PART_OF": "Paekche"
       },
@@ -1262,7 +1262,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Han",
+        "NAME": "Han Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Han"
       },
@@ -2958,7 +2958,7 @@
       "properties": {
         "NAME": "Hainan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hainan"
+        "PART_OF": "Han Dynasty"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -3077,7 +3077,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Anuradhapura Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -3234,7 +3234,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maya chiefdoms and states",
+        "NAME": "Maya Civilization",
         "BORDER_PRECISION": 1,
         "PART_OF": "Maya chiefdoms and states"
       },
@@ -4068,9 +4068,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dumonii",
+        "NAME": "Dumnonii",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Dumonii"
+        "PART_OF": "Roman Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -4354,7 +4354,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Axum",
+        "NAME": "Aksum",
         "BORDER_PRECISION": 1,
         "PART_OF": "Axum"
       },
@@ -4475,9 +4475,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Suren Kingdom",
+        "NAME": "Suren Clan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Suren Kingdom"
+        "PART_OF": "Parthian Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20454,7 +20454,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Koguryo",
+        "NAME": "Goguryeo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Koguryo"
       },
@@ -42325,7 +42325,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau Fishers and Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -42402,7 +42402,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific Foraging, Hunting, and Fishing Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -43511,7 +43511,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -47482,7 +47482,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Miller",
+        "NAME": "Miller Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Miller"
       },
@@ -48821,7 +48821,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Porter",
+        "NAME": "Porter Culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Porter"
       },
@@ -50931,7 +50931,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain bison hunters",
+        "NAME": "Plains Bison Hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plain bison hunters"
       },

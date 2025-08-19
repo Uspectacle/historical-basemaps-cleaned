@@ -4,9 +4,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cyprus",
+        "NAME": "Kingdom of Cyprus",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cyprus"
+        "PART_OF": "Republic of Venice"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -1574,7 +1574,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Philippines",
+        "NAME": "Indigenous Peoples and Sultanates of the Philippines",
         "BORDER_PRECISION": 1,
         "PART_OF": "Philippines"
       },
@@ -4315,7 +4315,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Denmark-Norway",
+        "NAME": "Kalmar Union",
         "BORDER_PRECISION": 1,
         "PART_OF": "Denmark-Norway"
       },
@@ -6880,7 +6880,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "England",
+        "NAME": "Kingdom of England",
         "BORDER_PRECISION": 1,
         "PART_OF": "England"
       },
@@ -7701,7 +7701,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Scottland",
+        "NAME": "Kingdom of Scotland",
         "BORDER_PRECISION": 1,
         "PART_OF": "Scottland"
       },
@@ -8403,7 +8403,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Papua New Guinea",
+        "NAME": "Indigenous Peoples of Papua New Guinea",
         "BORDER_PRECISION": 1,
         "PART_OF": "Papua New Guinea"
       },
@@ -9485,7 +9485,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Expansionist Kingdom of Merina",
+        "NAME": "Kingdom of Merina",
         "BORDER_PRECISION": 1,
         "PART_OF": "Expansionist Kingdom of Merina"
       },
@@ -9591,7 +9591,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Congo",
+        "NAME": "Kingdom of Kongo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Congo"
       },
@@ -9744,7 +9744,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cambodia",
+        "NAME": "Khmer Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cambodia"
       },
@@ -11538,7 +11538,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ayutthaya",
+        "NAME": "Ayutthaya Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ayutthaya"
       },
@@ -12167,7 +12167,7 @@
       "properties": {
         "NAME": "Sweden",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sweden"
+        "PART_OF": "Kalmar Union"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13255,7 +13255,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aceh",
+        "NAME": "Pasai Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aceh"
       },
@@ -13336,7 +13336,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Malacca",
+        "NAME": "Sultanate of Malacca",
         "BORDER_PRECISION": 1,
         "PART_OF": "Malacca"
       },
@@ -17382,7 +17382,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ryazan",
+        "NAME": "Grand Principality of Ryazan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ryazan"
       },
@@ -17467,7 +17467,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Georgia",
+        "NAME": "Kingdom of Georgia",
         "BORDER_PRECISION": 1,
         "PART_OF": "Georgia"
       },
@@ -17616,7 +17616,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Teutonic Knights",
+        "NAME": "State of the Teutonic Order",
         "BORDER_PRECISION": 1,
         "PART_OF": "Teutonic Knights"
       },
@@ -21123,7 +21123,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Navarre",
+        "NAME": "Kingdom of Navarre",
         "BORDER_PRECISION": 1,
         "PART_OF": "Navarre"
       },
@@ -21228,7 +21228,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Castille",
+        "NAME": "Crown of Castile",
         "BORDER_PRECISION": 1,
         "PART_OF": "Castille"
       },
@@ -21761,7 +21761,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wattasid Caliphate",
+        "NAME": "Wattasid Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wattasid Caliphate"
       },
@@ -23442,7 +23442,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ethiopia",
+        "NAME": "Ethiopian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ethiopia"
       },
@@ -23693,7 +23693,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mwenemutapa",
+        "NAME": "Mutapa Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mwenemutapa"
       },
@@ -23786,7 +23786,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ndongo",
+        "NAME": "Kingdom of Ndongo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ndongo"
       },
@@ -23867,7 +23867,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Benin",
+        "NAME": "Kingdom of Benin",
         "BORDER_PRECISION": 1,
         "PART_OF": "Benin"
       },
@@ -24004,7 +24004,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oyo",
+        "NAME": "Oyo Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Oyo"
       },
@@ -24081,7 +24081,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Akan",
+        "NAME": "Akan States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Akan"
       },
@@ -24214,7 +24214,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Songhai",
+        "NAME": "Songhai Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Songhai"
       },
@@ -24605,7 +24605,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bornu-Kanem",
+        "NAME": "Bornu Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bornu-Kanem"
       },
@@ -24750,7 +24750,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yemen",
+        "NAME": "Yemeni Imamates and Sultanates",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yemen"
       },
@@ -25553,7 +25553,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Arabs",
+        "NAME": "Arab peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Arabs"
       },
@@ -25870,7 +25870,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Emirate of the White Sheep Turks",
+        "NAME": "Ak Koyunlu",
         "BORDER_PRECISION": 1,
         "PART_OF": "Emirate of the White Sheep Turks"
       },
@@ -26799,7 +26799,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sultanate of Delhi",
+        "NAME": "Delhi Sultanate (Lodi Dynasty)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sultanate of Delhi"
       },
@@ -27851,7 +27851,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Vijayanagara",
+        "NAME": "Vijayanagara Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Vijayanagara"
       },
@@ -28172,7 +28172,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Arakan",
+        "NAME": "Kingdom of Mrauk-U (Arakan)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Arakan"
       },
@@ -33575,7 +33575,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Australian aboriginal hunter-gatherers",
+        "NAME": "Australian Aboriginal peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Australian aboriginal hunter-gatherers"
       },
@@ -37279,7 +37279,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -46372,7 +46372,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bantou",
+        "NAME": "Bantu peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bantou"
       },
@@ -47256,7 +47256,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Twana/Skokomish",
+        "NAME": "Twana (Skokomish)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Twana/Skokomish"
       },
@@ -47510,7 +47510,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kichwa Lamista",
+        "NAME": "Kichwa (Lamista)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kichwa Lamista"
       },
@@ -48097,9 +48097,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nahua (Mexico)",
+        "NAME": "Nahuas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Nahua (Mexico)"
+        "PART_OF": "Aztec Empire (Triple Alliance)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -48250,7 +48250,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Náayerite (Cora)",
+        "NAME": "Cora",
         "BORDER_PRECISION": 1,
         "PART_OF": "Náayerite (Cora)"
       },
@@ -48399,7 +48399,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "P’urhépecha",
+        "NAME": "Purépecha Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "P’urhépecha"
       },
@@ -48552,7 +48552,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kiowa-Comanche-Apache (Oklahoma)",
+        "NAME": "Kiowa, Comanche, Apache",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kiowa-Comanche-Apache (Oklahoma)"
       },
@@ -48893,7 +48893,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cabiyari/Kawiyarí",
+        "NAME": "Cabiyari",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cabiyari/Kawiyarí"
       },
@@ -50412,7 +50412,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tamien Nation",
+        "NAME": "Tamien (Ohlone)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tamien Nation"
       },
@@ -52357,7 +52357,7 @@
       "properties": {
         "NAME": "Puruwá",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Puruwá"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -52500,7 +52500,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ungazigmit (Chaplino) Yupik",
+        "NAME": "Chaplino Yupik",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ungazigmit (Chaplino) Yupik"
       },
@@ -55024,9 +55024,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Onöndowa'ga:' (Seneca)",
+        "NAME": "Seneca",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Onöndowa'ga:' (Seneca)"
+        "PART_OF": "Iroquois Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -56545,7 +56545,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Miami (Oklahoma)",
+        "NAME": "Miami",
         "BORDER_PRECISION": 1,
         "PART_OF": "Miami (Oklahoma)"
       },
@@ -56651,7 +56651,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dyo'xaiya-o-Ivo'tsa (Okaina)",
+        "NAME": "Okaina",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dyo'xaiya-o-Ivo'tsa (Okaina)"
       },
@@ -56982,7 +56982,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nłeʔkepmx Tmíxʷ (Nlaka'pamux)",
+        "NAME": "Nlaka'pamux",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nłeʔkepmx Tmíxʷ (Nlaka'pamux)"
       },
@@ -58643,7 +58643,7 @@
       "properties": {
         "NAME": "Otavalo",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Otavalo"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -59002,7 +59002,7 @@
       "properties": {
         "NAME": "Saraguro",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Saraguro"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -59519,7 +59519,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tsa'chila",
+        "NAME": "Tsáchila",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tsa'chila"
       },
@@ -59853,7 +59853,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Coos, Lower Umpqua, Siuslaw",
+        "NAME": "Coos, Lower Umpqua, and Siuslaw Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Coos, Lower Umpqua, Siuslaw"
       },
@@ -60663,7 +60663,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ottawa (Oklahoma)",
+        "NAME": "Ottawa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ottawa (Oklahoma)"
       },
@@ -61655,7 +61655,7 @@
       "properties": {
         "NAME": "Karanki",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Karanki"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -62004,7 +62004,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "x̣àʼisla w̓áwís (Haisla)",
+        "NAME": "Haisla",
         "BORDER_PRECISION": 1,
         "PART_OF": "x̣àʼisla w̓áwís (Haisla)"
       },
@@ -64343,7 +64343,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ñuu Savi (Mixtecapan)",
+        "NAME": "Mixtec",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ñuu Savi (Mixtecapan)"
       },
@@ -66030,7 +66030,7 @@
       "properties": {
         "NAME": "Kolla",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kolla"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -66772,7 +66772,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Umoⁿhoⁿ (Omaha)",
+        "NAME": "Omaha",
         "BORDER_PRECISION": 1,
         "PART_OF": "Umoⁿhoⁿ (Omaha)"
       },
@@ -67018,7 +67018,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Carcross/Tagish First Nation (Yukon)",
+        "NAME": "Tagish and Tlingit (Carcross/Tagish)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Carcross/Tagish First Nation (Yukon)"
       },
@@ -68085,7 +68085,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "K’ómoks",
+        "NAME": "K'ómoks",
         "BORDER_PRECISION": 1,
         "PART_OF": "K’ómoks"
       },
@@ -68648,7 +68648,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nom Ti Pom Wintu",
+        "NAME": "Wintu (Nom Ti Pom)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nom Ti Pom Wintu"
       },
@@ -68926,7 +68926,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Schitsu’umsh (Coeur d’Alene)",
+        "NAME": "Coeur d’Alene",
         "BORDER_PRECISION": 1,
         "PART_OF": "Schitsu’umsh (Coeur d’Alene)"
       },
@@ -69308,9 +69308,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nahua (Guerrero)",
+        "NAME": "Nahuas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Nahua (Guerrero)"
+        "PART_OF": "Aztec Empire (Triple Alliance)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -69417,7 +69417,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Syilx tmixʷ (Okanagan)",
+        "NAME": "Okanagan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Syilx tmixʷ (Okanagan)"
       },
@@ -70518,7 +70518,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Karapana/Muteamasa",
+        "NAME": "Karapanã",
         "BORDER_PRECISION": 1,
         "PART_OF": "Karapana/Muteamasa"
       },
@@ -70837,7 +70837,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Winikon bä lojon/Xk’ukwits/Ajlumob/Otulob (Ch'ol)",
+        "NAME": "Ch'ol Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Winikon bä lojon/Xk’ukwits/Ajlumob/Otulob (Ch'ol)"
       },
@@ -74015,7 +74015,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Meškwahki·aša·hina (Fox)",
+        "NAME": "Fox (Meskwaki)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Meškwahki·aša·hina (Fox)"
       },
@@ -74868,7 +74868,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wašišiw Ɂítdeʔ (Washoe)",
+        "NAME": "Washoe",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wašišiw Ɂítdeʔ (Washoe)"
       },
@@ -75532,7 +75532,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wintʰu• Po•m (Northern Wintu)",
+        "NAME": "Wintu",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wintʰu• Po•m (Northern Wintu)"
       },
@@ -76640,7 +76640,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ponca (Oklahoma)",
+        "NAME": "Ponca",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ponca (Oklahoma)"
       },
@@ -79940,7 +79940,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Washtáge Moⁿzháⁿ (Kaw / Kansa)",
+        "NAME": "Kaw (Kansa)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Washtáge Moⁿzháⁿ (Kaw / Kansa)"
       },
@@ -80153,7 +80153,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pipa Aha Macav (Mojave)",
+        "NAME": "Mojave",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pipa Aha Macav (Mojave)"
       },
@@ -81735,7 +81735,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kaw (Oklahoma)",
+        "NAME": "Kaw",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kaw (Oklahoma)"
       },
@@ -81820,7 +81820,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Q'eqchi'",
+        "NAME": "Q'eqchi' Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Q'eqchi'"
       },
@@ -82304,7 +82304,7 @@
       "properties": {
         "NAME": "Calvas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Calvas"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -82479,7 +82479,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lhaq’temish (Lummi)",
+        "NAME": "Lummi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lhaq’temish (Lummi)"
       },
@@ -83063,7 +83063,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ndee/Nnēē: (Western Apache)",
+        "NAME": "Western Apache",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ndee/Nnēē: (Western Apache)"
       },
@@ -84353,7 +84353,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Alutiiq (Sugpiaq)",
+        "NAME": "Alutiiq",
         "BORDER_PRECISION": 1,
         "PART_OF": "Alutiiq (Sugpiaq)"
       },
@@ -85023,7 +85023,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mandan, Hidatsa, and Arikara",
+        "NAME": "Mandan, Hidatsa, Arikara",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mandan, Hidatsa, and Arikara"
       },
@@ -85476,7 +85476,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Niitsítpiis-stahkoii ᖹᐟᒧᐧᐨᑯᐧ ᓴᐦᖾᐟ (Blackfoot / Niitsítapi ᖹᐟᒧᐧᒣᑯ)",
+        "NAME": "Blackfoot Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Niitsítpiis-stahkoii ᖹᐟᒧᐧᐨᑯᐧ ᓴᐦᖾᐟ (Blackfoot / Niitsítapi ᖹᐟᒧᐧᒣᑯ)"
       },
@@ -86375,7 +86375,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nahua",
+        "NAME": "Nahua Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nahua"
       },
@@ -87222,7 +87222,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tse’khene",
+        "NAME": "Sekani",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tse’khene"
       },
@@ -88279,7 +88279,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kl'bal Pom Wintu",
+        "NAME": "Wintu",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kl'bal Pom Wintu"
       },
@@ -88364,7 +88364,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Resighini Rancheria (Yurok)",
+        "NAME": "Yurok",
         "BORDER_PRECISION": 1,
         "PART_OF": "Resighini Rancheria (Yurok)"
       },
@@ -88866,7 +88866,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "pʌʌsíʌhʌ (Andoque/Paasiaja)",
+        "NAME": "Andoque",
         "BORDER_PRECISION": 1,
         "PART_OF": "pʌʌsíʌhʌ (Andoque/Paasiaja)"
       },
@@ -88971,7 +88971,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Munsee Lenape",
+        "NAME": "Munsee (Lenape)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Munsee Lenape"
       },
@@ -89961,7 +89961,7 @@
       "properties": {
         "NAME": "Chesapeake",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Chesapeake"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -90450,7 +90450,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ixil",
+        "NAME": "Ixil Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ixil"
       },
@@ -90571,7 +90571,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yup’ik/Cup’ik",
+        "NAME": "Yup'ik",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yup’ik/Cup’ik"
       },
@@ -92076,7 +92076,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "ditidaqiic̓aq disib̓aʔk (Ditidaht)",
+        "NAME": "Ditidaht",
         "BORDER_PRECISION": 1,
         "PART_OF": "ditidaqiic̓aq disib̓aʔk (Ditidaht)"
       },
@@ -100255,7 +100255,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "St̓át̓imc Tmicw (St'at'imc)",
+        "NAME": "St'at'imc",
         "BORDER_PRECISION": 1,
         "PART_OF": "St̓át̓imc Tmicw (St'at'imc)"
       },
@@ -102957,7 +102957,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ngi-iva (Popoloca)",
+        "NAME": "Popoloca",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ngi-iva (Popoloca)"
       },
@@ -103367,7 +103367,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "ChalAt’i’lo t’sikAti (Chalat’)",
+        "NAME": "Chalat'",
         "BORDER_PRECISION": 1,
         "PART_OF": "ChalAt’i’lo t’sikAti (Chalat’)"
       },
@@ -104793,7 +104793,7 @@
       "properties": {
         "NAME": "Occohannock",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Occohannock"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -105303,7 +105303,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "ᓀᐦᐃᔭᐤ ᐊᐢᑭᕀ Nêhiyaw-Askiy (Plains Cree)",
+        "NAME": "Plains Cree",
         "BORDER_PRECISION": 1,
         "PART_OF": "ᓀᐦᐃᔭᐤ ᐊᐢᑭᕀ Nêhiyaw-Askiy (Plains Cree)"
       },
@@ -105456,7 +105456,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "snʕickstx tmxʷúlaʔxʷ (Sinixt)",
+        "NAME": "Sinixt",
         "BORDER_PRECISION": 1,
         "PART_OF": "snʕickstx tmxʷúlaʔxʷ (Sinixt)"
       },
@@ -110123,7 +110123,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "K’asho Got’ine",
+        "NAME": "K’asho Got’ine (Gwichya Gwich'in)",
         "BORDER_PRECISION": 1,
         "PART_OF": "K’asho Got’ine"
       },
@@ -111536,7 +111536,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mountain Métis",
+        "NAME": "Indigenous Peoples (Proto-Métis)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mountain Métis"
       },
@@ -113606,7 +113606,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lemhi-Shoshone",
+        "NAME": "Lemhi Shoshone",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lemhi-Shoshone"
       },
@@ -115118,7 +115118,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yoeme (Yaqui)",
+        "NAME": "Yaqui",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yoeme (Yaqui)"
       },
@@ -115670,7 +115670,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Piipaash (Maricopa)",
+        "NAME": "Maricopa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Piipaash (Maricopa)"
       },
@@ -116217,7 +116217,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wixárika (Huichol)",
+        "NAME": "Huichol",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wixárika (Huichol)"
       },
@@ -117412,7 +117412,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Siria-masã (Siriano)",
+        "NAME": "Siriano",
         "BORDER_PRECISION": 1,
         "PART_OF": "Siria-masã (Siriano)"
       },
@@ -118163,7 +118163,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ndé Kónitsąąíí Gokíyaa (Lipan Apache)",
+        "NAME": "Lipan Apache",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ndé Kónitsąąíí Gokíyaa (Lipan Apache)"
       },
@@ -121206,7 +121206,7 @@
       "properties": {
         "NAME": "Quiyoughcohannock",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Quiyoughcohannock"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -121317,7 +121317,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)",
+        "NAME": "Osage",
         "BORDER_PRECISION": 1,
         "PART_OF": "𐓏𐒰𐓓𐒰𐓓𐒷  𐒼𐓂𐓊𐒻  𐓆𐒻𐒿𐒷  𐓀𐒰^𐓓𐒰^(Osage)"
       },
@@ -121790,7 +121790,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Massa-adchu-es-et (Massachusett)",
+        "NAME": "Massachusett",
         "BORDER_PRECISION": 1,
         "PART_OF": "Massa-adchu-es-et (Massachusett)"
       },
@@ -122326,7 +122326,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rarámuri (Tarahumara-Guarijio)",
+        "NAME": "Rarámuri (Tarahumara)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rarámuri (Tarahumara-Guarijio)"
       },
@@ -122515,7 +122515,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gitx̱san Lax̱yip",
+        "NAME": "Gitxsan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Gitx̱san Lax̱yip"
       },
@@ -124480,7 +124480,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Western Mono/Monache",
+        "NAME": "Western Mono",
         "BORDER_PRECISION": 1,
         "PART_OF": "Western Mono/Monache"
       },
@@ -124661,7 +124661,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Powhatan",
+        "NAME": "Powhatan Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Powhatan"
       },
@@ -124762,7 +124762,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nentego (Nanticoke)",
+        "NAME": "Nanticoke",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nentego (Nanticoke)"
       },
@@ -125091,7 +125091,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)",
+        "NAME": "Hawaiian Islands (Independent Chiefdoms)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kō Hawaiʻi Paeʻāina (Hawaiian Kingdom)"
       },
@@ -126575,7 +126575,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tekohá (Ñandeva - Avá Guaraní)",
+        "NAME": "Ñandeva (Avá Guaraní)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tekohá (Ñandeva - Avá Guaraní)"
       },
@@ -126861,7 +126861,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chitonahua/Murunahua",
+        "NAME": "Murunahua",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chitonahua/Murunahua"
       },
@@ -128399,7 +128399,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gwitch'in Settlement Region",
+        "NAME": "Gwich'in",
         "BORDER_PRECISION": 1,
         "PART_OF": "Gwitch'in Settlement Region"
       },
@@ -130597,7 +130597,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Miwkoʔ Waaliʔ",
+        "NAME": "Miwok (Central Sierra)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Miwkoʔ Waaliʔ"
       },
@@ -131428,7 +131428,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ópata (Tegüima-Eudebe-Hoba)",
+        "NAME": "Ópata",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ópata (Tegüima-Eudebe-Hoba)"
       },
@@ -131964,7 +131964,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Quechan (Kwatsáan)",
+        "NAME": "Quechan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Quechan (Kwatsáan)"
       },
@@ -132097,7 +132097,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Xawiƚƚ kwñchawaay (Cocopah)",
+        "NAME": "Cocopah",
         "BORDER_PRECISION": 1,
         "PART_OF": "Xawiƚƚ kwñchawaay (Cocopah)"
       },
@@ -132260,7 +132260,7 @@
       "properties": {
         "NAME": "Huancas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Huancas"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -134422,7 +134422,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Iowa (Oklahoma)",
+        "NAME": "Iowa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Iowa (Oklahoma)"
       },
@@ -134517,7 +134517,7 @@
       "properties": {
         "NAME": "Nahuas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Nahuas"
+        "PART_OF": "Aztec Empire (Triple Alliance)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -136903,7 +136903,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nicarao/Nahoa",
+        "NAME": "Nicarao",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nicarao/Nahoa"
       },
@@ -137045,7 +137045,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kalinago (Island Carib)",
+        "NAME": "Kalinago",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kalinago (Island Carib)"
       },
@@ -140094,7 +140094,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ktunaxa ɁamakɁis",
+        "NAME": "Ktunaxa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ktunaxa ɁamakɁis"
       },
@@ -143147,7 +143147,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie)",
+        "NAME": "Katzie",
         "BORDER_PRECISION": 1,
         "PART_OF": "sq̓əc̓iy̓aɁɬ təməxʷ (Katzie)"
       },
@@ -143893,7 +143893,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yuhaviatam/Maarenga’yam (Serrano)",
+        "NAME": "Serrano",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yuhaviatam/Maarenga’yam (Serrano)"
       },
@@ -144491,7 +144491,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pawnee (Oklahoma)",
+        "NAME": "Pawnee",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pawnee (Oklahoma)"
       },
@@ -144636,7 +144636,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ho-de-no-sau-nee-ga (Haudenosaunee)",
+        "NAME": "Haudenosaunee (Iroquois Confederacy)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ho-de-no-sau-nee-ga (Haudenosaunee)"
       },
@@ -145785,7 +145785,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shoalwater Bay",
+        "NAME": "Shoalwater Bay Tribe",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shoalwater Bay"
       },
@@ -147213,7 +147213,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Popoluca (mixe-zoque)",
+        "NAME": "Popoluca",
         "BORDER_PRECISION": 1,
         "PART_OF": "Popoluca (mixe-zoque)"
       },
@@ -147266,7 +147266,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Muteamasa (Karapanã)",
+        "NAME": "Karapanã",
         "BORDER_PRECISION": 1,
         "PART_OF": "Muteamasa (Karapanã)"
       },
@@ -148198,7 +148198,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nyvukagmit (Naukan)",
+        "NAME": "Naukan Yupik",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nyvukagmit (Naukan)"
       },
@@ -151250,7 +151250,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ishir Ybytoso",
+        "NAME": "Ishir",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ishir Ybytoso"
       },
@@ -151612,7 +151612,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shiwinna (Zuni)",
+        "NAME": "Zuni",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shiwinna (Zuni)"
       },
@@ -151941,7 +151941,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kauwets'a:ka",
+        "NAME": "Kauwets'a:ka (Mohave)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kauwets'a:ka"
       },
@@ -152151,7 +152151,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Me-Wuk (Lake Miwok)",
+        "NAME": "Lake Miwok",
         "BORDER_PRECISION": 1,
         "PART_OF": "Me-Wuk (Lake Miwok)"
       },
@@ -152216,7 +152216,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Waccamaw (Woccon)",
+        "NAME": "Waccamaw",
         "BORDER_PRECISION": 1,
         "PART_OF": "Waccamaw (Woccon)"
       },
@@ -152570,7 +152570,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sicaog (Saukiog)",
+        "NAME": "Saukiog",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sicaog (Saukiog)"
       },
@@ -154134,7 +154134,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Koasati (Coushatta)",
+        "NAME": "Koasati",
         "BORDER_PRECISION": 1,
         "PART_OF": "Koasati (Coushatta)"
       },
@@ -156624,7 +156624,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Westo",
+        "NAME": "Westo (Proto-Westo)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Westo"
       },
@@ -158507,7 +158507,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Emberá Katío/Eyabida",
+        "NAME": "Emberá Katío",
         "BORDER_PRECISION": 1,
         "PART_OF": "Emberá Katío/Eyabida"
       },
@@ -158940,7 +158940,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ts'msyen La̱xyuup (Tsimshian)",
+        "NAME": "Tsimshian",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ts'msyen La̱xyuup (Tsimshian)"
       },
@@ -159674,7 +159674,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Otoe-Missouria (Oklahoma)",
+        "NAME": "Otoe-Missouria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Otoe-Missouria (Oklahoma)"
       },
@@ -159715,7 +159715,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wapishana/Wapixana",
+        "NAME": "Wapishana",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wapishana/Wapixana"
       },
@@ -160932,7 +160932,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tolowa Dee-ni’",
+        "NAME": "Tolowa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tolowa Dee-ni’"
       },
@@ -161611,7 +161611,7 @@
       "properties": {
         "NAME": "Oglala",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Oglala"
+        "PART_OF": "Očhéthi Šakówiŋ"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -162398,7 +162398,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Apalachees",
+        "NAME": "Apalachee",
         "BORDER_PRECISION": 1,
         "PART_OF": "Apalachees"
       },
@@ -162563,7 +162563,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Comca’ac (Seri)",
+        "NAME": "Seri",
         "BORDER_PRECISION": 1,
         "PART_OF": "Comca’ac (Seri)"
       },
@@ -162696,7 +162696,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tsuu T'ina",
+        "NAME": "Tsuut'ina",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tsuu T'ina"
       },
@@ -162909,7 +162909,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Michif Piyii (Métis)",
+        "NAME": "Indigenous Peoples (Proto-Métis)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Michif Piyii (Métis)"
       },
@@ -164785,7 +164785,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "A'i Cofán/Kofán",
+        "NAME": "Cofán",
         "BORDER_PRECISION": 1,
         "PART_OF": "A'i Cofán/Kofán"
       },
@@ -165626,7 +165626,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Atakapa Ishak Chawasha",
+        "NAME": "Atakapa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Atakapa Ishak Chawasha"
       },
@@ -166532,7 +166532,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ayuukjä'äy (Mixe)",
+        "NAME": "Mixe",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ayuukjä'äy (Mixe)"
       },
@@ -166681,7 +166681,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kichwa del Río Tigre",
+        "NAME": "Kichwa (Río Tigre)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kichwa del Río Tigre"
       },
@@ -170983,7 +170983,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Juhup-Yuju/Yuhupdëh",
+        "NAME": "Juhup-Yuju",
         "BORDER_PRECISION": 1,
         "PART_OF": "Juhup-Yuju/Yuhupdëh"
       },
@@ -171180,7 +171180,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Seminole Tribe of Florida (Big Cypress Reservation)",
+        "NAME": "Muscogee (Creek) and related groups (Ancestral Seminole)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Seminole Tribe of Florida (Big Cypress Reservation)"
       },
@@ -173565,7 +173565,7 @@
       "properties": {
         "NAME": "Accomack",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Accomack"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -174650,7 +174650,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ikoots/Kunajts/Ikoojts (Huave)",
+        "NAME": "Huave",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ikoots/Kunajts/Ikoojts (Huave)"
       },
@@ -175668,7 +175668,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "S’atsoyaha (Yuchi)",
+        "NAME": "Yuchi",
         "BORDER_PRECISION": 1,
         "PART_OF": "S’atsoyaha (Yuchi)"
       },
@@ -176384,7 +176384,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eduria (Taiwano)",
+        "NAME": "Taiwano",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eduria (Taiwano)"
       },
@@ -176529,7 +176529,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Anishinabewaki ᐊᓂᔑᓈᐯᐗᑭ",
+        "NAME": "Anishinaabe",
         "BORDER_PRECISION": 1,
         "PART_OF": "Anishinabewaki ᐊᓂᔑᓈᐯᐗᑭ"
       },
@@ -180074,7 +180074,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Poqomchi’",
+        "NAME": "Poqomchi’ Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Poqomchi’"
       },
@@ -182099,7 +182099,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cree",
+        "NAME": "Cree Nations",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cree"
       },
@@ -182636,9 +182636,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kanienʼkehá꞉ka (Mohawk)",
+        "NAME": "Mohawk",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Kanienʼkehá꞉ka (Mohawk)"
+        "PART_OF": "Haudenosaunee (Iroquois Confederacy)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -183153,7 +183153,7 @@
       "properties": {
         "NAME": "Omaguaca",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Omaguaca"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -184000,7 +184000,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Skaruhreh/Tuscarora (North Carolina)",
+        "NAME": "Tuscarora",
         "BORDER_PRECISION": 1,
         "PART_OF": "Skaruhreh/Tuscarora (North Carolina)"
       },
@@ -185828,7 +185828,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Me̱'pha̱a̱ (Tlapaneco)",
+        "NAME": "Tlapanec",
         "BORDER_PRECISION": 1,
         "PART_OF": "Me̱'pha̱a̱ (Tlapaneco)"
       },
@@ -186026,7 +186026,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Henîa-Kamiare",
+        "NAME": "Henîa-Kamiare (Comechingón)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Henîa-Kamiare"
       },
@@ -186593,7 +186593,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "sc̓əwaθenaɁɬ təməxʷ (Tsawwassen)",
+        "NAME": "Tsawwassen",
         "BORDER_PRECISION": 1,
         "PART_OF": "sc̓əwaθenaɁɬ təməxʷ (Tsawwassen)"
       },
@@ -188967,7 +188967,7 @@
       "properties": {
         "NAME": "Warraskoyack",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Warraskoyack"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -189239,7 +189239,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cascades",
+        "NAME": "Cascades people",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cascades"
       },
@@ -191259,7 +191259,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dau Nom Wintu",
+        "NAME": "Wintu",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dau Nom Wintu"
       },
@@ -191372,7 +191372,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Surui Paiter",
+        "NAME": "Suruí Paiter",
         "BORDER_PRECISION": 1,
         "PART_OF": "Surui Paiter"
       },
@@ -191577,7 +191577,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Confederated Villages of Lisjan",
+        "NAME": "Ohlone (Lisjan)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Confederated Villages of Lisjan"
       },
@@ -191822,7 +191822,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Juma (Kawahib)",
+        "NAME": "Juma",
         "BORDER_PRECISION": 1,
         "PART_OF": "Juma (Kawahib)"
       },
@@ -192195,7 +192195,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Guasaves/Tamazulas",
+        "NAME": "Guasave",
         "BORDER_PRECISION": 1,
         "PART_OF": "Guasaves/Tamazulas"
       },
@@ -193375,7 +193375,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Matsés (Mayoruna)",
+        "NAME": "Matsés",
         "BORDER_PRECISION": 1,
         "PART_OF": "Matsés (Mayoruna)"
       },
@@ -193801,7 +193801,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "ZioBain (Siona)",
+        "NAME": "Siona",
         "BORDER_PRECISION": 1,
         "PART_OF": "ZioBain (Siona)"
       },
@@ -194495,7 +194495,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Muscogee (Oklahoma)",
+        "NAME": "Muscogee (Creek)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Muscogee (Oklahoma)"
       },
@@ -194765,7 +194765,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Coyutecos (Nahua)",
+        "NAME": "Coyutecos",
         "BORDER_PRECISION": 1,
         "PART_OF": "Coyutecos (Nahua)"
       },
@@ -196488,7 +196488,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cape Fear",
+        "NAME": "Cape Fear Indians",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cape Fear"
       },
@@ -197761,7 +197761,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kriol",
+        "NAME": "Indigenous Peoples of Belize/Central America (Ancestral Kriol)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kriol"
       },
@@ -197942,9 +197942,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mexicanero (Nahuas)",
+        "NAME": "Nahuas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mexicanero (Nahuas)"
+        "PART_OF": "Aztec Empire (Triple Alliance)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -200416,7 +200416,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Attiwonderonk (Neutral)",
+        "NAME": "Neutral Nation",
         "BORDER_PRECISION": 1,
         "PART_OF": "Attiwonderonk (Neutral)"
       },
@@ -201558,7 +201558,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Guarijío/Guarijó",
+        "NAME": "Guarijío",
         "BORDER_PRECISION": 1,
         "PART_OF": "Guarijío/Guarijó"
       },
@@ -201828,7 +201828,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wyandotte (Oklahoma)",
+        "NAME": "Wyandot",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wyandotte (Oklahoma)"
       },
@@ -201877,7 +201877,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Winaq Qo’ (Mam)",
+        "NAME": "Mam Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Winaq Qo’ (Mam)"
       },
@@ -202034,7 +202034,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kichwa del Río Pastaza",
+        "NAME": "Kichwa (Río Pastaza)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kichwa del Río Pastaza"
       },
@@ -202392,7 +202392,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tzjon Non/ Tzo'tyio (Amuzgo)",
+        "NAME": "Amuzgo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tzjon Non/ Tzo'tyio (Amuzgo)"
       },
@@ -202477,7 +202477,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Günün a atük (Günün a küna)",
+        "NAME": "Günün a küna",
         "BORDER_PRECISION": 1,
         "PART_OF": "Günün a atük (Günün a küna)"
       },
@@ -202926,7 +202926,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wakuenai/Walimanai (Kuripako)",
+        "NAME": "Kuripako",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wakuenai/Walimanai (Kuripako)"
       },
@@ -203397,7 +203397,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "White River-Kluane",
+        "NAME": "Kluane First Nation",
         "BORDER_PRECISION": 1,
         "PART_OF": "White River-Kluane"
       },
@@ -203494,7 +203494,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Siginygmit (Sireniki) Yupik",
+        "NAME": "Sireniki Yupik",
         "BORDER_PRECISION": 1,
         "PART_OF": "Siginygmit (Sireniki) Yupik"
       },
@@ -206499,7 +206499,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tekohá (Guarani)",
+        "NAME": "Guarani",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tekohá (Guarani)"
       },
@@ -207875,7 +207875,7 @@
       "properties": {
         "NAME": "Killaka Asanajaqi",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Killaka Asanajaqi"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -227652,7 +227652,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Northeastern Pomo",
+        "NAME": "Pomo (Northeastern)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Northeastern Pomo"
       },
@@ -227999,7 +227999,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mi'kma'ki",
+        "NAME": "Mi'kmaq",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mi'kma'ki"
       },
@@ -230787,7 +230787,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Magüta/Ticuna",
+        "NAME": "Ticuna",
         "BORDER_PRECISION": 1,
         "PART_OF": "Magüta/Ticuna"
       },
@@ -230980,7 +230980,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "səl̓ilwətaɁɬ təməxʷ (Tsleil-Waututh)",
+        "NAME": "Tsleil-Waututh",
         "BORDER_PRECISION": 1,
         "PART_OF": "səl̓ilwətaɁɬ təməxʷ (Tsleil-Waututh)"
       },
@@ -231530,7 +231530,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zoró/Pangyjej",
+        "NAME": "Zoró",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zoró/Pangyjej"
       },
@@ -235099,7 +235099,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Enenlhet-Toba",
+        "NAME": "Toba (Qom)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Enenlhet-Toba"
       },
@@ -235413,7 +235413,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mánekenk/Haush",
+        "NAME": "Haush",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mánekenk/Haush"
       },
@@ -236352,7 +236352,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Fernandeño Tataviam",
+        "NAME": "Tataviam",
         "BORDER_PRECISION": 1,
         "PART_OF": "Fernandeño Tataviam"
       },
@@ -237119,7 +237119,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nunatsiavut",
+        "NAME": "Labrador Inuit",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nunatsiavut"
       },
@@ -240104,7 +240104,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nanrantsouak",
+        "NAME": "Norridgewock (Abenaki)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nanrantsouak"
       },
@@ -240706,7 +240706,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kichwa (Amazónico)",
+        "NAME": "Amazonian Kichwa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kichwa (Amazónico)"
       },
@@ -241455,7 +241455,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kambeba/Omagua",
+        "NAME": "Omagua",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kambeba/Omagua"
       },
@@ -241820,7 +241820,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kogui/Kaggabba",
+        "NAME": "Kogui",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kogui/Kaggabba"
       },
@@ -243072,7 +243072,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bodéwadmiakiwen (Potawatomi)",
+        "NAME": "Potawatomi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bodéwadmiakiwen (Potawatomi)"
       },
@@ -244015,7 +244015,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Payómkawichum (Luiseño)",
+        "NAME": "Luiseño",
         "BORDER_PRECISION": 1,
         "PART_OF": "Payómkawichum (Luiseño)"
       },
@@ -244329,7 +244329,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mvskoke (Muscogee / Creek)",
+        "NAME": "Muscogee (Creek) Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mvskoke (Muscogee / Creek)"
       },
@@ -244642,7 +244642,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Paipai (Akwa'ala)",
+        "NAME": "Paipai",
         "BORDER_PRECISION": 1,
         "PART_OF": "Paipai (Akwa'ala)"
       },
@@ -246128,7 +246128,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Somi Se'k (Esto’k Gna)",
+        "NAME": "Esto’k Gna",
         "BORDER_PRECISION": 1,
         "PART_OF": "Somi Se'k (Esto’k Gna)"
       },
@@ -247865,7 +247865,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dokapuara (Tuyuca)",
+        "NAME": "Tuyuca",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dokapuara (Tuyuca)"
       },
@@ -247998,7 +247998,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chontal de Guerrero – Tuxteco",
+        "NAME": "Chontal of Guerrero",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chontal de Guerrero – Tuxteco"
       },
@@ -248495,7 +248495,7 @@
       "properties": {
         "NAME": "Quillacinga",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Quillacinga"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -249093,7 +249093,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Acho Dene Koe",
+        "NAME": "Acho Dene Koe (Slavey)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Acho Dene Koe"
       },
@@ -249762,7 +249762,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Osage (Oklahoma)",
+        "NAME": "Osage",
         "BORDER_PRECISION": 1,
         "PART_OF": "Osage (Oklahoma)"
       },
@@ -250244,7 +250244,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Abitibiwinni Aki",
+        "NAME": "Abitibiwinni (Algonquin)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Abitibiwinni Aki"
       },
@@ -250582,7 +250582,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ye\"pâ-masa",
+        "NAME": "Ye'pâ-masa (Desana)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ye\"pâ-masa"
       },
@@ -251829,7 +251829,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "NunatuKavut",
+        "NAME": "Inuit of NunatuKavut",
         "BORDER_PRECISION": 1,
         "PART_OF": "NunatuKavut"
       },
@@ -253428,7 +253428,7 @@
       "properties": {
         "NAME": "Qhara Qhara",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Qhara Qhara"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -253956,7 +253956,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kojomk'awi (Konkow)",
+        "NAME": "Konkow",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kojomk'awi (Konkow)"
       },
@@ -254731,7 +254731,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nimiipuu (Nez Perce)",
+        "NAME": "Nez Perce",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nimiipuu (Nez Perce)"
       },
@@ -255153,7 +255153,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Confederated Tribes of Grand Ronde",
+        "NAME": "Grand Ronde Tribes (various)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Confederated Tribes of Grand Ronde"
       },
@@ -258182,7 +258182,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Southeastern Pomo",
+        "NAME": "Pomo (Southeastern)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Southeastern Pomo"
       },
@@ -259232,7 +259232,7 @@
       "properties": {
         "NAME": "Chickahominy",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Chickahominy"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -261267,7 +261267,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nuwuvi (Southern Paiute)",
+        "NAME": "Southern Paiute",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nuwuvi (Southern Paiute)"
       },
@@ -262355,7 +262355,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cayuse, Umatilla and Walla Walla",
+        "NAME": "Cayuse, Umatilla, Walla Walla",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cayuse, Umatilla and Walla Walla"
       },
@@ -264097,7 +264097,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tłı̨chǫ Ndè",
+        "NAME": "Tłı̨chǫ (Dogrib)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tłı̨chǫ Ndè"
       },
@@ -264310,7 +264310,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chahta Yakni (Choctaw)",
+        "NAME": "Choctaw",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chahta Yakni (Choctaw)"
       },
@@ -266183,7 +266183,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wyandot (Anderdon)",
+        "NAME": "Wyandot",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wyandot (Anderdon)"
       },
@@ -266619,7 +266619,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aónikenk (Tehuelche)",
+        "NAME": "Tehuelche",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aónikenk (Tehuelche)"
       },
@@ -267408,7 +267408,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern Mono/Monache",
+        "NAME": "Eastern Mono",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern Mono/Monache"
       },
@@ -268322,7 +268322,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern Nehântick",
+        "NAME": "Eastern Niantic",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern Nehântick"
       },
@@ -271862,7 +271862,7 @@
       "properties": {
         "NAME": "Chankas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Chankas"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -272657,7 +272657,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wanano/Kotiria",
+        "NAME": "Wanano",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wanano/Kotiria"
       },
@@ -273317,7 +273317,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "nuučaan̓uuɫɁatḥ nism̓a (Nuu-chah-nulth)",
+        "NAME": "Nuu-chah-nulth",
         "BORDER_PRECISION": 1,
         "PART_OF": "nuučaan̓uuɫɁatḥ nism̓a (Nuu-chah-nulth)"
       },
@@ -274014,7 +274014,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Acjachemen (Juaneño)",
+        "NAME": "Acjachemen",
         "BORDER_PRECISION": 1,
         "PART_OF": "Acjachemen (Juaneño)"
       },
@@ -275486,7 +275486,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sahtú Got’ine",
+        "NAME": "Sahtú Got’ine (Hare Dene)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sahtú Got’ine"
       },
@@ -275607,7 +275607,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Umukomasã/Desana",
+        "NAME": "Desana",
         "BORDER_PRECISION": 1,
         "PART_OF": "Umukomasã/Desana"
       },
@@ -275951,7 +275951,7 @@
       "properties": {
         "NAME": "Appamattuck",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Appamattuck"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -276729,7 +276729,7 @@
       "properties": {
         "NAME": "Cuica",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cuica"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -276854,7 +276854,7 @@
       "properties": {
         "NAME": "Tomabela",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Tomabela"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -278468,7 +278468,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cherokee (Oklahoma)",
+        "NAME": "Cherokee",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cherokee (Oklahoma)"
       },
@@ -279866,7 +279866,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Quw'utsun",
+        "NAME": "Cowichan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Quw'utsun"
       },
@@ -280924,7 +280924,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pueblos",
+        "NAME": "Pueblo peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pueblos"
       },
@@ -281538,7 +281538,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wasco and Wishram",
+        "NAME": "Wasco-Wishram",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wasco and Wishram"
       },
@@ -281877,7 +281877,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tāłtān Konelīne (Tahltan)",
+        "NAME": "Tahltan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tāłtān Konelīne (Tahltan)"
       },
@@ -282230,7 +282230,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Canela Apanyekrá",
+        "NAME": "Canela (Apanyekrá)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Canela Apanyekrá"
       },
@@ -285027,7 +285027,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Waípinõmakã (Bará)",
+        "NAME": "Bará",
         "BORDER_PRECISION": 1,
         "PART_OF": "Waípinõmakã (Bará)"
       },
@@ -285196,7 +285196,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Matetamãe/Cinta Larga",
+        "NAME": "Cinta Larga",
         "BORDER_PRECISION": 1,
         "PART_OF": "Matetamãe/Cinta Larga"
       },
@@ -289276,7 +289276,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nunavik",
+        "NAME": "Inuit of Nunavik",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nunavik"
       },
@@ -289813,7 +289813,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sac and Fox (Oklahoma)",
+        "NAME": "Sac and Fox",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sac and Fox (Oklahoma)"
       },
@@ -289942,7 +289942,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sahtu Dene and Metis",
+        "NAME": "Sahtu Dene",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sahtu Dene and Metis"
       },
@@ -291322,7 +291322,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Confederated Tribes of Siletz Indians",
+        "NAME": "Siletz Tribes (various)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Confederated Tribes of Siletz Indians"
       },
@@ -292648,7 +292648,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pit River",
+        "NAME": "Pit River Tribe",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pit River"
       },
@@ -293086,7 +293086,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hupd'äh",
+        "NAME": "Hupd'äh (Hupda)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hupd'äh"
       },
@@ -293231,9 +293231,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wari’",
+        "NAME": "Wari' people",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Wari’"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -294140,7 +294140,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Skwxwú7mesh-ulh Temíx̱w (Squamish)",
+        "NAME": "Squamish",
         "BORDER_PRECISION": 1,
         "PART_OF": "Skwxwú7mesh-ulh Temíx̱w (Squamish)"
       },
@@ -294581,7 +294581,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "S’ólh Téméxw (Stó:lō)",
+        "NAME": "Stó:lō",
         "BORDER_PRECISION": 1,
         "PART_OF": "S’ólh Téméxw (Stó:lō)"
       },
@@ -295303,7 +295303,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lower Chinook",
+        "NAME": "Chinook (Lower)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lower Chinook"
       },
@@ -297845,7 +297845,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Muwekma",
+        "NAME": "Ohlone (Muwekma)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Muwekma"
       },
@@ -300838,7 +300838,7 @@
       "properties": {
         "NAME": "Mazahua",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mazahua"
+        "PART_OF": "Aztec Empire (Triple Alliance)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -302101,7 +302101,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Salish Kootenai (Flathead)",
+        "NAME": "Salish Kootenai",
         "BORDER_PRECISION": 1,
         "PART_OF": "Salish Kootenai (Flathead)"
       },
@@ -302347,7 +302347,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mount Tabor Indian Community",
+        "NAME": "Mount Tabor Indian Community (ancestral peoples)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mount Tabor Indian Community"
       },
@@ -303568,7 +303568,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tontotuna (Totoró)",
+        "NAME": "Totoró",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tontotuna (Totoró)"
       },
@@ -303758,7 +303758,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "K’áálǫ Got’ine",
+        "NAME": "K’áálǫ Got’ine (Mountain Dene)",
         "BORDER_PRECISION": 1,
         "PART_OF": "K’áálǫ Got’ine"
       },
@@ -304128,7 +304128,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Beaver",
+        "NAME": "Dane-zaa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Beaver"
       },
@@ -304460,7 +304460,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wichita-Caddo-Delaware (Oklahoma)",
+        "NAME": "Wichita, Caddo, Delaware",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wichita-Caddo-Delaware (Oklahoma)"
       },
@@ -305158,7 +305158,7 @@
       "properties": {
         "NAME": "Lickanantay",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Lickanantay"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -305559,7 +305559,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tapieté/Guaraní-Ñandeva",
+        "NAME": "Tapieté",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tapieté/Guaraní-Ñandeva"
       },
@@ -306394,7 +306394,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Peoria (Oklahoma)",
+        "NAME": "Peoria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Peoria (Oklahoma)"
       },
@@ -308005,7 +308005,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dau Pom Wintu",
+        "NAME": "Wintu (Dau Pom)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dau Pom Wintu"
       },
@@ -308907,7 +308907,7 @@
       "properties": {
         "NAME": "Huaylas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Huaylas"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -310810,7 +310810,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Á,LEṈENEȻ ȽTE (W̱SÁNEĆ)",
+        "NAME": "W̱SÁNEĆ (Saanich)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Á,LEṈENEȻ ȽTE (W̱SÁNEĆ)"
       },
@@ -311753,7 +311753,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kichwa Santarrosino",
+        "NAME": "Santarrosino Kichwa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kichwa Santarrosino"
       },
@@ -311846,7 +311846,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tsase/Piapoco",
+        "NAME": "Piapoco",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tsase/Piapoco"
       },
@@ -312426,7 +312426,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Haida Gwaii",
+        "NAME": "Haida",
         "BORDER_PRECISION": 1,
         "PART_OF": "Haida Gwaii"
       },
@@ -312623,7 +312623,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Patamona/Ingarikó",
+        "NAME": "Patamona",
         "BORDER_PRECISION": 1,
         "PART_OF": "Patamona/Ingarikó"
       },
@@ -316708,7 +316708,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gwich'in Nành",
+        "NAME": "Gwich'in",
         "BORDER_PRECISION": 1,
         "PART_OF": "Gwich'in Nành"
       },
@@ -317515,7 +317515,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Winnimem Wintu",
+        "NAME": "Wintu",
         "BORDER_PRECISION": 1,
         "PART_OF": "Winnimem Wintu"
       },
@@ -318448,7 +318448,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Siekopa’aiInte/Aido-Pãi (Secoya)",
+        "NAME": "Secoya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Siekopa’aiInte/Aido-Pãi (Secoya)"
       },
@@ -321266,7 +321266,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wolastoqiyik Wahsipekuk (Maliseet)",
+        "NAME": "Maliseet (Wolastoqiyik)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wolastoqiyik Wahsipekuk (Maliseet)"
       },
@@ -322351,7 +322351,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dena'ina Ełnena",
+        "NAME": "Dena'ina",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dena'ina Ełnena"
       },
@@ -323191,7 +323191,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nʉmʉnʉʉ (Comanche)",
+        "NAME": "Comanche",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nʉmʉnʉʉ (Comanche)"
       },
@@ -323722,7 +323722,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dakeł Keyoh (ᑕᗸᒡ ᗲᘏᑋ)",
+        "NAME": "Dakelh",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dakeł Keyoh (ᑕᗸᒡ ᗲᘏᑋ)"
       },
@@ -326586,7 +326586,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ch'orti'",
+        "NAME": "Ch'orti' Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ch'orti'"
       },
@@ -326707,7 +326707,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kichwa del Río Napo",
+        "NAME": "Kichwa (Río Napo)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kichwa del Río Napo"
       },
@@ -327735,7 +327735,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hñähñu (Otomí)",
+        "NAME": "Otomí",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hñähñu (Otomí)"
       },
@@ -328316,7 +328316,7 @@
       "properties": {
         "NAME": "Yaros",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Yaros"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -329368,7 +329368,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Modoc (Oklahoma)",
+        "NAME": "Modoc",
         "BORDER_PRECISION": 1,
         "PART_OF": "Modoc (Oklahoma)"
       },
@@ -329728,7 +329728,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Jupaú (Kawahib)",
+        "NAME": "Kawahib",
         "BORDER_PRECISION": 1,
         "PART_OF": "Jupaú (Kawahib)"
       },
@@ -330850,7 +330850,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "O-ga-xpa Ma-zhoⁿ (O-ga-xpa)",
+        "NAME": "Omaha",
         "BORDER_PRECISION": 1,
         "PART_OF": "O-ga-xpa Ma-zhoⁿ (O-ga-xpa)"
       },
@@ -331776,7 +331776,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Huasteco/Teenek",
+        "NAME": "Huastec",
         "BORDER_PRECISION": 1,
         "PART_OF": "Huasteco/Teenek"
       },
@@ -332943,7 +332943,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern Shawnee (Oklahoma)",
+        "NAME": "Shawnee",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern Shawnee (Oklahoma)"
       },
@@ -332992,7 +332992,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kaska Dena Kayeh",
+        "NAME": "Kaska Dena",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kaska Dena Kayeh"
       },
@@ -334349,7 +334349,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Newe (Western Shoshone)",
+        "NAME": "Western Shoshone",
         "BORDER_PRECISION": 1,
         "PART_OF": "Newe (Western Shoshone)"
       },
@@ -335137,7 +335137,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yihamwo (Yagua)",
+        "NAME": "Yagua",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yihamwo (Yagua)"
       },
@@ -335338,7 +335338,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kawahib (Parintintin)",
+        "NAME": "Kawahib",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kawahib (Parintintin)"
       },
@@ -335599,7 +335599,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Deg Xit'an Ngan' (Deg Xit'an)",
+        "NAME": "Deg Hit'an",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deg Xit'an Ngan' (Deg Xit'an)"
       },
@@ -338266,7 +338266,7 @@
       "properties": {
         "NAME": "Paspahegh",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Paspahegh"
+        "PART_OF": "Powhatan Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -340400,7 +340400,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Denendeh (Dënësųłinë́ Nëné)",
+        "NAME": "Dënësųłinë́ Nëné (Chipewyan)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Denendeh (Dënësųłinë́ Nëné)"
       },
@@ -340778,7 +340778,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Te’mexw Treaty Association",
+        "NAME": "Coast Salish Peoples (Te'mexw)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Te’mexw Treaty Association"
       },
@@ -342965,7 +342965,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chimariko (territory)",
+        "NAME": "Chimariko",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chimariko (territory)"
       },
@@ -344585,7 +344585,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Seminole Tribe of Florida (Tampa Reservation)",
+        "NAME": "Seminole",
         "BORDER_PRECISION": 1,
         "PART_OF": "Seminole Tribe of Florida (Tampa Reservation)"
       },
@@ -344763,7 +344763,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maya Yucateco",
+        "NAME": "Yucatec Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Maya Yucateco"
       },
@@ -345619,7 +345619,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wendake-Nionwentsïo",
+        "NAME": "Huron-Wendat Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wendake-Nionwentsïo"
       },
@@ -347126,7 +347126,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Karajá do Norte",
+        "NAME": "Karajá",
         "BORDER_PRECISION": 1,
         "PART_OF": "Karajá do Norte"
       },
@@ -347319,7 +347319,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Abenaki / Abénaquis",
+        "NAME": "Abenaki",
         "BORDER_PRECISION": 1,
         "PART_OF": "Abenaki / Abénaquis"
       },
@@ -347740,7 +347740,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "WiYaPeMiAk (Weapemeoc-Yeopim)",
+        "NAME": "Weapemeoc",
         "BORDER_PRECISION": 1,
         "PART_OF": "WiYaPeMiAk (Weapemeoc-Yeopim)"
       },
@@ -349808,7 +349808,7 @@
       "properties": {
         "NAME": "Chimú",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Chimú"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -350071,7 +350071,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Núu-agha-tʉvʉ-pʉ̱ (Ute)",
+        "NAME": "Ute",
         "BORDER_PRECISION": 1,
         "PART_OF": "Núu-agha-tʉvʉ-pʉ̱ (Ute)"
       },
@@ -357312,9 +357312,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nahua ( Morelos, Puebla, Tlaxcala, Veracruz, Hidalgo, San Luis Potosi)",
+        "NAME": "Nahuas",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Nahua ( Morelos, Puebla, Tlaxcala, Veracruz, Hidalgo, San Luis Potosi)"
+        "PART_OF": "Aztec Empire (Triple Alliance)"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -358339,7 +358339,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Seminole Tribe of Florida (Hollywood Reservation)",
+        "NAME": "Muscogee (Creek) and related groups (Ancestral Seminole)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Seminole Tribe of Florida (Hollywood Reservation)"
       },
@@ -358456,7 +358456,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Me-Wuk (Central Sierra Miwok)",
+        "NAME": "Miwok (Central Sierra)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Me-Wuk (Central Sierra Miwok)"
       },
@@ -358737,7 +358737,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Central Pomo",
+        "NAME": "Pomo (Central)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Central Pomo"
       },
@@ -358866,7 +358866,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wallmapu (Mapuche)",
+        "NAME": "Mapuche",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wallmapu (Mapuche)"
       },
@@ -360083,7 +360083,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Älsé (Alsea)",
+        "NAME": "Alsea",
         "BORDER_PRECISION": 1,
         "PART_OF": "Älsé (Alsea)"
       },
@@ -360204,7 +360204,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Očhéthi Šakówiŋ",
+        "NAME": "Očhéthi Šakówiŋ (Sioux)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Očhéthi Šakówiŋ"
       },
@@ -361406,7 +361406,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "NWT Métis Nation",
+        "NAME": "Métis (Northwest Territories)",
         "BORDER_PRECISION": 1,
         "PART_OF": "NWT Métis Nation"
       },
@@ -361812,7 +361812,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aseniwuche Winewak (Rocky Mountain)",
+        "NAME": "Rocky Mountain Cree",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aseniwuche Winewak (Rocky Mountain)"
       },
@@ -362867,7 +362867,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Envuga (Kawahib)",
+        "NAME": "Kawahib",
         "BORDER_PRECISION": 1,
         "PART_OF": "Envuga (Kawahib)"
       },
@@ -363020,7 +363020,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ahé (Kawahib)",
+        "NAME": "Ahé",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ahé (Kawahib)"
       },
@@ -363382,7 +363382,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kubéwa/Cubeo",
+        "NAME": "Cubeo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kubéwa/Cubeo"
       },
@@ -364300,9 +364300,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Onundagaonoga (Onondaga)",
+        "NAME": "Onondaga",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Onundagaonoga (Onondaga)"
+        "PART_OF": "Iroquois Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -365329,7 +365329,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "np̓əšqʷáw̓səxʷ (Wenatchi)",
+        "NAME": "Wenatchi",
         "BORDER_PRECISION": 1,
         "PART_OF": "np̓əšqʷáw̓səxʷ (Wenatchi)"
       },
@@ -366711,7 +366711,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tekohá (Paĩ Tavytera/Kaiowá)",
+        "NAME": "Paĩ Tavytera",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tekohá (Paĩ Tavytera/Kaiowá)"
       },
@@ -368666,7 +368666,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chikashsha Yaki (Chickasaw)",
+        "NAME": "Chickasaw",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chikashsha Yaki (Chickasaw)"
       },
@@ -369717,7 +369717,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Guna of Wargandí",
+        "NAME": "Guna",
         "BORDER_PRECISION": 1,
         "PART_OF": "Guna of Wargandí"
       },
@@ -370746,7 +370746,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Inikana/Kukama Kukamiria/Kokama",
+        "NAME": "Kukama-Kukamiria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Inikana/Kukama Kukamiria/Kokama"
       },
@@ -371476,7 +371476,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "So'to (Yekuana)",
+        "NAME": "Yekuana",
         "BORDER_PRECISION": 1,
         "PART_OF": "So'to (Yekuana)"
       },
@@ -372085,7 +372085,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Seminole Tribe of Florida (Immokalee Reservation)",
+        "NAME": "Muscogee (Creek) and related groups (Ancestral Seminole)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Seminole Tribe of Florida (Immokalee Reservation)"
       },
@@ -373078,7 +373078,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hiaitsiihi",
+        "NAME": "Cheyenne",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hiaitsiihi"
       },
@@ -374534,7 +374534,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Weenhayek/Wichí",
+        "NAME": "Wichí",
         "BORDER_PRECISION": 1,
         "PART_OF": "Weenhayek/Wichí"
       },
@@ -374719,7 +374719,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Carcross/Tagish First Nation (BC)",
+        "NAME": "Tagish and Tlingit (Carcross/Tagish)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Carcross/Tagish First Nation (BC)"
       },
@@ -374962,7 +374962,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hul'qumi'num Treaty Group",
+        "NAME": "Hul'qumi'num Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hul'qumi'num Treaty Group"
       },
@@ -376683,7 +376683,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mbya",
+        "NAME": "Mbyá Guaraní",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mbya"
       },
@@ -377544,7 +377544,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ket Chonhab’ Kob’a (Chuj)",
+        "NAME": "Chuj Maya",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ket Chonhab’ Kob’a (Chuj)"
       },
@@ -377750,7 +377750,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yamayeka (Yamaye)",
+        "NAME": "Yamaye (Taino)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yamayeka (Yamaye)"
       },
@@ -377843,7 +377843,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Choctaw (Oklahoma)",
+        "NAME": "Choctaw",
         "BORDER_PRECISION": 1,
         "PART_OF": "Choctaw (Oklahoma)"
       },
@@ -378296,7 +378296,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tampachoa (Mansos)",
+        "NAME": "Mansos",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tampachoa (Mansos)"
       },
@@ -378445,7 +378445,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bia Mbyá",
+        "NAME": "Mbyá Guaraní",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bia Mbyá"
       },
@@ -378657,7 +378657,7 @@
       "properties": {
         "NAME": "Panzaleo",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Panzaleo"
+        "PART_OF": "Inca Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -379578,7 +379578,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Me-Wuk (Southern Sierra Miwok)",
+        "NAME": "Southern Sierra Miwok",
         "BORDER_PRECISION": 1,
         "PART_OF": "Me-Wuk (Southern Sierra Miwok)"
       },
@@ -380000,7 +380000,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gitga’at Lax Yuup",
+        "NAME": "Gitga’at",
         "BORDER_PRECISION": 1,
         "PART_OF": "Gitga’at Lax Yuup"
       },
@@ -380436,7 +380436,7 @@
       "properties": {
         "NAME": "Arosaguntacook",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Arosaguntacook"
+        "PART_OF": "Wabanaki Confederacy"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -380667,7 +380667,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ahtna Nenn’",
+        "NAME": "Ahtna",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ahtna Nenn’"
       },
@@ -381594,7 +381594,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Taiwan",
+        "NAME": "Indigenous Peoples of Taiwan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Taiwan"
       },
@@ -383622,7 +383622,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "White Horde",
+        "NAME": "Successor States of the White Horde",
         "BORDER_PRECISION": 1,
         "PART_OF": "White Horde"
       },
@@ -385024,7 +385024,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aragón",
+        "NAME": "Crown of Aragon",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aragón"
       },
@@ -386358,7 +386358,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Gondwana",
+        "NAME": "Gondwana Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Gondwana"
       },
@@ -386423,7 +386423,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rajastan",
+        "NAME": "Rajput States (Rajasthan)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rajastan"
       },
@@ -386790,7 +386790,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Punjab",
+        "NAME": "Punjab region",
         "BORDER_PRECISION": 1,
         "PART_OF": "Punjab"
       },
@@ -386981,7 +386981,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bidar",
+        "NAME": "Bidar Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -387026,7 +387026,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bijapur",
+        "NAME": "Bijapur Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -387208,7 +387208,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Golkonda",
+        "NAME": "Golkonda Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -387321,7 +387321,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Thule",
+        "NAME": "Thule people",
         "BORDER_PRECISION": 1,
         "PART_OF": "Thule"
       },

@@ -149,9 +149,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cuba (Spain)",
+        "NAME": "Captaincy General of Cuba",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cuba (Spain)"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -514,9 +514,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hispaniola (Spain)",
+        "NAME": "Captaincy General of Santo Domingo",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hispaniola (Spain)"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -983,7 +983,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Madagascar",
+        "NAME": "Malagasy Kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Madagascar"
       },
@@ -1526,7 +1526,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maoris",
+        "NAME": "Māori Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Maoris"
       },
@@ -2563,7 +2563,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Spain",
+        "NAME": "Spanish Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Spain"
       },
@@ -3280,7 +3280,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Portugal",
+        "NAME": "Kingdom of Portugal",
         "BORDER_PRECISION": 1,
         "PART_OF": "Portugal"
       },
@@ -3585,7 +3585,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Malaysian Islamic states",
+        "NAME": "Malay Sultanates",
         "BORDER_PRECISION": 1,
         "PART_OF": "Malaysian Islamic states"
       },
@@ -6694,7 +6694,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Korea",
+        "NAME": "Joseon Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Korea"
       },
@@ -7709,7 +7709,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Expansionist Kingdom of Merina",
+        "NAME": "Kingdom of Imerina",
         "BORDER_PRECISION": 1,
         "PART_OF": "Expansionist Kingdom of Merina"
       },
@@ -7815,7 +7815,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wadai",
+        "NAME": "Wadai Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wadai"
       },
@@ -7876,7 +7876,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Darfur",
+        "NAME": "Sultanate of Darfur",
         "BORDER_PRECISION": 1,
         "PART_OF": "Darfur"
       },
@@ -7929,7 +7929,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lunda",
+        "NAME": "Lunda Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lunda"
       },
@@ -7982,7 +7982,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Luba",
+        "NAME": "Luba Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Luba"
       },
@@ -8063,7 +8063,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Congo",
+        "NAME": "Kingdom of Kongo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Congo"
       },
@@ -8196,9 +8196,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sardinia",
+        "NAME": "Kingdom of Sardinia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sardinia"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8329,9 +8329,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Naples",
+        "NAME": "Kingdom of Naples",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Naples"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8810,9 +8810,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sicily",
+        "NAME": "Kingdom of Sicily",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sicily"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9448,7 +9448,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cambodia",
+        "NAME": "Khmer Kingdom (Post-Angkor Period)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cambodia"
       },
@@ -9669,7 +9669,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oman",
+        "NAME": "Imamate of Oman",
         "BORDER_PRECISION": 1,
         "PART_OF": "Oman"
       },
@@ -9762,7 +9762,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Venice",
+        "NAME": "Republic of Venice",
         "BORDER_PRECISION": 1,
         "PART_OF": "Venice"
       },
@@ -10043,7 +10043,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Benin",
+        "NAME": "Benin Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Benin"
       },
@@ -10120,7 +10120,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hadramaut",
+        "NAME": "Hadramawt Sultanates",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hadramaut"
       },
@@ -10221,7 +10221,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mahra",
+        "NAME": "Mahra Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mahra"
       },
@@ -10459,9 +10459,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Inca Empire",
+        "NAME": "Neo-Inca State",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Inca Empire"
+        "PART_OF": "Vice Royalty of New Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -11253,7 +11253,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mayas",
+        "NAME": "Maya Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mayas"
       },
@@ -11442,7 +11442,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Senegal",
+        "NAME": "Senegambian Kingdoms",
         "BORDER_PRECISION": 1,
         "PART_OF": "Senegal"
       },
@@ -11695,7 +11695,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oyo",
+        "NAME": "Oyo Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Oyo"
       },
@@ -11744,7 +11744,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Akan",
+        "NAME": "Akan States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Akan"
       },
@@ -11825,7 +11825,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Songhai",
+        "NAME": "Songhai Empire (remnants)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Songhai"
       },
@@ -11910,7 +11910,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bornu-Kanem",
+        "NAME": "Bornu Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bornu-Kanem"
       },
@@ -12083,7 +12083,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mwenemutapa",
+        "NAME": "Mutapa Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mwenemutapa"
       },
@@ -12172,7 +12172,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Oromo",
+        "NAME": "Oromo Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Oromo"
       },
@@ -12229,7 +12229,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Adal",
+        "NAME": "Adal Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Adal"
       },
@@ -12474,7 +12474,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ethiopia",
+        "NAME": "Ethiopian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ethiopia"
       },
@@ -12579,7 +12579,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Islamic city-states",
+        "NAME": "Various Islamic City-States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Islamic city-states"
       },
@@ -13358,7 +13358,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Rajputana",
+        "NAME": "Rajput States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Rajputana"
       },
@@ -13419,7 +13419,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Vijayanagara",
+        "NAME": "Vijayanagara Empire (remnants)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Vijayanagara"
       },
@@ -13740,9 +13740,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Orissa",
+        "NAME": "Gajapati Kingdom (Orissa)",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Orissa"
+        "PART_OF": "Mughal Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -13837,9 +13837,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bengal",
+        "NAME": "Bengal Subah",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Bengal"
+        "PART_OF": "Mughal Empire"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -14050,7 +14050,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tibet",
+        "NAME": "Tibet (various polities)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tibet"
       },
@@ -14335,7 +14335,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Islamic and Hindu states",
+        "NAME": "Various Islamic and Hindu States (Indian Subcontinent)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Islamic and Hindu states"
       },
@@ -15024,7 +15024,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Burmese kingdoms",
+        "NAME": "Toungoo Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Burmese kingdoms"
       },
@@ -15213,7 +15213,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ayutthaya",
+        "NAME": "Ayutthaya Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ayutthaya"
       },
@@ -15836,9 +15836,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pegu",
+        "NAME": "Hanthawaddy Kingdom",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Pegu"
+        "PART_OF": "Toungoo Dynasty"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -16049,7 +16049,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Laos",
+        "NAME": "Lan Xang Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Laos"
       },
@@ -16222,7 +16222,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shan states",
+        "NAME": "Shan States",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shan states"
       },
@@ -16371,7 +16371,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ming Chinese Empire",
+        "NAME": "Ming Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ming Chinese Empire"
       },
@@ -18168,7 +18168,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saylan",
+        "NAME": "Kandy Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saylan"
       },
@@ -18325,7 +18325,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Aceh",
+        "NAME": "Sultanate of Aceh",
         "BORDER_PRECISION": 1,
         "PART_OF": "Aceh"
       },
@@ -18406,9 +18406,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Malacca",
+        "NAME": "Portuguese Malacca",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Malacca"
+        "PART_OF": "Portugal"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -18759,7 +18759,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Scotland",
+        "NAME": "Kingdom of Scotland",
         "BORDER_PRECISION": 1,
         "PART_OF": "Scotland"
       },
@@ -19144,7 +19144,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "England and Ireland",
+        "NAME": "Kingdom of England",
         "BORDER_PRECISION": 1,
         "PART_OF": "England and Ireland"
       },
@@ -20011,7 +20011,7 @@
       "properties": {
         "NAME": "Habsburg Netherlands",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Habsburg Netherlands"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20242,9 +20242,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Prussia",
+        "NAME": "Duchy of Prussia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Prussia"
+        "PART_OF": "Polish-Lithuanian Commonwealth"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -20455,7 +20455,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Watassid Morocco",
+        "NAME": "Saadi Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Watassid Morocco"
       },
@@ -22601,7 +22601,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Florence",
+        "NAME": "Grand Duchy of Tuscany",
         "BORDER_PRECISION": 1,
         "PART_OF": "Florence"
       },
@@ -22882,7 +22882,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Genoa",
+        "NAME": "Republic of Genoa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Genoa"
       },
@@ -23007,7 +23007,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Navaho",
+        "NAME": "Navajo",
         "BORDER_PRECISION": 1,
         "PART_OF": "Navaho"
       },
@@ -23285,7 +23285,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chtimacha",
+        "NAME": "Chitimacha",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chtimacha"
       },
@@ -23418,7 +23418,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Delaware",
+        "NAME": "Lenape",
         "BORDER_PRECISION": 1,
         "PART_OF": "Delaware"
       },
@@ -24479,7 +24479,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Illinnois",
+        "NAME": "Illinois Confederation",
         "BORDER_PRECISION": 1,
         "PART_OF": "Illinnois"
       },
@@ -24901,7 +24901,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Wappynger",
+        "NAME": "Wappinger",
         "BORDER_PRECISION": 1,
         "PART_OF": "Wappynger"
       },
@@ -24966,7 +24966,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mahicacn",
+        "NAME": "Mahican",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mahicacn"
       },
@@ -25369,7 +25369,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Masachuset",
+        "NAME": "Massachusett",
         "BORDER_PRECISION": 1,
         "PART_OF": "Masachuset"
       },
@@ -25422,7 +25422,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Susquehanna",
+        "NAME": "Susquehannock",
         "BORDER_PRECISION": 1,
         "PART_OF": "Susquehanna"
       },
@@ -25874,7 +25874,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Hopie",
+        "NAME": "Hopi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hopie"
       },
@@ -26036,7 +26036,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Serano",
+        "NAME": "Serrano",
         "BORDER_PRECISION": 1,
         "PART_OF": "Serano"
       },
@@ -26630,7 +26630,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mi'kma'ki",
+        "NAME": "Mi'kmaq",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mi'kma'ki"
       },
@@ -27491,7 +27491,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "T'atsaot'ine",
+        "NAME": "Tłı̨chǫ (Dogrib)",
         "BORDER_PRECISION": 1,
         "PART_OF": "T'atsaot'ine"
       },
@@ -30500,7 +30500,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Naskapi Innu",
+        "NAME": "Montagnais-Naskapi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Naskapi Innu"
       },
@@ -31009,7 +31009,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caloosahatchee culture",
+        "NAME": "Calusa",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caloosahatchee culture"
       },
@@ -31441,7 +31441,7 @@
       "properties": {
         "NAME": "Guanches",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Guanches"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -31548,7 +31548,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Papous",
+        "NAME": "Papuan Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Papous"
       },
@@ -32883,7 +32883,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caddo",
+        "NAME": "Caddo Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caddo"
       },
@@ -33363,7 +33363,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Shoshoni",
+        "NAME": "Shoshone",
         "BORDER_PRECISION": 1,
         "PART_OF": "Shoshoni"
       },
@@ -34286,7 +34286,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Montagnais Innu",
+        "NAME": "Montagnais-Naskapi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Montagnais Innu"
       },
@@ -35055,7 +35055,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Papago",
+        "NAME": "Tohono O'odham",
         "BORDER_PRECISION": 1,
         "PART_OF": "Papago"
       },
@@ -35172,7 +35172,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Luiseno",
+        "NAME": "Luiseño",
         "BORDER_PRECISION": 1,
         "PART_OF": "Luiseno"
       },
@@ -35895,7 +35895,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Apache",
+        "NAME": "Apache Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Apache"
       },
@@ -36230,7 +36230,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Walapai",
+        "NAME": "Hualapai",
         "BORDER_PRECISION": 1,
         "PART_OF": "Walapai"
       },
@@ -36534,7 +36534,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nayarit",
+        "NAME": "Cora People",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nayarit"
       },
@@ -37168,7 +37168,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Assiniboin",
+        "NAME": "Assiniboine",
         "BORDER_PRECISION": 1,
         "PART_OF": "Assiniboin"
       },
@@ -37253,7 +37253,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Blackfoot",
+        "NAME": "Blackfoot Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Blackfoot"
       },
@@ -38114,7 +38114,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yankontai",
+        "NAME": "Yanktonai",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yankontai"
       },
@@ -38207,7 +38207,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Fox",
+        "NAME": "Meskwaki",
         "BORDER_PRECISION": 1,
         "PART_OF": "Fox"
       },
@@ -38256,7 +38256,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Obiwa",
+        "NAME": "Ojibwe",
         "BORDER_PRECISION": 1,
         "PART_OF": "Obiwa"
       },
@@ -38673,7 +38673,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Winebago",
+        "NAME": "Ho-Chunk",
         "BORDER_PRECISION": 1,
         "PART_OF": "Winebago"
       },
@@ -39717,7 +39717,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Menomini",
+        "NAME": "Menominee",
         "BORDER_PRECISION": 1,
         "PART_OF": "Menomini"
       },
@@ -40078,7 +40078,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Iroquois",
+        "NAME": "Iroquois Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Iroquois"
       },
@@ -40649,7 +40649,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chicaksaw",
+        "NAME": "Chickasaw",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chicaksaw"
       },
@@ -41312,7 +41312,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Flathead",
+        "NAME": "Salish (Flathead)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Flathead"
       },
@@ -42636,7 +42636,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pima",
+        "NAME": "Akimel O'odham",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pima"
       },
@@ -43177,7 +43177,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yuma",
+        "NAME": "Quechan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yuma"
       },
@@ -43347,7 +43347,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Costanoan",
+        "NAME": "Ohlone",
         "BORDER_PRECISION": 1,
         "PART_OF": "Costanoan"
       },
@@ -43653,7 +43653,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Polynesians",
+        "NAME": "Polynesian Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Polynesians"
       },
@@ -43982,7 +43982,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yup'ik & Cup'ik",
+        "NAME": "Yup'ik and Cup'ik Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yup'ik & Cup'ik"
       },
@@ -45682,7 +45682,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Athabascan",
+        "NAME": "Athabaskan Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Athabascan"
       },
@@ -45735,7 +45735,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eyaq",
+        "NAME": "Eyak",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eyaq"
       },
@@ -46622,7 +46622,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caxcane",
+        "NAME": "Caxcan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caxcane"
       },
@@ -46848,7 +46848,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Guamar / Pecchichitane",
+        "NAME": "Guamar and Pecchichitane Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Guamar / Pecchichitane"
       },
@@ -47034,9 +47034,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Vice Royalty of New Spain",
+        "NAME": "Viceroyalty of New Spain",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Vice Royalty of New Spain"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -48996,7 +48996,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cahitas",
+        "NAME": "Cahita Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cahitas"
       },
@@ -49169,7 +49169,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tepehuane",
+        "NAME": "Tepehuan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tepehuane"
       },
@@ -49412,7 +49412,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Otomies",
+        "NAME": "Otomí Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Otomies"
       },
@@ -49648,7 +49648,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caohuiltecs",
+        "NAME": "Coahuiltecan Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caohuiltecs"
       },
@@ -50041,7 +50041,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Muskogee",
+        "NAME": "Muscogee (Creek) Nation",
         "BORDER_PRECISION": 1,
         "PART_OF": "Muskogee"
       },
@@ -50250,7 +50250,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ainu",
+        "NAME": "Ainu People",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ainu"
       },
@@ -54007,7 +54007,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Japan (Warring States)",
+        "NAME": "Japan (Tokugawa Shogunate)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Japan (Warring States)"
       },
@@ -55016,9 +55016,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Milan",
+        "NAME": "Duchy of Milan",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Milan"
+        "PART_OF": "Spain"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -55193,7 +55193,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Savoy",
+        "NAME": "Duchy of Savoy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Savoy"
       },
@@ -55542,7 +55542,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Swiss Confederation",
+        "NAME": "Old Swiss Confederacy",
         "BORDER_PRECISION": 1,
         "PART_OF": "Swiss Confederation"
       },
@@ -55967,7 +55967,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Montana",
+        "NAME": "Indigenous Peoples (Montana Region)",
         "BORDER_PRECISION": 1,
         "PART_OF": "Montana"
       },
@@ -56770,7 +56770,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tasmanian hunter-gatherers",
+        "NAME": "Tasmanian Aboriginal Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tasmanian hunter-gatherers"
       },
@@ -56947,7 +56947,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Athabaskan",
+        "NAME": "Athabaskan Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Athabaskan"
       },
@@ -57448,7 +57448,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Subarctic forest hunter-gatherers",
+        "NAME": "Subarctic Indigenous Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Subarctic forest hunter-gatherers"
       },
@@ -59817,7 +59817,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Patagonian shellfish and marine mammal hunters",
+        "NAME": "Patagonian Indigenous Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Patagonian shellfish and marine mammal hunters"
       },
@@ -60874,7 +60874,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pampas cultures",
+        "NAME": "Pampas Indigenous Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pampas cultures"
       },
@@ -61543,7 +61543,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Amazon hunter-gatherers",
+        "NAME": "Amazon Indigenous Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Amazon hunter-gatherers"
       },
@@ -61656,7 +61656,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Andean hunter-gatherers",
+        "NAME": "Andean Indigenous Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Andean hunter-gatherers"
       },
@@ -62013,7 +62013,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Savanna hunter-gatherers",
+        "NAME": "Savanna Indigenous Hunter-Gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Savanna hunter-gatherers"
       },
@@ -62238,7 +62238,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caribbean hunter-gatherers",
+        "NAME": "Caribbean Indigenous Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caribbean hunter-gatherers"
       },
@@ -62431,7 +62431,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Republic of the Seven Zenden",
+        "NAME": "Dutch Republic",
         "BORDER_PRECISION": 1,
         "PART_OF": "Republic of the Seven Zenden"
       },
@@ -62696,7 +62696,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kalaako/Malpa",
+        "NAME": "Kalaako and Malpa Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kalaako/Malpa"
       },
@@ -65516,7 +65516,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Maya",
+        "NAME": "Maya Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Maya"
       },
@@ -65629,7 +65629,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Dyungungoo (Gubbi Gubbi)",
+        "NAME": "Gubbi Gubbi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Dyungungoo (Gubbi Gubbi)"
       },
@@ -67912,7 +67912,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Meru",
+        "NAME": "Meru Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Meru"
       },
@@ -68452,7 +68452,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Jukun",
+        "NAME": "Kwararafa Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Jukun"
       },
@@ -69102,7 +69102,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Doolboong/Miriwoong",
+        "NAME": "Doolboong and Miriwoong Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Doolboong/Miriwoong"
       },
@@ -69743,7 +69743,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kaurna Pangkarra",
+        "NAME": "Kaurna",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kaurna Pangkarra"
       },
@@ -102106,7 +102106,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Thul Garrie Waja (Bindal)",
+        "NAME": "Bindal",
         "BORDER_PRECISION": 1,
         "PART_OF": "Thul Garrie Waja (Bindal)"
       },
@@ -109887,7 +109887,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Australian aboriginal hunter-gatherers",
+        "NAME": "Australian Aboriginal Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Australian aboriginal hunter-gatherers"
       },
@@ -121693,7 +121693,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tsardom of Muscovy",
+        "NAME": "Tsardom of Russia",
         "BORDER_PRECISION": 3,
         "PART_OF": "Tsardom of Muscovy"
       },
@@ -125676,7 +125676,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khiva Khanate",
+        "NAME": "Khanate of Khiva",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khiva Khanate"
       },
@@ -126742,7 +126742,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bagirmi",
+        "NAME": "Sultanate of Bagirmi",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bagirmi"
       },
@@ -128809,7 +128809,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Sweden",
+        "NAME": "Kingdom of Sweden",
         "BORDER_PRECISION": 1,
         "PART_OF": "Sweden"
       },
@@ -133453,7 +133453,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Poland-Llituania",
+        "NAME": "Polish-Lithuanian Commonwealth",
         "BORDER_PRECISION": 1,
         "PART_OF": "Poland-Llituania"
       },
@@ -138903,7 +138903,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Quazaq Khanate",
+        "NAME": "Kazakh Khanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Quazaq Khanate"
       },
@@ -139169,7 +139169,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "central Asian khanates",
+        "NAME": "Central Asian Khanates",
         "BORDER_PRECISION": 1,
         "PART_OF": "central Asian khanates"
       },
@@ -140798,7 +140798,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "France",
+        "NAME": "Kingdom of France",
         "BORDER_PRECISION": 1,
         "PART_OF": "France"
       },
@@ -141755,7 +141755,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bidar",
+        "NAME": "Bidar Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -141800,7 +141800,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bijapur",
+        "NAME": "Bijapur Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -141885,7 +141885,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ahmadnagar",
+        "NAME": "Ahmadnagar Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -141974,7 +141974,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Golkonda",
+        "NAME": "Golkonda Sultanate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Deccan Sultanates"
       },
@@ -142087,7 +142087,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lan Na",
+        "NAME": "Lan Na Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lan Na"
       },

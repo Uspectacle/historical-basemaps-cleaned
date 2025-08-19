@@ -294,7 +294,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tiahuanaco Empire",
+        "NAME": "Tiwanaku Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tiahuanaco Empire"
       },
@@ -467,7 +467,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Sinhala Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -624,7 +624,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Teotihuacàn",
+        "NAME": "Teotihuacan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Teotihuacàn"
       },
@@ -681,7 +681,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Monte Alb?n",
+        "NAME": "Monte Albán",
         "BORDER_PRECISION": 1,
         "PART_OF": "Monte Alb?n"
       },
@@ -1309,7 +1309,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Huari Empire",
+        "NAME": "Wari Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Huari Empire"
       },
@@ -1450,7 +1450,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Axum",
+        "NAME": "Kingdom of Aksum",
         "BORDER_PRECISION": 1,
         "PART_OF": "Axum"
       },
@@ -1748,7 +1748,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Makkura",
+        "NAME": "Makuria",
         "BORDER_PRECISION": 1,
         "PART_OF": "Makkura"
       },
@@ -2132,7 +2132,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Lombard principalities",
+        "NAME": "Kingdom of the Lombards",
         "BORDER_PRECISION": 1,
         "PART_OF": "Lombard principalities"
       },
@@ -2715,7 +2715,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chen-La",
+        "NAME": "Chenla Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chen-La"
       },
@@ -2780,7 +2780,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kanauj",
+        "NAME": "Kannauj",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kanauj"
       },
@@ -3460,7 +3460,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Western Gangas",
+        "NAME": "Western Ganga Dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms"
       },
@@ -3533,7 +3533,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pallavas",
+        "NAME": "Pallava dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Pallavas"
       },
@@ -5120,7 +5120,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Yamato",
+        "NAME": "Yamato period",
         "BORDER_PRECISION": 1,
         "PART_OF": "Yamato"
       },
@@ -5969,7 +5969,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mataram",
+        "NAME": "Mataram Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Mataram"
       },
@@ -7135,9 +7135,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Mazun",
+        "NAME": "Oman",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Mazun"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -7511,7 +7511,7 @@
       "properties": {
         "NAME": "Hejaz",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Hejaz"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -8476,7 +8476,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cantia",
+        "NAME": "Kingdom of Kent",
         "BORDER_PRECISION": 1,
         "PART_OF": "Cantia"
       },
@@ -8806,7 +8806,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Vasconia",
+        "NAME": "Duchy of Vasconia",
         "BORDER_PRECISION": 1,
         "PART_OF": "Frankish Kingdom"
       },
@@ -9124,7 +9124,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Avars",
+        "NAME": "Avar Khaganate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Avars"
       },
@@ -9540,7 +9540,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Frisians",
+        "NAME": "Frisian Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Frisians"
       },
@@ -19405,7 +19405,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Saami",
+        "NAME": "Sami people",
         "BORDER_PRECISION": 1,
         "PART_OF": "Saami"
       },
@@ -40023,7 +40023,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -40100,7 +40100,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -41950,7 +41950,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -43552,7 +43552,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bega",
+        "NAME": "Beja people",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bega"
       },
@@ -43645,7 +43645,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Ethiopian HIghland Peoples",
+        "NAME": "Ethiopian Highland Peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Ethiopian HIghland Peoples"
       },
@@ -43835,7 +43835,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Göktürks",
+        "NAME": "Second Turkic Khaganate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Göktürks"
       },
@@ -45022,7 +45022,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Samoyèdes",
+        "NAME": "Samoyedic peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Samoyèdes"
       },
@@ -46327,7 +46327,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kwarezm",
+        "NAME": "Khwarezm",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kwarezm"
       },
@@ -46380,7 +46380,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tufan Empire",
+        "NAME": "Tibetan Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tufan Empire"
       },
@@ -46573,7 +46573,7 @@
       "properties": {
         "NAME": "Uyghurs",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Uyghurs"
+        "PART_OF": "Second Turkic Khaganate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -46709,7 +46709,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Tungus",
+        "NAME": "Tungusic peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "Tungus"
       },
@@ -47054,7 +47054,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Czechs",
+        "NAME": "Slavic tribes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Slavic tribes"
       },
@@ -47107,7 +47107,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Moravians",
+        "NAME": "Slavic tribes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Moravians"
       },
@@ -49822,7 +49822,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Danube Bulgars",
+        "NAME": "First Bulgarian Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Danube Bulgars"
       },
@@ -49887,7 +49887,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -56498,7 +56498,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Caloosahatchee cultureure",
+        "NAME": "Caloosahatchee culture",
         "BORDER_PRECISION": 1,
         "PART_OF": "Caloosahatchee cultureure"
       },
@@ -56659,7 +56659,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Empire of Ghana",
+        "NAME": "Ghana Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Empire of Ghana"
       },
@@ -58742,7 +58742,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Severians",
+        "NAME": "Slavic tribes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Severians"
       },
@@ -59189,7 +59189,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kryvichs",
+        "NAME": "Slavic tribes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kryvichs"
       },
@@ -59724,7 +59724,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Polanes",
+        "NAME": "Slavic tribes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Polanes"
       },
@@ -60202,7 +60202,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Goths",
+        "NAME": "Visigothic Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bulgars"
       },
@@ -60355,7 +60355,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Bulgars",
+        "NAME": "Danube Bulgars",
         "BORDER_PRECISION": 1,
         "PART_OF": "Bulgars"
       },
@@ -60664,9 +60664,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Georgian Kingdom",
+        "NAME": "Kingdom of Kartli",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Georgian Kingdom"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -60858,7 +60858,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Proto-Slavs",
+        "NAME": "Slavic tribes",
         "BORDER_PRECISION": 1,
         "PART_OF": "Proto-Slavs"
       },
@@ -61493,7 +61493,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khazars",
+        "NAME": "Khazar Khaganate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khazars"
       },
@@ -61733,7 +61733,7 @@
       "properties": {
         "NAME": "Sabirs",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Sabirs"
+        "PART_OF": "Khazar Khaganate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61790,7 +61790,7 @@
       "properties": {
         "NAME": "Armenia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Armenia"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -61837,9 +61837,9 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cuacasian Albania",
+        "NAME": "Caucasian Albania",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Cuacasian Albania"
+        "PART_OF": "Umayyad Caliphate"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -62099,7 +62099,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern Roman Empire",
+        "NAME": "Byzantine Empire",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern Roman Empire"
       },
@@ -65720,7 +65720,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Pandyas",
+        "NAME": "Pandya dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms"
       },
@@ -65825,7 +65825,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cholas",
+        "NAME": "Chola dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms"
       },
@@ -65914,7 +65914,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Cheras",
+        "NAME": "Chera dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Hindu kingdoms"
       },
@@ -66019,7 +66019,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Nan-Zhao",
+        "NAME": "Nanzhao Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Nan-Zhao"
       },
@@ -67155,7 +67155,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Western Gokturk Khaganate",
+        "NAME": "Western Turkic Khaganate",
         "BORDER_PRECISION": 1,
         "PART_OF": "Western Gokturk Khaganate"
       },
@@ -69004,7 +69004,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Silla",
+        "NAME": "Silla Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Silla"
       },
@@ -70290,7 +70290,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chalukyas",
+        "NAME": "Chalukya dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chalukyas"
       },
@@ -70547,7 +70547,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Chauhans",
+        "NAME": "Chahamana dynasty",
         "BORDER_PRECISION": 1,
         "PART_OF": "Chauhans"
       },

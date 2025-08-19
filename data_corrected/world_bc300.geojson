@@ -2425,7 +2425,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Simhala",
+        "NAME": "Sinhala Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Simhala"
       },
@@ -6156,7 +6156,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Zhow states",
+        "NAME": "Zhou states",
         "BORDER_PRECISION": 1,
         "PART_OF": "Zhow states"
       },
@@ -7209,7 +7209,7 @@
       "properties": {
         "NAME": "Armenia",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Armenia"
+        "PART_OF": "Seleucid Kingdom"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -9352,7 +9352,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kingdom of Kassander",
+        "NAME": "Kingdom of Cassander",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kingdom of Kassander"
       },
@@ -9914,7 +9914,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Kingdom of Antigonus",
+        "NAME": "Antigonid Kingdom",
         "BORDER_PRECISION": 1,
         "PART_OF": "Kingdom of Antigonus"
       },
@@ -40938,7 +40938,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plain bison hunters",
+        "NAME": "Plains bison hunters",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plain bison hunters"
       },
@@ -41836,7 +41836,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Plateau fichers and hunter gatherers",
+        "NAME": "Plateau fishers and hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Plateau fichers and hunter gatherers"
       },
@@ -41913,7 +41913,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "North American Pacifi foraging, hunting and fishing peoples",
+        "NAME": "North American Pacific foraging, hunting and fishing peoples",
         "BORDER_PRECISION": 1,
         "PART_OF": "North American Pacifi foraging, hunting and fishing peoples"
       },
@@ -44041,7 +44041,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Khoiasan",
+        "NAME": "Khoisan",
         "BORDER_PRECISION": 1,
         "PART_OF": "Khoiasan"
       },
@@ -46816,7 +46816,7 @@
     {
       "type": "Feature",
       "properties": {
-        "NAME": "Eastern North Amercian hunter-gatherers",
+        "NAME": "Eastern North American hunter-gatherers",
         "BORDER_PRECISION": 1,
         "PART_OF": "Eastern North Amercian hunter-gatherers"
       },
@@ -54246,7 +54246,7 @@
       "properties": {
         "NAME": "Pomeranian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures"
+        "PART_OF": "Baltic archaeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54471,7 +54471,7 @@
       "properties": {
         "NAME": "Sambian-Nothangian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures"
+        "PART_OF": "Baltic archaeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54592,7 +54592,7 @@
       "properties": {
         "NAME": "Bell-shaped burials culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures"
+        "PART_OF": "Baltic archaeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54717,7 +54717,7 @@
       "properties": {
         "NAME": "Western Masurian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures"
+        "PART_OF": "Baltic archaeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54854,7 +54854,7 @@
       "properties": {
         "NAME": "Eastern Masurian culture",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures"
+        "PART_OF": "Baltic archaeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
@@ -54975,7 +54975,7 @@
       "properties": {
         "NAME": "Curonians",
         "BORDER_PRECISION": 1,
-        "PART_OF": "Baltic archeological cultures"
+        "PART_OF": "Baltic archaeological cultures"
       },
       "geometry": {
         "type": "MultiPolygon",
